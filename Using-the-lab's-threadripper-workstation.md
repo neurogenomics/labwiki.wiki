@@ -4,7 +4,7 @@ The following are ways to interact with and use Nathan Skene's Threadripper work
 Connect to the Threadripper via the command line (Mac Terminal) on your local machine. Ask Nathan Skene to create a username/password for you first.
 ssh <username>@wmcr-nskene.med.ic.ac.uk
 
-Rstudio server
+# Rstudio server
 Connect to an Rstudio docker image that is running on the Threadripper.
 Open the following in your web browser and login using your Threadripper username/password.
 http://wmcr-nskene.med.ic.ac.uk:8787/
@@ -17,7 +17,8 @@ docker run -d -v $HOME:/home/rstudio/home -e ROOT=true -p 8787:8787 combiz/scflo
 
 This -p 8787:8787bit forwards the port from inside of the docker image to the workstation, so it's -p <workstation_port>:<docker_port>.  If you wanted to run a new docker image then you could, for example, change this to : -p 8786:8787and then connect to http://wmcr-nskene.med.ic.ac.uk:8786/ etc. (may need to sudo ufw enable 8786  first).
 
-Jupyter notebook server
+# Jupyter notebook server
+
 Connect to a remote Jupyter notebook on the Threadripper as if it were on your local computer.
 
 For detailed instructions, follow this Tutorial. To summarise you:
