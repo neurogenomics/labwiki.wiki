@@ -5,3 +5,6 @@ This link explains that Obsidian can be used to edit github wikis:
 
 This link explains cloning of github wikis:
 [How do I clone a GitHub wiki? - Stack Overflow](https://stackoverflow.com/questions/15080848/how-do-i-clone-a-github-wiki#:~:text=The%20Wiki%20pages%20are%20managed,how%20to%20clone%20it%20correctly.)
+
+# Computing
+[[Using the lab's threadripper workstation]]
