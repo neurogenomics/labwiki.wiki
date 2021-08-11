@@ -13,7 +13,7 @@ Note that the OS within this Docker container is Linux \(even if you are running
 
 3. Within Docker Desktop, make sure you’re not running any other docker containers that are taking up resources unnecessarily \(under the Containers/Apps section\).
 
-4. In command line, create a Docker image using from Alan Murphy's Dockhub. ** Make sure to modify the paths that you want to mount to the docker image using the `-v` flags \(syntax: _\<local\_path\>:\<path\_within\_container\>_\). This is important to do at this step, because Docker does not have access to any folder/files that you do not explicitly give it access it, and this cannot be changed after creating the Docker image.**
+4. In command line, create a Docker image using from Alan Murphy's Dockerhub, called [scfdev](https://hub.docker.com/r/almurphy/scfdev). **Make sure to modify the paths that you want to mount to the docker image using the `-v` flags \(syntax: _\<local\_path\>:\<path\_within\_container\>_\). This is important to do at this step, because Docker does not have access to any folder/files that you do not explicitly give it access it, and this cannot be changed after creating the Docker image.**
 
 ```
 docker run \ 
