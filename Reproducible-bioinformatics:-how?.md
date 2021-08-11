@@ -6,7 +6,8 @@ Nature wrote a [good article](https://www.nature.com/articles/d41586-020-00062-z
 
 ## Docker containers
 
-[Ten simple rules for writing Dockerfiles for reproducible data science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008316#sec020)
+- [Ten simple rules for writing Dockerfiles for reproducible data science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008316#sec020) 
+- See also our [Wiki page on Docker](https://github.com/neurogenomics/labwiki/wiki/Docker).
 
 ## Learning NextFlow
 
