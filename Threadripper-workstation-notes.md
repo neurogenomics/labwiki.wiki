@@ -1,10 +1,5 @@
-# Threadripper notes
-
- 
-
 The following are ways to interact with and use Nathan Skene's [Threadripper workstation](https://www.lenovo.com/us/en/think-workstations/thinkstation-p-series-towers/ThinkStation-P620/p/33TS3TPP620) \(or really any computer\) remotely.
 
-# 
 
 # Preventing crashes
 
@@ -86,7 +81,7 @@ function tr_jupyter(){
 
 ## Mount your remote computer to access files like they’re on your local machine.
 
-1. Install macFUSE: 
+1. Install [macFUSE](https://osxfuse.github.io/). 
 2. Create the folder that will be used as an access point to your remote computer's folder system. 
 
 ```
