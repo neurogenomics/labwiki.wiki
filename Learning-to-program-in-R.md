@@ -2,7 +2,7 @@
 
 The lab's prefered programming language is R. Please try to use R unless you really must use another language. If you need to use a python function, consider using reticulate to call it from within R.
 
-## Learning to programme in R:
+## Learning to program in R:
 
 If you have never done any programming then I recommend starting with the [Khan academy courses](https://www.khanacademy.org/computing/computer-programming). Make sure that you are familiar with the following concepts: if-statements, for-loops, variables, arrays and functions. I have not done any of these courses myself so please let me know how you get on with them. If you find any better resources then please communicate them to me.
 
