@@ -1,0 +1,179 @@
+# Learning Nextflow
+
+A complete 10 hour workshop on learning Nextflow has been digitised by Seqera Labs: [the videos](https://www.youtube.com/playlist?list=PLPZ8WHdZGxmUv4W8ZRlmstkZwhb_fencI) and [the online resources](https://seqera.io/training/).
+
+The lab's full set of tutorial's for Nextflow are available [here](https://github.com/neurogenomics/NextFlowIntro) but these remain a work in progress. We had a workshop in Feb 2020 and we kept the discussion and logs of this in a slack channel #nextflow-workshop... take a look on there for example scripts and relevant links. 
+
+Some tutorial information for Nextflow from a workshop at the Sanger is available [here](https://github.com/BovReg/nf-faang-workshop20).
+An active Nextflow chatroom where you can ask questions is [on gitter](https://gitter.im/nextflow-io/nextflow).
+
+## Quick example 
+
+This example scripts shows how to launch an Rscript from Nextflow in parallel on the cluster:
+
+```
+#!/usr/bin/env nextflow
+params.datasets = ['iris', 'mtcars']
+process writeDataset {
+    executor = 'pbspro'
+    clusterOptions = '-lselect=1:ncpus=1:mem=1Gb -l walltime=24:00:00 -V'
+    tag "${dataset}"
+    publishDir "$baseDir/data/", mode: 'copy', overwrite: false, pattern: "*.tsv"
+    input:
+    each dataset from params.datasets
+    output:
+    file '*.tsv' into datasets_ch
+    """
+    module load R
+    """
+    """
+    #!/usr/bin/env Rscript 
+    data("${dataset}")
+    write.table(${dataset}, file = "${dataset}.tsv", sep = "\t", col.names = TRUE, row.names = FALSE)
+    """
+}
+```
+
+# nf-core 
+
+[nf-core](https://nf-co.re/usage/configuration) is an collection of [standardised Nextflow pipelines](https://nf-co.re/pipelines) for analyzing genomics data. These are intended to be extremely robust and reproducible such that they can be run in any computing environment.
+
+While this is a noble ideal, there are often some additional steps that need to be taken to get these pipelines (or other Nextflow pipelines) working.
+
+
+# Nextflow on Imperial HPC
+
+## Make sure you've ended previous jobs
+
+Ending Nextflow runs early (intentionally or due to lost connection to HPC) does not necessarily mean that the jobs it submitted to HPC have been cancelled. This means that if you try to run Nextflow again after an interrupted attempt, both you may end up having more than the max allowed job submissions to HPC at once (>50 jobs).
+
+Therefore, you must first make sure your other jobs are deleted first, using the steps below. Not performing these steps first can cause subsequent Nextflow runs to become incredibly slow
+and eventually crash with the error `Limit of 50 concurrent jobs reached`, even when you have
+set the `queueSize = 49` arg in your custom config.
+
+1. View info on your current job submissions:  
+```
+qstat
+```  
+
+2. (a) Gather all running jobs and delete them:   
+```
+oldjobs=`qselect -u $USER`
+```
+
+2. (b) Alternatively, you can be more selective and search for a substring in the qstat output:  
+```
+oldjobs=`qstat -t | column -t | grep "nf-NFCORE" |  awk 'NR>2 {print $1}'`
+```  
+
+3. Check which jobs you're selecting first
+```
+echo $oldjobs
+```
+
+4. Once you're sure you want to delete these, delete them: 
+```
+$oldjobs | xargs qdel
+``` 
+
+
+## Setup 
+
+There are two ways you can try to run Nextflow on HPC: (a) using pre-installed tools, or (b) creating a conda environment.
+
+### (a) neurogenomics/Tools 
+
+The Neurogenomics Lab has a number of pre-downloaded software on Imperial HPC that can be used as a shared resource. To use them, run the following `export` commands (see here for more details), or simply add them to your `~/.bashrc` file so that they will be loaded automatically the next time you log in.
+ 
+1. DO NOT `module load nextflow`, as this version of Nextflow is outdated and can cause conflicts.
+2. Load HPC's installation of `gcc`: 
+```
+module load gcc/8.2.0
+```  
+
+3. Adjust the memory limits on Nextflow by setting the global variable `NXF_OPTS`:  
+```
+NXF_OPTS='-Xms1g -Xmx4g'
+```  
+
+4. Load the updated version of Java (not the outdated version that is the default on HPC):  
+```
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12/bin:$PATH
+export JAVA_HOME=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12
+```
+
+5. Load the updated version of [Nextflow](https://www.nextflow.io/) (not the outdated version that is the default on HPC):
+```
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/nextflow-21.04.3.5560:$PATH
+```
+
+### (b) Conda environment
+
+Alternatively, you can create a conda environment using [this yaml file](https://github.com/bschilder/scKirby/blob/main/inst/conda/nfcore.yml) (see [here](https://bschilder.github.io/scKirby/articles/conda.html) for more details). 
+
+```
+conda env create -f https://github.com/bschilder/scKirby/raw/main/inst/conda/nfcore.yml
+conda activate nfcore
+```
+
+## Configs and profiles 
+
+[Configuration files](https://www.nextflow.io/docs/latest/config.html) ("configs") can be used to adjust settings and parameters to Nextflow as well as specific steps in each part of your pipeline.
+
+Nextflow can use [remotely-stored configuration files](https://github.com/nf-core/configs) (i.e. "profiles") designed to allow Nextflow to run on different institutional computing environments. 
+
+### Imperial HPC profiles
+
+Imperial has two institutional profiles, [`imperial`](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [`imperial_mb`](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config), both created by [Combiz Khozoie](https://github.com/combiz). That said, these profiles may not work for all situations, so if you notice an issue using these on Imperial's HPC please do submit a pull request with a suggested fix or reach out to Combiz. 
+
+### Usage 
+
+You can pass profiles to Nextflow in several ways.
+
+1. `-profile`: Perhaps the best way to use profiles with nf-core pipelines is to pass `imperial` or `imperial_mb` (for users with access to the MEDBIO partition of Imperial HPC) to the `-profile ` argument. For example:  
+```
+nextflow run nf-core/atacseq <other_arguments> -profile imperial
+``` 
+
+2. `-c`: Pass a local version of the config file can be passed to `-c`: 
+```
+nextflow run nf-core/atacseq <other_arguments>  -c /path/to/your/custom.config
+```
+3. Place the config file in `$HOME/.nextflow`, as a file named "config" where it will automatically be recognized and imported by Nextflow. That said, be careful using it this way, since you might forget about it and (depending on what you put in it) it could cause problems with other Nextflow pipelines!
+ 
+
+## Order of Nextflow configs/profiles matters!
+
+There's a lot of different ways you can pass configs and/or profiles to Nextflow. The way and order in which you provide can have different effects, so be aware.
+
+If multiple profiles are specified (e.g. -`profile singularity,Imperial`) Nextflow will give precedence to the first profile over the second (if they have an overlapping parameters). So in this example,`singularity` would overwrite any overlapping parameters specified in `imperial`.
+
+If you specify both `-c <custom_config>` and `-profile <institutional_profile>`, `-c` will always overwrite `-profile` (regardless of the order in which you specify -c and -profile arguments).
+
+[Here's a 15 minutes video about configs](https://www.youtube.com/watch?v=cXBYusdjrc0&feature=youtu.be).
+
+## Singularity 
+
+### Downloading the singularity image in advance
+
+On Imperial HPC, Nextflow pipelines often don't work if you haven't downloaded the singularity image in advance. They will hang at the stage where the image is downloaded. You will get an error that looks like:
+
+```
+2020/12/14 18:19:52 info unpack layer: sha256:3d98cc5df0f94e423e4855ac17be437fe31d30a5827a
+INFO:  Creating SIF file...
+```
+
+Therefore, it is usually better to download the singularity image outside of the pipeline and save in the same dir as the `cacheDir` path for the singularity option in the custom config file.
+
+
+# Nextflow on the cloud 
+
+## NextFlow on Google Cloud Life Sciences Platform (GCP)
+
+Follow the guide [here](https://cloud.google.com/life-sciences/docs/tutorials/nextflow).
+
+## NextFlow on Amazon Web Services (AWS)
+
+This repo explains how to do it: 
+[Terraform template to create AWS resources to execute jobs using nextflow](https://github.com/independentdatalab/tf-aws-env-nf)
+
