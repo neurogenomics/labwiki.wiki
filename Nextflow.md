@@ -153,6 +153,50 @@ nextflow run nf-core/atacseq <other_arguments> -profile imperial
 nextflow run nf-core/atacseq <other_arguments>  -c /path/to/your/custom.config
 ```
 3. Place the config file in `$HOME/.nextflow`, as a file named "config" where it will automatically be recognized and imported by Nextflow. That said, be careful using it this way, since you might forget about it and (depending on what you put in it) it could cause problems with other Nextflow pipelines!
+
+### Custom config 
+
+nf-core pipelines label each process according to its computational requirements: "process_low", "process_medium", "process_high", "process_long" 
+
+If you're already using a `imperial` or `imperial_mb` profile and you still get the following error:
+```
+qsub: 
+   Job resource selection does not match any permitted configuration.
+   Please review the job sizing guidance on:
+   https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/computing/
+```
+
+...it means there are some problems with how Nextflow is trying to scale up the resources requested for a given job (which uses the [`check_max`](https://github.com/nf-core/rnaseq/blob/8094c42add6dcdf69ce54dfdec957789c37ae903/nextflow.config#L229) function that comes with most nf-core pipelines). You can avoid this by adding the following to your custom config file and passing it to Nextflow. 
+
+**NOTE**: This approach isn't ideal since it uses more resources than necessary (rather than flexibly scaling), but can be used as a solution until we figure out a better one.
+
+``` 
+process { 
+        withLabel:process_low {
+                cpus = 2
+                memory = 12.GB
+                time = 6.h
+        } 
+        withLabel:process_medium {
+                cpus = 32
+                memory = 62.GB
+                time = 72.h
+         }
+        withLabel:process_high {
+                cpus = 32
+                memory = 62.GB
+                 time = 72.h
+        }
+        withLabel:process_long {
+                time = 72.h
+         } 
+        withName:TRIMGALORE {
+            cpus = 32
+            memory = 62.GB
+            time = 72.h
+         }
+}
+```
  
 
 ## Order of Nextflow configs/profiles matters!
