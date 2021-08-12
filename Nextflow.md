@@ -43,6 +43,17 @@ While this is a noble ideal, there are often some additional steps that need to 
 
 # Nextflow on Imperial HPC
 
+Imperial HPC limits the number of jobs you can submit at once to 50. Therefore, you need to tell Nextflow not to submit more than 50 jobs at a time. This is already implemented in the [imperial](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [imperial_mb](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config) profiles. 
+
+However, if you're not using these profiles, you'll need to add the following to your custom config.  Here we specify `49` to give us some extra room in case we want to run some other independent job:  
+```
+executor {
+  $pbspro {
+    queueSize = 49
+  } 
+}
+```
+
 ## Make sure you've ended previous jobs
 
 Ending Nextflow runs early (intentionally or due to lost connection to HPC) does not necessarily mean that the jobs it submitted to HPC have been cancelled. This means that if you try to run Nextflow again after an interrupted attempt, both you may end up having more than the max allowed job submissions to HPC at once (>50 jobs).
