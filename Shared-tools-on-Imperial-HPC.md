@@ -1,6 +1,7 @@
 Many tools that our lab uses are not installed on Imperial HPC. Installing tools yourself on HPC can be tricky because you don't have root permissions. However, there are some ways around this: 
 1. Install local executable files on HPC (covered on this page).
 2. Create conda environments on HPC (covered here).
+3. Request that it be installed via [ASK](https://imperial.service-now.com/ask?id=sc_home). Do note that this can take some time depending on how busy the HPC team is.
 
 
 The Tools folder (`/rds/general/project/neurogenomics-lab/live/Tools`) contains executables of software that can be used by the entire neurogenomics-lab group. It includes the following:
