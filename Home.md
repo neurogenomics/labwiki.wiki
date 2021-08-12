@@ -4,22 +4,22 @@ For more information about lab, follow the links on this wiki, visit the [lab we
 
 # New starters
 
-If you are new to the lab then you should read the [to-do list for new starters](https://osf.io/6w7f9/wiki/To-do%20list%20for%20new%20starters/).
+If you are new to the lab then you should read the [to-do list for new starters](https://github.com/neurogenomics/labwiki/wiki/To-do-list-for-new-starters).
 
-If you will be doing experimental work, please see the list of required [courses and forms for new experimental staff](https://osf.io/6w7f9/wiki/Courses%20and%20forms%20for%20new%20experimental%20staff%20and%20students/).
+If you will be doing experimental work, please see the list of required [courses and forms for new experimental staff](https://github.com/neurogenomics/labwiki/wiki/Courses-and-forms-for-new-experimental-staff-and-students).
 
-Whether you are a computational researcher new to biology, or a biologist new to computational research, we suggest you take a look at our [recommended reading list](https://osf.io/6w7f9/wiki/Recommended%20Reading/). We don't expect you to read all these overnight but you are expected to read widely and deeply. Do not just read papers: read books. Read within what you percieve your field to be, and outside your field. Read history and philosophy. Read biographies of other scientists. Science is a marathon not a sprint, and if you see the full context of your work it makes it more fun.
+Whether you are a computational researcher new to biology, or a biologist new to computational research, we suggest you take a look at our [recommended reading list](https://github.com/neurogenomics/labwiki/wiki/Reccomended-Reading). We don't expect you to read all these overnight but you are expected to read widely and deeply. Do not just read papers: read books. Read within what you percieve your field to be, and outside your field. Read history and philosophy. Read biographies of other scientists. Science is a marathon not a sprint, and if you see the full context of your work it makes it more fun.
 
-Once you've settled in a bit, you should familiarise yourself with the labs position on reproducible bioinformatics: [why](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20why%3F/) we believe in it and and [how](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20why%3F/) we aim to act on this. 
+Once you've settled in a bit, you should familiarise yourself with the labs position on reproducible bioinformatics: [why](https://github.com/neurogenomics/labwiki/wiki/Reproducible-bioinformatics:-why%3F) we believe in it and and [how](https://github.com/neurogenomics/labwiki/wiki/Reproducible-bioinformatics:-how%3F) we aim to act on this. 
 
 You might want to look into possible [training opportunities](https://osf.io/6w7f9/wiki/Training%20opportunities/). Take a look at this page of [useful info](https://osf.io/6w7f9/wiki/Useful%20Info/) so you know what's there when you need it!
 
 # Commercialisation
 
-The lab believes in the value of developing commercialisable research. We strongly advise you to consider how your research and career can lead to benefits for the rest of humanity. One of the best ways you can do this is to start a company and leverage venture capital. We've got some notes on doing this [here](https://osf.io/6w7f9/wiki/Commercialisation%20and%20startups/) and we are always happy to chat about it.
+The lab believes in the value of developing commercialisable research. We strongly advise you to consider how your research and career can lead to benefits for the rest of humanity. One of the best ways you can do this is to start a company and leverage venture capital. We've got some notes on doing this [here](https://github.com/neurogenomics/labwiki/wiki/Commercialisation-and-startups) and we are always happy to chat about it.
 
 # Useful info for computational researchers
 
-- [Cloud computing](https://osf.io/6w7f9/wiki/Cloud%20computing/) and working with [Google Cloud Platform](https://osf.io/6w7f9/wiki/Working%20with%20Google%20Cloud%20Platform/)
+- [Cloud computing](https://github.com/neurogenomics/labwiki/wiki/Cloud-Computing) and working with [Google Cloud Platform](https://osf.io/6w7f9/wiki/Working%20with%20Google%20Cloud%20Platform/)
 - Notes on using lab tools including [MAGMA_Celltyping]()
-- Notes on using [Nextflow and NF-Core](https://osf.io/6w7f9/wiki/NextFlow/)
+- Notes on using [Nextflow and NF-Core](https://github.com/neurogenomics/labwiki/wiki/NextFlow)
