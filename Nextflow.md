@@ -135,7 +135,7 @@ Nextflow can use [remotely-stored configuration files](https://github.com/nf-cor
 
 ### Imperial HPC profiles
 
-Imperial has two institutional profiles, [`imperial`](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [`imperial_mb`](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config), both created by [Combiz Khozoie](https://github.com/combiz). That said, these profiles may not work for all situations, so if you notice an issue using these on Imperial's HPC please do submit a pull request with a suggested fix or reach out to Combiz. 
+Imperial has two institutional profiles, [`imperial`](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [`imperial_mb`](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config), both created by [Combiz Khozoie](https://github.com/combiz). That said, these profiles may not work for all situations, so if you notice an issue using these on Imperial HPC please do submit a pull request with a suggested fix or reach out to Combiz. 
 
 ### Usage 
 
@@ -210,7 +210,7 @@ If you specify both `-c <custom_config>` and `-profile <institutional_profile>`,
 
 ## Singularity 
 
-Using a [Singularity](https://sylabs.io/singularity/) container is the best way to get your Nextflow pipeline working reliably in different computing environments, as it contains all of the necessary software (with the correct versions) to run the pipeline. They can even be used to run Docker (another container application that isn't usually supported on HPC's).
+Using a [Singularity](https://sylabs.io/singularity/) container is the best way to get your Nextflow pipeline working reliably in different computing environments, as it contains all of the necessary software (with the correct versions) to run the pipeline. They can even be used to run Docker (another container application that isn't usually supported on HPCs).
 
 All nf-core pipelines can be used with Singularity by specifying `-profile singularity`. They can also be found on [DockerHub](https://hub.docker.com/). 
 
