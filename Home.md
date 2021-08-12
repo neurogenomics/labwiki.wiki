@@ -12,7 +12,7 @@ Whether you are a computational researcher new to biology, or a biologist new to
 
 Once you've settled in a bit, you should familiarise yourself with the labs position on reproducible bioinformatics: [why](https://github.com/neurogenomics/labwiki/wiki/Reproducible-bioinformatics:-why%3F) we believe in it and and [how](https://github.com/neurogenomics/labwiki/wiki/Reproducible-bioinformatics:-how%3F) we aim to act on this. 
 
-You might want to look into possible [training opportunities](https://osf.io/6w7f9/wiki/Training%20opportunities/). Take a look at this page of [useful info](https://osf.io/6w7f9/wiki/Useful%20Info/) so you know what's there when you need it!
+You might want to look into possible [training opportunities](https://github.com/neurogenomics/labwiki/wiki/Training-Opportunities). Take a look at this page of [useful info](https://github.com/neurogenomics/labwiki/wiki/Useful-Info) so you know what's there when you need it!
 
 # Commercialisation
 
@@ -20,6 +20,6 @@ The lab believes in the value of developing commercialisable research. We strong
 
 # Useful info for computational researchers
 
-- [Cloud computing](https://github.com/neurogenomics/labwiki/wiki/Cloud-Computing) and working with [Google Cloud Platform](https://osf.io/6w7f9/wiki/Working%20with%20Google%20Cloud%20Platform/)
+- [Cloud computing](https://github.com/neurogenomics/labwiki/wiki/Cloud-Computing) and working with [Google Cloud Platform](https://github.com/neurogenomics/labwiki/wiki/Working-with-Google-Cloud-Platform)
 - Notes on using lab tools including [MAGMA_Celltyping]()
 - Notes on using [Nextflow and NF-Core](https://github.com/neurogenomics/labwiki/wiki/NextFlow)
