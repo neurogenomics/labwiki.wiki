@@ -146,7 +146,7 @@ You can pass profiles to Nextflow in several ways.
 nextflow run nf-core/atacseq <other_arguments> -profile imperial
 ``` 
 
-2. `-c`: Pass a local version of the config file can be passed to `-c`: 
+2. `-c`: A local version of the config file can be passed to `-c`: 
 ```
 nextflow run nf-core/atacseq <other_arguments>  -c /path/to/your/custom.config
 ```
