@@ -2,8 +2,11 @@ Since Nextflow is ran on terminal directly (for instance, Nextflow run -xxx.nf) 
 Sample .pbs master job file should look something like this: 
 
 `#PBS -l walltime=00:30:00
+
 #PBS -l select=1:ncpus=1:mem=2gb
+
 module load nextflow/20.01.0
+
 nextflow -C nextflow.config run example.nf `
 
 Simply `qsub master_job.pbs`to the terminal and you are good to go. 
