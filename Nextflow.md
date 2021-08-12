@@ -227,7 +227,7 @@ All nf-core pipelines can be used with Singularity by specifying `-profile singu
 
 ### Downloading the singularity image in advance
 
-On Imperial HPC, Nextflow pipelines often don't work if you haven't downloaded the singularity image in advance. They will hang indefinitely at the stage where the image is downloaded:
+On Imperial HPC, Nextflow pipelines often don't work if you haven't downloaded the singularity image in advance. Instead, they may hang indefinitely when the image is being downloaded:
 ```
 2020/12/14 18:19:52 info unpack layer: sha256:3d98cc5df0f94e423e4855ac17be437fe31d30a5827a
 INFO:  Creating SIF file...
