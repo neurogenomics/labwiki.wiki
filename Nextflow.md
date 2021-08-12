@@ -43,7 +43,9 @@ While this is a noble ideal, there are often some additional steps that need to 
 
 # Nextflow on Imperial HPC
 
-Imperial HPC limits the number of jobs you can submit at once to 50. Therefore, you need to tell Nextflow not to submit more than 50 jobs at a time. This is already implemented in the [imperial](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [imperial_mb](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config) profiles. 
+## 50-job limit
+
+Imperial HPC limits the number of jobs you can run concurrently to 50. Therefore, you need to tell Nextflow not to submit more than 50 jobs at a time. This is already implemented in the [imperial](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [imperial_mb](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config) profiles. 
 
 However, if you're not using these profiles, you'll need to add the following to your custom config.  Here we specify `49` to give us some extra room in case we want to run some other independent job:  
 ```
