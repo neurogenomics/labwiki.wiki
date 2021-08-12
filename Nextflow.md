@@ -226,6 +226,60 @@ INFO:  Creating SIF file...
 Therefore, it is usually better to download the singularity image outside of the pipeline and save in the same dir as the `cacheDir` path for the singularity option in the custom config file.
 
 
+# Connection issues
+
+If your connection to Imperial HPC is lost at some point while running a Nextflow pipeline, your pipeline will stop (though the jobs that were already submitted will keep running) because Nextflow runs on the login node by default (it only *submits* jobs to other nodes). You can think of the Nextflow software as a construction foreman, sending off his workers to do different jobs. If the foreman disappear, no new jobs can be assigned and the whole pipeline stops.
+
+This can be a problem when you have unstable internet, or HPC is having connection issues that day. Fortunately, there are several solutions to this. 
+
+## (a) tmux / screen
+
+`tmux` and `screen` are tools that come preinstalled on HPC and can be used to start "sessions". You can read more about how this works, but the main thing to know is that this means if you lose connection midway through an analysis, all processes will continue running without you. Once you do log back into HPC, you can resume this session and continue as if you never lost connection.
+
+Here's an example using `tmux` ([cheatsheet here](https://tmuxcheatsheet.com/)): 
+
+```
+# Start a new session called "rnaseq"
+tmux new -s rnaseq
+### Connection gets lost ###
+### Reconnect ####
+# Resume the session called "rnaseq"
+tmux a -t rnaseq
+```
+**NOTE**: A drawback to this approach is that your screen will get cut off so that you can only see a little bit of the pipeline output at a time (and you can't scroll up to see old output). This means that not all messages your pipeline produces (which can be very useful for monitoring progress/warnings) will be visible to you at any given time. However there are some workarounds to this described [here](https://www.freecodecamp.org/news/tmux-in-practice-scrollback-buffer-47d5ffa71c93/). Nextflow also generates log files which you can view: 
+```
+# See what hidden log files are available
+ls -lah
+cat .nextflow.log
+```
+
+
+## (b) qsub
+
+Another solution is to create a [.pbs] script as a master job to run Nextflow. After you submit this to HPC, the master job will run and Nextflow will then take care of all other job submissions (regardless of your connection). During this time, you can still use `qstat` to check the status of all of your Nextflow processes. 
+
+**NOTE**: A drawback to this approach is that your pipeline can only run as long as the `walltime` you request (set to 30 minutes in the example below). Request longer `walltime` if you expect your Nextflow pipeline to take longer. Another drawback is that you can't see any of the output messages Nextflow produces, unless you check the log file (see `tmux` example above).
+
+1. Create a master job submission file (<filename>.pbs), to run the Nextflow script `example.nf` e.g.: 
+```
+#PBS -l walltime=00:30:00
+#PBS -l select=1:ncpus=1:mem=2gb
+
+module load gcc/8.2.0
+NXF_OPTS='-Xms1g -Xmx4g'
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12/bin:$PATH
+export JAVA_HOME=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/nextflow-21.04.3.5560:$PATH 
+
+nextflow run example.nf 
+```
+
+2. Submit the master job:
+```
+qsub master_job.pbs
+```
+
+
 # Nextflow on the cloud 
 
 ## NextFlow on Google Cloud Life Sciences Platform (GCP)
@@ -237,14 +291,3 @@ Follow the guide [here](https://cloud.google.com/life-sciences/docs/tutorials/ne
 This repo explains how to do it: 
 [Terraform template to create AWS resources to execute jobs using nextflow](https://github.com/independentdatalab/tf-aws-env-nf)
 
-## SSH connection timed out problem on PBS for Nextflow problem 
-
-Since Nextflow is ran on terminal directly (for instance, Nextflow run -xxx.nf) and there is no need to qsub anything. This is usually fine but for very long pipelines that needs a long wall time. A potential problem is that the ssh connection could be timed out. Therefore, a solution for this kind of problem, to use a create a [.pbs] script as a master job for nextflow. After you submit this to the HPC, the master job will run and Nextflow will then take care of job submissions etc, and there is no need to worry about ssh connection lost problems. You could still qstat to check all of your nextflow processes's status, whether they have ran or not etc. 
-Sample .pbs master job file should look something like this: 
-```
-#PBS -l walltime=00:30:00
-#PBS -l select=1:ncpus=1:mem=2gb
-module load nextflow/20.01.0
-nextflow -C nextflow.config run example.nf 
-```
-Simply `qsub master_job.pbs`to the terminal and you are good to go. 
