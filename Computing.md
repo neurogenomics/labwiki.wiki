@@ -19,7 +19,7 @@ A version of RStudio is installed on the computing cluster and can be accessed t
 ### Create interactive jobs on the cluster
 ## Installing software on the cluster
 
-If you want an R package installed and there's something that needs root permissions to setup, then request that it be installed via (ASK)[https://imperial.service-now.com/ask?id=sc_home].
+If you want an R package installed and there's something that needs root permissions to setup, then request that it be installed via [ASK](https://imperial.service-now.com/ask?id=sc_home).
 
 You might want to try joining [RCS Slack](https://join.slack.com/t/imperialsrscommunity/shared_invite/zt-e6e02hwh-ex8tqtlzVUL~CltktSQPnw) and raising the issue there.
 
