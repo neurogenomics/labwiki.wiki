@@ -198,13 +198,24 @@ process {
 ```
  
 
-## Order of Nextflow configs/profiles matters!
+## Order of Nextflow configs/profiles matters! 
+
+### `-c` and `-profile` 
 
 There's a lot of different ways you can pass configs and/or profiles to Nextflow. The way and order in which you provide can have different effects, so be aware.
 
 If multiple profiles are specified (e.g. `-profile singularity,Imperial`) Nextflow will give precedence to the first profile over the second (if they have an overlapping parameters). So in this example,`singularity` would overwrite any overlapping parameters specified in `imperial`.
 
 If you specify both `-c <custom_config>` and `-profile <institutional_profile>`, `-c` will always overwrite `-profile` (regardless of the order in which you specify -c and -profile arguments).
+
+### `-C` 
+
+Lastly, you can also supply uppercase `-C`, which overrides and ignores all other configs/profiles except the one supplied to `-C`: 
+```
+nextflow -C custom.config run example.nf
+```
+
+Note that unlike the previous examples, we're placing the `-C` argument *right after* `nextflow` (as opposed to after `run` like lowercase `-c`). `-C` can only be used in this way.
 
 [Here's a 15 minutes video about configs](https://www.youtube.com/watch?v=cXBYusdjrc0&feature=youtu.be).
 
