@@ -47,7 +47,7 @@ While this is a noble ideal, there are often some additional steps that need to 
 
 Imperial HPC limits the number of jobs you can run concurrently to 50. Therefore, you need to tell Nextflow not to submit more than 50 jobs at a time. This is already implemented in the [imperial](https://github.com/nf-core/configs/blob/master/conf/imperial.config) and [imperial_mb](https://github.com/nf-core/configs/blob/master/conf/imperial_mb.config) profiles. 
 
-However, if you're not using these profiles, you'll need to add the following to your custom config.  Here we specify `49` to give us some extra room in case we want to run some other independent job:  
+However, if you're not using these profiles, you'll need to add the following to your custom config.  Here we specify `49` to give us some extra room in case we want to run one other independent job:  
 ```
 executor {
   $pbspro {
@@ -58,11 +58,9 @@ executor {
 
 ## Make sure you've ended previous jobs
 
-Ending Nextflow runs early (intentionally or due to lost connection to HPC) does not necessarily mean that the jobs it submitted to HPC have been cancelled. This means that if you try to run Nextflow again after an interrupted attempt, both you may end up having more than the max allowed job submissions to HPC at once (>50 jobs).
+Ending Nextflow runs early (intentionally or due to lost connection to HPC) does not necessarily mean that the jobs it submitted to HPC have been cancelled. This means that if you try to run Nextflow again after an interrupted attempt, you may end up having more than the max allowed job submissions to HPC at once (>50 jobs).
 
-Therefore, you must first make sure your other jobs are deleted first, using the steps below. Not performing these steps first can cause subsequent Nextflow runs to become incredibly slow
-and eventually crash with the error `Limit of 50 concurrent jobs reached`, even when you have
-set the `queueSize = 49` arg in your custom config.
+Therefore, you must first make sure your other jobs are deleted first, using the steps below. Not performing these steps first can cause subsequent Nextflow runs to become incredibly slow and eventually crash with the error `Limit of 50 concurrent jobs reached`, even when you have set the `queueSize = 49` arg in your custom config.
 
 1. View info on your current job submissions:  
 ```
@@ -74,7 +72,7 @@ qstat
 oldjobs=`qselect -u $USER`
 ```
 
-2. (b) Alternatively, you can be more selective and search for a substring in the qstat output:  
+2. (b) Alternatively, you can be more selective and search for a substring in the qstat output ("nf-NFCORE" in this case):  
 ```
 oldjobs=`qstat -t | column -t | grep "nf-NFCORE" |  awk 'NR>2 {print $1}'`
 ```  
@@ -190,6 +188,7 @@ process {
         withLabel:process_long {
                 time = 72.h
          } 
+        // Change a specific process by name
         withName:TRIMGALORE {
             cpus = 32
             memory = 62.GB
@@ -203,13 +202,17 @@ process {
 
 There's a lot of different ways you can pass configs and/or profiles to Nextflow. The way and order in which you provide can have different effects, so be aware.
 
-If multiple profiles are specified (e.g. -`profile singularity,Imperial`) Nextflow will give precedence to the first profile over the second (if they have an overlapping parameters). So in this example,`singularity` would overwrite any overlapping parameters specified in `imperial`.
+If multiple profiles are specified (e.g. `-profile singularity,Imperial`) Nextflow will give precedence to the first profile over the second (if they have an overlapping parameters). So in this example,`singularity` would overwrite any overlapping parameters specified in `imperial`.
 
 If you specify both `-c <custom_config>` and `-profile <institutional_profile>`, `-c` will always overwrite `-profile` (regardless of the order in which you specify -c and -profile arguments).
 
 [Here's a 15 minutes video about configs](https://www.youtube.com/watch?v=cXBYusdjrc0&feature=youtu.be).
 
 ## Singularity 
+
+Using a [Singularity](https://sylabs.io/singularity/) container is the best way to get your Nextflow pipeline working reliably in different computing environments, as it contains all of the necessary software (with the correct versions) to run the pipeline. They can even be used to run Docker (another container application that isn't usually supported on HPC's).
+
+All nf-core pipelines can be used with Singularity by specifying `-profile singularity`. They can also be found on [DockerHub](https://hub.docker.com/). 
 
 ### Downloading the singularity image in advance
 
