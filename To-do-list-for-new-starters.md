@@ -14,8 +14,6 @@ Join the journal club's mailing list: https://groups.google.com/forum/#!forum/lo
 
 Join the lab's mailing list: https://groups.google.com/forum/#!forum/neurogenomics-lab
 
-We also have [the group's Slack channel](http://neurogenomics-group.slack.com/) although this is being phased out. Please note that the neurogenomics slack channel has numerous non-Imperial people, so avoid posting in channels that have excessive numbers of users; private channels should be used for most things. Create a new channel if you don't think existing ones are relevant to your project. .
-
 Read about our reason's for supporting [open science](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20why%3F/) and [what you can do to support it](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20how%3F/).
 
 Take a look at the [Useful Info](https://osf.io/6w7f9/wiki/Useful%20Info/) page. There may be something there you want to know!
