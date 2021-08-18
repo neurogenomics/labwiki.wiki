@@ -20,3 +20,85 @@ It generally takes a long time to queue for jobs (but this can be overcome by pa
 
 # Large-mem jobs (with cpu multiple of 10 and memory mulitple of 120) which are sent to ax4 frequently fail due to exceeding cpu quota.
 A recent meeting with Santiago revealed that ax4 is going to retire really soon and some newer machines will replace the large-mem job but I have my doubts. 
+
+# Useful Info
+
+Santiago from ICT had the following recommendation during a recent (Q2 2021) slow HPC day: -
+
+```
+There is an ongoing issue with the filesystem. Comms were sent regarding this on 27/04/2021 (see attached).
+
+Unfortunately there is no quick or easy fix. 
+
+The best approach would be to try and connect to another login-node, they are:
+
+login-7.hpc.ic.ac.uk
+login-6.hpc.ic.ac.uk
+login-5.hpc.ic.ac.uk
+login-4.hpc.ic.ac.uk
+ Lastly, can you check you are not doing any of the following as these can cause slowness even if there is no underlying technical issue.
+
+* A large number (>10,000) of files in a single directory. Any listing operations or wildcard operations (such as grep *) will be significantly slowed by many files in a directory.
+* In programming. Do not open a file then write a small amount of data then close many times a second. Always write to files in large chunks if at all possible.
+* Using small files. Any file < 8M will not leverage parallel access to disks and as such will only go the speed of a single disk.
+```
+
+## Some background to the HPC issues
+
+From an e-mail sent by Simon Clifford on 27/04/2021
+
+```
+Hello all,
+
+This email has two parts.  The first is about the ongoing issues with
+the Research Data Service (RDS), the second is about our email
+communications.
+
+The RDS is what provides around 11 petabytes of data storage space to
+the HPC cluster's nodes and logins.  It is also accessible as a shared
+drive.  For over a year now it has been suffering an assortment of
+problems which I will now try to explain.
+
+In 2019 we implemented a new parallel storage filesystem, called GPFS,
+designed to scale to our workloads.  It immediately exposed problems
+with some of the infrastructure switches of the cx2 nodes, which caused
+system instability.  These switches should have worked, but didn't.  It
+is not possible to replace, repair or work around them.
+
+As a temporary measure a simpler filesystem, NFS, was put in place
+across the entire cluster.  NFS does not perform well at the scale of
+our systems, but it is in some ways less sensitive to network
+instability.  Most of the issues currently being experienced on the
+cluster now are due to NFS struggling to keep up.
+
+The best solution is to work towards enabling GPFS on the new cx3 nodes
+leaving older nodes on NFS.  The reduced load on NFS should make its
+lack of scalability irrelevant.  Work has been ongoing to implement
+this; a major blocker is that the new infrastructure has been put into
+our network using only IPv6 addresses and this causes conflicts with
+our existing mixed IPv4 / IPv6 kit.  A "big bang" implementation of the
+network redesign would necessitate an outage of several weeks so we
+have instead been using an incremental strategy in order to keep the
+system available as much as possible.  This has introduced some
+unforeseen issues which you will have noticed over the last few weeks.
+ICT Networks, IBM, and others are assisting in resolving these.  We
+anticipate the migration of cx3 to GPFS should be complete before the
+end of May.
+
+Please be reassured that none of these issues will affect the safety of
+your data.  And while they are very frustrating, for most running jobs
+the 'hangs' are not terminal -- the job will just wait until the
+storage is available again.
+
+Regarding the RCS's communications: it has become apparent, through
+some feedback that we are not communicating enough to our users.  We
+apologise for this.  We are still quite understaffed, and when a crisis
+appears our instincts are to fix it as soon as possible.  Spending time
+notifying our users beyond a brief line on the status page
+(https://api.rcs.imperial.ac.uk/service-status) is perceived as time
+not spent addressing the problem.  However, this mailing list is almost
+unused, apart from reminders of service outages.  We intend to use it
+more on matters that will still be strictly relevant to the cluster and
+RDS, addressing service issues and software installs as well as
+maintenance.  We will be guided by your feedback on this.
+```
