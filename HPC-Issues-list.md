@@ -4,6 +4,7 @@ We need to detail a list of issues that people have using the Imperial HPC so th
 ## running the HelloWorld tutorial takes 30 mins to queue sometimes
 ## you cannot queue more than 50 jobs at a time which is absurd)
 See some related notes here: [[NextFlow]]
+Normally, on the HPC you can run job arrays, which allow you to run up to 10,000 jobs at a time. Essentially these are all put into the queue at the same time and whenever space becomes available for the job parameters you have specified then these jobs run. You can't do this with Nextflow, however, I believe this is a Nextflow limitation and not HPC. 
 
 # RStudio server cannot be launched with user-specified amounts of RAM
 Chris Cave-Ayland (RCS team) noted: 
