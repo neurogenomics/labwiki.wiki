@@ -57,12 +57,12 @@ If you get the error `cannot execute binary file: Exec format error` when trying
 
 # Setting permissions
 
-Sometimes you'll need root permissions to modify certain files or run certain commands. You'll need to do this outside the docker container (in your computer's Terminal/command line).
+Sometimes you'll need root permissions to modify certain files or run certain commands. You'll need to do this outside the docker container (in your computer's Terminal/command line), or change the file permissions from outside the Docker container.
 
 First find the randomly assigned name of your Docker image (e.g. "upbeat_kowalevski") in the Docker Desktop application. Then, in the command line, you can change file permissions like so:
 
 ```
-docker exec -t -i <docker_image_name> chmod chmod +x <path/to/file>
+docker exec -t -i <docker_image_name> chmod +x <path/to/file>
 ```
 
 You can also change permissions to many files/folders at once using the following command: 
