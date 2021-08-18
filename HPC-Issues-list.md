@@ -15,4 +15,4 @@ Chris Cave-Ayland (RCS team) noted:
 I'd previously asked if it would be possible to launch new RStudio instances on dedicated nodes. They said they had an idea for how this could be done, but they couldn't spend any time implementing this anytime soon.
 
 # The login nodes can be laggy
-It generally takes a long time to queue for jobs (but this can be overcome by paying for priority)
+It generally takes a long time to queue for jobs (but this can be overcome by paying for priority). Not really, I've used express queue but with large-mem jobs the waiting time for even express queue can be quite long and at times hold for 3 days. 
