@@ -1,7 +1,7 @@
 
 Generate a Docker image with R and Rstudio installed.
 
-## From almurphy/scfdev
+# From almurphy/scfdev
 
 [Alan Murphy](https://github.com/Al-Murphy) created a Docker container that has RStudio, Bioconductor and the R package [scFlow](https://github.com/nf-core/scflow) installed. Additionally, this container is optimised to enable much master installation of R packages \(~8x faster than default\). 
 
@@ -27,7 +27,7 @@ docker run \
 
 6. Log into RStudio within the browser \(username: _rstudio_, password: _scflow_\). You can now modify the docker image \(e.g. installing new packages\) and these changes will be saved even after exiting.
 
-## From bioconductor
+# From bioconductor
 
 [Bioconductor also distributes a similar Docker container](https://www.bioconductor.org/help/docker/) \(albeit without scFlow and not optimised for fast R package installation\).
 
@@ -55,11 +55,27 @@ docker exec -t -i upbeat_kowalevski chmod +x /bin/magma
 
 If you get the error `cannot execute binary file: Exec format error` when trying to run the executable, this probably indicates you added the executable for the wrong OS platform. Note that the OS within your Docker image can be different from the OS your computer runs on.
 
-## Setting token access
+# Setting permissions
+
+Sometimes you'll need root permissions to modify certain files or run certain commands. You'll need to do this outside the docker container (in your computer's Terminal/command line).
+
+First find the randomly assigned name of your Docker image (e.g. "upbeat_kowalevski") in the Docker Desktop application. Then, in the command line, you can change file permissions like so:
+
+```
+docker exec -t -i <docker_image_name> chmod chmod +x <path/to/file>
+```
+
+You can also change permissions to many files/folders at once using the following command: 
+
+```
+docker exec -t -i <docker_image_name> chmod -R u=rwx,go=rx <path/to/folder>
+```
+
+# Setting token access
 
 When setting up a new Docker env, you'll have to set up a new  .Renviron file.
 
-### Step 1. 
+## Step 1. 
 
 You only need to do this once. After that, you can just copy and paste the contents of the .Renviron file outside of your container into the .Renviron file inside your container.
 
@@ -68,7 +84,7 @@ You only need to do this once. After that, you can just copy and paste the conte
 usethis::create_github_token()
 ```
 
-### Step 2. 
+## Step 2. 
 
 Now modify the .Renviron file within your container: 
 
