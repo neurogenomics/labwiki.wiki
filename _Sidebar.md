@@ -1,4 +1,4 @@
-[[Home]]
-[[To do list for new starters]]
-[[Computing]]
-* [[Cloud Computing]]
+* [[Home]]
+* [[To do list for new starters]]
+* [[Computing]]
+** [[Cloud Computing]]
