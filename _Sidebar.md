@@ -1,4 +1,28 @@
 * [[Home]]
+* [[Useful Info]]
 * [[To do list for new starters]]
+  * [[Courses and forms for new experimental staff and students]]
+  * [[Commercialisation and startups]]
+  * [[Lab organisational profiles online]]
+  * [[Learning to program in R]]
+  * [[Training Opportunities]]
+* [[Reccomended Reading]]
 * [[Computing]]
   *  [[Cloud Computing]]
+  *  [[Docker]]
+  *  [[Creating a Bioconductor package]]
+  *  [[HPC Issues list]]
+  *  [[Nextflow]]
+  *  [[Shared tools on Imperial HPC]]
+  *  [[VSCode Live Share]]
+  *  [[Working with Google Cloud Platform]]
+* Lab software
+  *  [[MAGMA_Celltyping]]
+* Genetics
+  *  [[GWAS Summary Statistics]]
+* Reproducibility
+  *  [[Reproducible bioinformatics: how?]]
+  *  [[Reproducible bioinformatics: why?]]
+* [[The Lab Website]]
+* Lab resources
+  *  [[Threadripper workstation]]
