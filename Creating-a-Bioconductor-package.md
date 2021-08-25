@@ -432,10 +432,11 @@ account. Once you add your SSH keys to your github account,
 please resubmit your issue. We require SSH keys to be
 associated with the github username <username>.  
 
-You may also face errors in your package(s) throughout this process. These need to be resolved, the version of your package bumped and pushed to your git repository and the bioconductor git repository. Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git with the following command to trigger a new build:
+You may also face errors in your package(s) throughout this process. These need to be resolved, the version of your package bumped and pushed to bioconductor git repository and your git repository master branch (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build:
 
 ```
 git push upstream master
+git push origin master
 ```
 
 
