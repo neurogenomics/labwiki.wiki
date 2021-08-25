@@ -452,6 +452,9 @@ If you get the error `error: failed to push some refs to 'git@git.bioconductor.o
 
 ### Troubleshooting Bioconductor write access
 
+First, have a read through the following [guide](https://bioconductor.org/developers/how-to/git/new-package-workflow/) and [FAQ](https://www.bioconductor.org/developers/how-to/git/faq/) and see if there's anything you may have missed.
+
+If the problem persists, here's solutions for two different scenarios.
 
 #### Scenario 1
 
