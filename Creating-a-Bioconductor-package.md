@@ -450,7 +450,7 @@ git push origin master
 
 If you get the error `error: failed to push some refs to 'git@git.bioconductor.org:packages/<package_name>.git'` try replacing `master` with `main:master`, as suggested in [Step 5 here](https://bioconductor.org/developers/how-to/git/new-package-workflow/).
 
-### Troubleshooting write Bioconductor write access
+### Troubleshooting Bioconductor write access
 
 
 #### Scenario 1
