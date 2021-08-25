@@ -422,22 +422,92 @@ AdditionalPackage: https://github.com/username/repositoryname
 
 This is described in more detail [here](https://github.com/Bioconductor/Contributions/blob/master/CONTRIBUTING.md#submitting-related-packages). Note that the [Bioconductor devel mailing list](https://stat.ethz.ch/mailman/listinfo/bioc-devel) is a great resource where you can email questions about your R Bioconductor package development and anyone in the community can reply and help. Think of it as Stack Overflow for Bioconductor development.
 
-Before submitting to Bioconductor for the **first time**, make sure:
- - In your DESCRIPTION file, set `Version: 0.99.0`.
- - Make sure you've [set up SSH keys ](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)with your GitHub account first. Otherwise **bioc-issue-bot** will reply:
+Before submitting to Bioconductor for the **first time**:
+ 1. In your DESCRIPTION file, set `Version: 0.99.0`.
+ 2. Make sure you've [set up SSH keys ](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)with your GitHub account first. Otherwise **bioc-issue-bot** will reply:
  > Add SSH keys to your GitHub account. SSH keys will are used
 to control access to accepted Bioconductor packages. See
 these instructions to add SSH keys to your GitHub
 account. Once you add your SSH keys to your github account,
 please resubmit your issue. We require SSH keys to be
-associated with the github username <username>.  
+associated with the github username <username>.
+ 3. Register the SSH key with Bioconductor via the [BiocCredentials app](https://git.bioconductor.org/BiocCredentials). You'll need to create a new account the first time.
+ 4. `git fetch --all`
+ 5.
 
-You may also face errors in your package(s) throughout this process. These need to be resolved, the version of your package bumped and pushed to bioconductor git repository and your git repository master branch (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build:
+
+Then:
+```
+git fetch --all
+```
+
+You may also face errors in your package(s) throughout this process. These need to be resolved, the version of your package bumped and pushed to *bioconductor git repository* and then your *git repository master branch* (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build. :
 
 ```
 git push upstream master
 git push origin master
 ```
+
+If you get the error `error: failed to push some refs to 'git@git.bioconductor.org:packages/<package_name>.git'` try replacing `master` with `main:master`, as suggested in [Step 5 here](https://bioconductor.org/developers/how-to/git/new-package-workflow/).
+
+### Troubleshooting write Bioconductor write access
+
+
+#### Scenario 1
+
+When trying to run `git fetch --all`, you might get the following error. 
+```
+Fetching origin
+Fetching upstream
+/home/rstudio/.ssh/config: line 3: Bad configuration option: usekeychain
+/home/rstudio/.ssh/config: terminating, 1 bad configuration options
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+error: Could not fetch upstream
+```
+**Solution**:  
+This can be resolved by adding `IgnoreUnknown UseKeychain` to your `~/.ssh/config` file, as shown [here](https://stackoverflow.com/questions/47455300/ssh-config-bad-configuration-option-usekeychain-on-mac-os-sierra-10-12-6). 
+
+#### Scenario 2
+
+Here's another error you might encounter when running `git fetch --all`. This means Bioconductor can't find the SSH key that you registered with GitHub set up *before* you submitted your package to Bioconductor (following [these steps](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent)). Or simply that the SSH key is not in the expected location (e.g. if you created it from within a Docker container, but not you're trying to run it in your Terminal outside of that Docker container). 
+```
+Fetching origin
+Fetching upstream
+git@git.bioconductor.org: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+error: Could not fetch upstream
+```
+**Solution**:  
+
+Find the key that you previously registered with GitHub. You can list which keys you have available with `ls -al ~/.ssh`. In the example below, it is named `id_ed25519.pub`, but your might have a slightly different name. Now copy the relevant key to the new location that you want to have Bioconductor write access from, for example:
+```
+#### Within Docker container's Terminal ####
+# Copy  the SSH key to some mounted volume that you can easily find from outside of Docker
+scp  ~/.ssh/id_ed25519.pub /Desktop 
+#### Within the default Terminal outside of Docker ####
+# Copy the SSH key to the root ssh folder
+scp  ~/Desktop/id_ed25519.pub /Desktop ~/.ssh/
+```
+Lastly, you need to edit the `~/.ssh/config` file outside of the Docker (or whatever environment you've decided to copy it into):
+```
+nano ~/.ssh/config
+``` 
+Now add the following bit of code to `~/.ssh/config`:
+```
+Host git.bioconductor.org
+	HostName git.bioconductor.org
+	IdentityFile ~/.ssh/id_ed25519
+	User git
+```
+
+You should now have write access to Bioconductor from outside of Docker!
+
 
 
 ## 6. Bioconductor - Future development
