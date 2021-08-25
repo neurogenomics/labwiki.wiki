@@ -24,10 +24,13 @@ As most people would generally have their R code wrote (most likely scattered ac
 
 		`styler::style_pkg(transformers = styler::tidyverse_style(indent_by = 4))`
 	
-	* When shortening lines to go below 80, make sure if inside `()` tab next line. If inside anything else e.g. `{} []` don't. For example:
-		`apply(something,
-						tosomething)`
-	
+	* When shortening lines to go below 80, make sure if inside `()` you can return to the next line. If inside anything else e.g. `{} []` don't. For example:
+		```
+                apply(something,
+		```	
+		```
+                         `tosomething)`
+		```	
 	* Also don't go next line on a `%in%`, this will cause an error with the tab check. For example, this is fine:
 		`mypkg::myPackageData[`
 		`mypkg::myPackageData$data_type %in% a_vector, ]`
