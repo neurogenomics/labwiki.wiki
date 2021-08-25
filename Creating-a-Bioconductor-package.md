@@ -432,14 +432,7 @@ account. Once you add your SSH keys to your github account,
 please resubmit your issue. We require SSH keys to be
 associated with the github username <username>.
  3. Register the SSH key with Bioconductor via the [BiocCredentials app](https://git.bioconductor.org/BiocCredentials). You'll need to create a new account the first time.
- 4. `git fetch --all`
- 5.
-
-
-Then:
-```
-git fetch --all
-```
+ 4. `git fetch --all` 
 
 You may also face errors in your package(s) throughout this process. These need to be resolved, the version of your package bumped and pushed to *bioconductor git repository* and then your *git repository master branch* (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build. :
 
