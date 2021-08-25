@@ -412,7 +412,7 @@ There are some other nuiances to creating ExperimentHub/statistical packages for
 
 
 ## 5. Submitting to Bioconductor
-So you are finally at the stage where you can submit your package to Bioconductor to be reviewed. To do this simply create a new Issue on the [`Bioconductor/Contributions` GitHub repo](https://github.com/Bioconductor/Contributions/issues), following the posted directions and replying to reviewer's comments.
+So you are finally at the stage where you can submit your package to Bioconductor to be reviewed. To do this simply create a new Issue on the [`Bioconductor/Contributions` GitHub repo](https://github.com/Bioconductor/Contributions/), following the posted directions and replying to reviewer's comments.
 
 If you had to create a data package for with your statistical package (see **section 4.2**) you should create an issue for your data package first. This is necessary as the build for your statistical package will require the data package. Once the issue is created and the status shows up as `review in progress`, submit your statistical package to the same issue by commenting:
 
