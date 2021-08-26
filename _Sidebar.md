@@ -16,6 +16,7 @@
   *  [[Shared tools on Imperial HPC]]
   *  [[VSCode Live Share]]
   *  [[Working with Google Cloud Platform]]
+  *  [[R markdown]]
 * Lab software
   *  [[MAGMA_Celltyping]]
 * Genetics
