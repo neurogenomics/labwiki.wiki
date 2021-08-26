@@ -2,7 +2,13 @@ Where ever possible, your analyses should be documented in the form of R markdow
 
 There are some things that increase the usability of these in the future, e.g...
 
+# Always share the data frame underlying figures as a data table
+
+It will often be desirable to regenerate figures in the future
+
 # Add download buttons to tables
+
+Otherwise it can be annoying in the future trying to regenerate new versions of figures
 
 ```
 #' Interactive DT
