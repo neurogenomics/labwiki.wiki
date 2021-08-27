@@ -16,7 +16,7 @@ This makes it extremely easy to push your latest results to GitHub, and then imm
 
 ## 2. Always share the data used to generate figures as a data table.
 
-It will often be desirable to regenerate figures in the future
+It will often be desirable to regenerate figures in the future. Therefore, providing the data that was fed directly into the (ggplot) plotting function (not just the raw, pre-processed data) is really helpful. In the next step, we list several ways to do this.
 
 ## 3. Add download buttons to tables
 
@@ -28,7 +28,7 @@ That said sharing very large datasets via the interactive table is a bad idea be
 
 Instead, you can just provide an interactive header or subset of the data in the interactive data table, and then right below provide the link to the full dataset stored on GitHub (e.g. [here](https://github.com/neurogenomics/orthogene/blob/main/data/exp_mouse.rda)) or elsewhere, so long as it's publicly accessible to anyone who clicks it. 
 
-You can even provide a link that downloads the data as soon as the user clicks it, by instead right clicking the **Download** button on the upper right of the file's GitHub location and selecting "Copy Link Address", e.g. [here](https://github.com/neurogenomics/orthogene/blob/main/data/exp_mouse.rda).
+You can even provide a link that downloads the data as soon as the user clicks it, by instead right clicking the **Download** button on the upper right of the file's GitHub location and selecting "Copy Link Address", e.g. [here](https://github.com/neurogenomics/orthogene/raw/main/data/exp_mouse.rda).
 
 ### Code for interactive, downloadable tables in Rmarkdown
 
