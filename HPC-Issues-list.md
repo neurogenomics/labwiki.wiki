@@ -22,6 +22,24 @@ It generally takes a long time to queue for jobs (but this can be overcome by pa
 # Large-mem jobs (with cpu multiple of 10 and memory mulitple of 120) which are sent to ax4 frequently fail due to exceeding cpu quota.
 A recent meeting with Santiago revealed that ax4 is going to retire really soon and some newer machines will replace the large-mem job but I have my doubts. 
 
+# Large memory Queue for med-bio is not accepting jobs
+The med-bio queue for large memory jobs is no longer accepting submissions (15/09/21). The specs of the run I was trying to submit were:
+```
+#PBS -l walltime=186:00:00
+#PBS -l select=1:ncpus=950:mem=11400gb -q med-bio
+```
+This is necessary to rerun scRNA-Seq differential analysis job which needs to be run on multiple cores. The workaround is to run it on a non med-bio queue but this has the downside of a max runtime limit drop from 186 hours to 72 hours and also, the wait time for this queue is dramatically longer (~1 week versus <1 day). 
+
+This issue seems to be to do with the recent change over of nodes on the HPC but after contacting someone from the HPC team, they stated:
+
+>The pqmedbio-large queue should not be being affected, as its
+underlying hardware is not part of the refresh this time.  However it
+does seem that that queue is no longer accepting jobs.  It's possible
+something's got messed up in the queue definitions.  I'll take a look.
+
+I have yet to hear anything back. 
+
+
 # Useful Info
 
 Santiago from ICT had the following recommendation during a recent (Q2 2021) slow HPC day: -
