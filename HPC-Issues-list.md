@@ -1,5 +1,11 @@
 We need to detail a list of issues that people have using the Imperial HPC so they we can get them resolved. Please list/describe any issues that you have below.
 
+# You cannot run more than 50 jobs at a time
+
+Most of the queues (even throughput!) have a limit of 50 jobs at a time. This is crazy low. At the Sanger it would be common to run >400 jobs at a time and they'd all start near enough instantly.
+
+https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/computing/job-sizing-guidance/high-throughput/
+
 # HPC handles NextFlow badly
 ## running the HelloWorld tutorial takes 30 mins to queue sometimes
 ## you cannot queue more than 50 jobs at a time which is absurd)
