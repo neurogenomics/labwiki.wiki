@@ -27,3 +27,5 @@
 * [[The Lab Website]]
 * Lab resources
   *  [[Threadripper workstation]]
+* Administrative stuff
+  * [[Creating guest accounts for Imperial]]
