@@ -2,7 +2,7 @@ We need to detail a list of issues that people have using the Imperial HPC so th
 
 # You cannot run more than 50 jobs at a time
 
-Most of the queues (even throughput!) have a limit of 50 jobs at a time. This is crazy low. At the Sanger it would be common to run >400 jobs at a time and they'd all start near enough instantly.
+Most of the queues (even throughput!) have a limit of 50 jobs at a time (excluding array jobs). This is crazy low. At the Sanger it would be common to run >400 jobs at a time and they'd all start near enough instantly.
 
 https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/computing/job-sizing-guidance/high-throughput/
 
@@ -44,6 +44,8 @@ does seem that that queue is no longer accepting jobs.  It's possible
 something's got messed up in the queue definitions.  I'll take a look.
 
 I have yet to hear anything back. 
+
+**UPDATE** - thepqmedbio-large queue appears to be back up now (22/09/21), although I wasn't informed this was the case and haven't been given a reason as to why it went down in the first place.
 
 
 # Useful Info
