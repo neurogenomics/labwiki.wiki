@@ -30,3 +30,4 @@
 * Administrative stuff
   * [[Creating guest accounts for Imperial]]
   * [[MTAs and data sharing agreements at Imperial]]
+  * [[Booking a room for a meeting conference]]
