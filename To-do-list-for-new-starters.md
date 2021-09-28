@@ -12,7 +12,7 @@ Signup to present at the journal club: https://docs.google.com/spreadsheets/d/1x
 
 Create a Github account if you don't already have one: send me your username so I can add you to the group's project space (https://github.com/neurogenomics). Try to do all your work within a Github repository.
 
-Join the journal club's mailing list: https://groups.google.com/forum/#!forum/london-genomics-journal-club
+Join the neurogenomics seminar mailing list: https://groups.google.com/forum/#!forum/london-genomics-journal-club
 
 Join the lab's mailing list: https://groups.google.com/forum/#!forum/neurogenomics-lab
 
