@@ -8,6 +8,8 @@ Join the UKDRI slack channel once you have a DRI login, and sign up to the #lab-
 
 Send me a profile photo and a short bio paragraph to go on the [lab website](https://osf.io/6w7f9/wiki/The%20lab%20website/).
 
+Signup to present at the journal club: https://docs.google.com/spreadsheets/d/1xJLMnoU4vUrTTLBThYGCFEGFscsKKneR2ugYRWkZj9Q/edit?usp=sharing
+
 Create a Github account if you don't already have one: send me your username so I can add you to the group's project space (https://github.com/neurogenomics). Try to do all your work within a Github repository.
 
 Join the journal club's mailing list: https://groups.google.com/forum/#!forum/london-genomics-journal-club
