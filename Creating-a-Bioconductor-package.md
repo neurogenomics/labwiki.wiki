@@ -97,21 +97,27 @@ Note you can run code coverage checks in R using:
 ```
 devtools::test_coverage()
 ```
-You can create a Github Action using a yaml file so your code coverage test (along with a `R CMD Check`) can be run when you push to github. See MungeSumstats [yaml](https://github.com/neurogenomics/MungeSumstats/blob/master/.github/workflows/R-CMD-check.yaml) for an example of how to do this.
+You can create a Github Action using a yaml file so your code coverage test (along with a `R CMD Check`) can be run when you push to github. See the [`MungeSumstats` GHA yaml](https://github.com/neurogenomics/MungeSumstats/blob/master/.github/workflows/R-CMD-check.yaml) for an example of how to do this.
 
 #### Notes on GitHub Actions checks
 There can be problems when using github actions: 
 - Taking too long to install packages can be a problem for GH Actions checks bc if they time out then the fail entirely. 
 - When running checks via your [GH Actions workflow](https://github.com/neurogenomics/orthogene/blob/main/.github/workflows/R-CMD-check.yaml), these checks are running on a server elsewhere. This means they don't have access to your local environmental variables, including `GITHUB_PAT` which lets you install remote R packages much faster. 
-[Brian Schilder](https://github.com/bschilder) can up with a solution to this:
+[Brian Schilder](https://github.com/bschilder) can up with a solution to this.
 - Speed up any packages installed by GitHub by first going to your repo's Setting --> Secrets, and creating a new secret named `PAT_GITHUB`. Note the reversal from the local variable name (*GITHUB_PAT*), since GH doesn't let you name Secrets starting with "GITHUB". 
-- Then, anytime you use `remotes::install_github(<repo_name>, auth_token="${{secrets.PAT_GITHUB}}")` in your code (eg [here](https://github.com/neurogenomics/orthogene/blob/55d840cdaa43e40e59a740966e8ddece4b3670b8/.github/workflows/R-CMD-check.yaml#L38)) this secret token can be used to speed up the installation process.
+- Then, add these as global variables in your GHA yaml so it can be used in all subsequent installations (see [here](https://github.com/neurogenomics/orthogene/blob/55d840cdaa43e40e59a740966e8ddece4b3670b8/.github/workflows/R-CMD-check.yaml#L38) for an example):
+```yaml
+    env:
+      R_REMOTES_NO_ERRORS_FROM_WARNINGS: true
+      GITHUB_PAT: ${{ secrets.PAT_GITHUB }}
+```
+ 
 
 ### 2.4 NEWS file
-A `NEWS.md` is a markdown file used to inform users of all changes in your package with version updates. This, of course, is more important to keep up-to-date once your package is live on Bioconductor but should also be included when first submitting your package. There is a fucntion in R to create this file:
+A `NEWS.md` is a markdown file used to inform users of all changes in your package with version updates. This, of course, is more important to keep up-to-date once your package is live on Bioconductor but should also be included when first submitting your package. There is a function in R to create this file:
 `usethis::use_news_md()`
 
-Or else simply create the file yourself and put it in the main package directory, in the same location as your DESCRIPTION and NAMESEPACE files. I like to use [Documentation](http://bioconductor.org/developers/package-guidelines/#news) as a reference for what should be included and how it should be laid out.
+Or else simply create the file yourself and put it in the main package directory, in the same location as your DESCRIPTION and NAMESPACE files. I like to use [Documentation](http://bioconductor.org/developers/package-guidelines/#news) as a reference for what should be included and how it should be laid out.
 
 You can check if your format is correct by running:
 ````
