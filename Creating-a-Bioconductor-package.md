@@ -105,7 +105,7 @@ There can be problems when using github actions:
 - When running checks via your [GH Actions workflow](https://github.com/neurogenomics/orthogene/blob/main/.github/workflows/R-CMD-check.yaml), these checks are running on a server elsewhere. This means they don't have access to your local environmental variables, including `GITHUB_PAT` which lets you install remote R packages much faster. 
 [Brian Schilder](https://github.com/bschilder) can up with a solution to this.
 - Speed up any packages installed by GitHub by first going to your repo's Setting --> Secrets, and creating a new secret named `PAT_GITHUB`. Note the reversal from the local variable name (*GITHUB_PAT*), since GH doesn't let you name Secrets starting with "GITHUB". 
-- Then, add these as global variables in your GHA yaml so it can be used in all subsequent installations (see [here](https://github.com/neurogenomics/orthogene/blob/55d840cdaa43e40e59a740966e8ddece4b3670b8/.github/workflows/R-CMD-check.yaml#L38) for an example):
+- Then, add these as global variables in your GHA yaml so it can be used in all subsequent installations (see [here](https://github.com/neurogenomics/orthogene/blob/89cd8dda9f10d34257433293ff2a2ebaacc32177/.github/workflows/R-CMD-check.yaml#L22) for an example):
 ```yaml
     env:
       R_REMOTES_NO_ERRORS_FROM_WARNINGS: true
