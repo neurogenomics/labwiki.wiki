@@ -44,3 +44,7 @@ In short, go here: `https://github.com/NathanSkene/neurogenomics-lab-website/tre
 ## Managing the site / DNS
 
 For instance, if you want to control who can login to the content management system then go to `https://app.netlify.com/teams/nathanskene/sites`
+
+## Invite / remove users who can access the content management system
+
+I did have Github authentification setup until 6th Oct 2021... But there doesn't seem to be any way to restrict the users which can login with that. Instead I switched to inviting users. This is managed via https://app.netlify.com/sites/modest-wing-c6e306/identity
