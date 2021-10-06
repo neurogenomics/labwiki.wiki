@@ -25,6 +25,11 @@ Copy works.bib into the root folder
 
 Run this command in terminal from root dir: `academic import --bibtex works.bib`
 
+## Adding a news post
+
+Create a new file/folder equivilent to:
+`neurogenomics-lab-website/content/post/welcome-di-hu-to-the-lab/index.md`
+
 ## Edit the homepage text
 Edit the contents of `/neurogenomics-lab-website/content/authors/admin`
 
