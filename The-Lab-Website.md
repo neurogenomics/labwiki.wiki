@@ -40,3 +40,7 @@ Edit the contents of `/neurogenomics-lab-website/content/authors/admin`
 The widgets/sections that are available are described [here](https://wowchemy.com/docs/page-builder/).
 
 In short, go here: `https://github.com/NathanSkene/neurogenomics-lab-website/tree/master/content/home` and toggle `active=true` and vica versa 
+
+## Managing the site / DNS
+
+For instance, if you want to control who can login to the content management system then go to `https://app.netlify.com/teams/nathanskene/sites`
