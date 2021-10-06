@@ -30,6 +30,8 @@ Run this command in terminal from root dir: `academic import --bibtex works.bib`
 Create a new file/folder equivilent to:
 `neurogenomics-lab-website/content/post/welcome-di-hu-to-the-lab/index.md`
 
+Or just use the [content management system](www.neurogenomics.co.uk/admin)
+
 ## Edit the homepage text
 Edit the contents of `/neurogenomics-lab-website/content/authors/admin`
 
