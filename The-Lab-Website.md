@@ -11,6 +11,16 @@ Please create a profile for yourself on the lab website. The website is managed 
 ## Change the categories of people (e.g. add bioinformatics)
 Edit in this doc: `https://github.com/NathanSkene/neurogenomics-lab-website/edit/master/content/home/people.md`
 
+## Importing publications from bibtex
+
+Use the academic-tool: `https://github.com/wowchemy/hugo-academic-cli`
+
+Goto Orcid and export to bibtex: `https://orcid.org/my-orcid`
+
+Copy works.bib into the root folder
+
+Run this command in terminal from root dir: `academic import --bibtex works.bib`
+
 # Editing major structural elements
 ## Add new types of sections / widgets
 The widgets/sections that are available are described [here](https://wowchemy.com/docs/page-builder/).
