@@ -25,6 +25,9 @@ Copy works.bib into the root folder
 
 Run this command in terminal from root dir: `academic import --bibtex works.bib`
 
+## Edit the homepage text
+Edit the contents of `/neurogenomics-lab-website/content/authors/admin`
+
 # Editing major structural elements
 ## Add new types of sections / widgets
 The widgets/sections that are available are described [here](https://wowchemy.com/docs/page-builder/).
