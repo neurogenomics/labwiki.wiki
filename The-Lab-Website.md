@@ -12,7 +12,7 @@ Please create a profile for yourself on the lab website. The website is managed 
 Edit in this doc: `https://github.com/NathanSkene/neurogenomics-lab-website/edit/master/content/home/people.md`
 
 # Editing major structural elements
-## Add new sections
-Described [here](https://wowchemy.com/docs/page-builder/).
+## Add new types of sections / widgets
+The widgets/sections that are available are described [here](https://wowchemy.com/docs/page-builder/).
 
 In short, go here: `https://github.com/NathanSkene/neurogenomics-lab-website/tree/master/content/home` and toggle `active=true` and vica versa 
