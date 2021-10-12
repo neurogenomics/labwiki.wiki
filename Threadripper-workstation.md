@@ -54,7 +54,14 @@ docker run
 -p 8787:8787 almurphy/scfdev
 ```  
 
-**Note**: Make sure you mount whatever folders you need access to from within Rstudio with one or more `-v` arguments
+**Notes**: 
+
+- Make sure you mount whatever folders you need access to from within Rstudio with one or more `-v` arguments.
+- Make sure you set your mounted file/folder permissions to be accessible by via the Rstudio server, e.g.: `chmod -R u=rwx,go=rwx <my_subfolder>/`  
+- If you encounter errors, check that you can run `docker run hello-world` successfully.  
+- If you get the error `docker: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/create: dial unix /var/run/docker.sock: connect: permission denied.
+See 'docker run --help'.` then run `newgrp docker` first. 
+- You can also add `newgrp docker` to your bash profile (`nano ~/.bashrc`) so you don't have to run it manually each time you login. 
 
 ## Changing the port number
 
