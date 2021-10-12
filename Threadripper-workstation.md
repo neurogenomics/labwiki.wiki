@@ -44,7 +44,7 @@ If you ever need to create a new Docker image, you can follow these steps before
 
 Here we will use the `scfdev` Docker container, which is stored on Docker Hub courtesy of Alan Murphy (see [here](https://github.com/neurogenomics/labwiki/wiki/Docker) for more details).
 
-To create the image, run the following in the Threadripper command line:
+To create the image, run the following in the Threadripper command line. 
 
 ```
 docker run 
@@ -54,10 +54,16 @@ docker run
 -p 8787:8787 almurphy/scfdev
 ```  
 
+
+
 **Notes**: 
 
 - Make sure you mount whatever folders you need access to from within Rstudio with one or more `-v` arguments.
 - Make sure you set your mounted file/folder permissions to be accessible by via the Rstudio server, e.g.: `chmod -R u=rwx,go=rwx <my_subfolder>/`  
+- Note that we mount the folder `/mnt/raid1` which is an 8TB hard drive connected to the Threadripper. It's preferable to use this as it has much more storage capacity than the main Threadripper storage (~750GB).
+
+**Troubleshooting**:  
+
 - If you encounter errors, check that you can run `docker run hello-world` successfully.  
 - If you get the error `docker: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/create: dial unix /var/run/docker.sock: connect: permission denied.
 See 'docker run --help'.` then run `newgrp docker` first. 
