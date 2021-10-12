@@ -36,7 +36,7 @@ Open the following link in your web browser:
 
 Then login using the following credentials:  
 `USERNAME: rstudio`  
-`PASSWORD: scflow`.
+`PASSWORD: scflow`  
 
 ## Creating the Docker image 
 
