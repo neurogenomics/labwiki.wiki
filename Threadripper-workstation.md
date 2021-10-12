@@ -25,19 +25,38 @@ Connect to the Threadripper via the command line \(Mac Terminal\) on your local 
 
 # Rstudio server
 
-Connect to an Rstudio docker image that is running on the Threadripper.
+You can interact with Rstudio on the Threadripper via your web browser, by accessing a Docker image that's running on the Threadripper.
 
-Open the following in your web browser and login using your Threadripper username/password.
+## Connecting to the Docker image
 
-[http://wmcr\-nskene.med.ic.ac.uk:8787/](http://wmcr-nskene.med.ic.ac.uk:8787/)
+Brian Schilder has already created an Rstudio Docker image and launched it so it can be used by anyone in the lab. 
 
-In order to set up a new image, or connect via a different port number. 
+Open the following link in your web browser:
+[http://129.31.68.96:8787/](http://129.31.68.96:8787/)  
 
-Here is an example using scFlow \(courtesy of Combiz Khozoie\);
+Then login using the following credentials:  
+`USERNAME: rstudio`  
+`PASSWORD: scflow`.
 
-In the case of the scFlow docker image, it runs rstudio server and hosts it on port 8787 \(inside the docker\).  This is typical of most docker images running rstudio server.  So I run the docker image with this command:
+## Creating the Docker image 
 
-`docker run -d -v $HOME:/home/rstudio/home -e ROOT=true -p 8787:8787 combiz/scflow-docker`
+If you ever need to create a new Docker image, you can follow these steps beforehand.
+
+Here we will use the `scfdev` Docker container, which is stored on Docker Hub courtesy of Alan Murphy (see [here](https://github.com/neurogenomics/labwiki/wiki/Docker) for more details).
+
+To create the image, run the following in the Threadripper command line:
+
+```
+docker run 
+-e PASSWORD=scflow 
+-d -v /mnt/raid1/:/home/rstudio/raid1 
+-e ROOT=true 
+-p 8787:8787 almurphy/scfdev
+```  
+
+**Note**: Make sure you mount whatever folders you need access to from within Rstudio with one or more `-v` arguments
+
+## Changing the port number
 
 This `-p 8787:8787`bit forwards the port from inside of the docker image to the workstation, so it's `-p <workstation_port>:<docker_port>`.  If you wanted to run a new docker image then you could, for example, change this to : `-p 8786:8787`and then connect to [http://wmcr\-nskene.med.ic.ac.uk:8786/](http://wmcr-nskene.med.ic.ac.uk:8786/) etc. \(may need to `sudo ufw enable 8786`  first\).
 
