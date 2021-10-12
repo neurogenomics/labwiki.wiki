@@ -54,13 +54,11 @@ docker run
 -p 8787:8787 almurphy/scfdev
 ```  
 
-
-
 **Notes**: 
 
 - Make sure you mount whatever folders you need access to from within Rstudio with one or more `-v` arguments.
 - Make sure you set your mounted file/folder permissions to be accessible by via the Rstudio server, e.g.: `chmod -R u=rwx,go=rwx <my_subfolder>/`  
-- Note that we mount the folder `/mnt/raid1` which is an 8TB hard drive connected to the Threadripper. It's preferable to use this as it has much more storage capacity than the main Threadripper storage (~750GB).
+- Note that we mount the folder `/mnt/raid1` which is an 8TB hard drive connected to the Threadripper. It's preferable to use this as it has much more storage capacity than the Threadripper's main hard drive (~750GB).
 
 **Troubleshooting**:  
 
