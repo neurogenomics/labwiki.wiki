@@ -65,7 +65,11 @@ See 'docker run --help'.` then run `newgrp docker` first.
 
 ## Changing the port number
 
-This `-p 8787:8787`bit forwards the port from inside of the docker image to the workstation, so it's `-p <workstation_port>:<docker_port>`.  If you wanted to run a new docker image then you could, for example, change this to : `-p 8786:8787`and then connect to [http://wmcr\-nskene.med.ic.ac.uk:8786/](http://wmcr-nskene.med.ic.ac.uk:8786/) etc. \(may need to `sudo ufw enable 8786`  first\).
+This `-p 8787:8787`bit forwards the port from inside of the docker image to the workstation, so it's `-p <workstation_port>:<docker_port>`.  If you wanted to run a new docker image then you could, for example, change this to : `-p 8786:8787`and then connect to [http://129.31.68.96:8786/](http://129.31.68.96:8786/) etc.
+
+**Notes**:
+
+- You may need to `sudo ufw enable 8786` first to ensure you can use that port.
 
 ---
 
