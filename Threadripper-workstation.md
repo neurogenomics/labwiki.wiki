@@ -1,5 +1,13 @@
 The following are ways to interact with and use Nathan Skene's [Threadripper workstation](https://www.lenovo.com/us/en/think-workstations/thinkstation-p-series-towers/ThinkStation-P620/p/33TS3TPP620) \(or really any computer\) remotely.
 
+# Saving your password
+
+Rather than entering your password every time you `ssh` login to the Threadripper, you can simply use ssh-keygen to do this once:
+```
+ssh-copy-id <username>@129.31.68.96
+```
+This will ask you for your Threadripper password. Afterwards you will no longer have to enter your password from your local computer.
+For a more detailed explanation, [see here](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password).
 
 # Preventing crashes
 
