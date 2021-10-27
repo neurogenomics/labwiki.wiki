@@ -293,7 +293,7 @@ Unfortunately, all the previous to move the large data files to a separate packa
 [1] "The following files are over 5MB in size: '.git/objects/pack/pack-db4454be53c159209494f1bc01ed91f01c0be0e0.pack'"
 `
 
-The work around is to delete history of these large data files from the statistical package. Note that these won't be retrievable using get so make sure to back them up separately before doing these steps. The below steps, taken from [here](https://rtyley.github.io/bfg-repo-cleaner/) walk through this process:
+The work around is to delete history of these large data files from the statistical package. Note that these won't be retrievable using git so make sure to back them up separately before doing these steps. The below steps, taken from [here](https://rtyley.github.io/bfg-repo-cleaner/) walk through this process:
 
 * Download [BFG repo-cleaner](https://rtyley.github.io/bfg-repo-cleaner/)
 
