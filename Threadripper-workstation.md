@@ -55,11 +55,12 @@ Here we will use the `scfdev` Docker container, which is stored on Docker Hub co
 To create the image, run the following in the Threadripper command line. 
 
 ```
-docker run 
--e PASSWORD=scflow 
--d -v /mnt/raid1/:/home/rstudio/raid1 
--e ROOT=true 
--p 8787:8787 almurphy/scfdev
+docker run \
+ -e PASSWORD=scflow \
+ -d \
+ -v /mnt/raid1/:/home/rstudio/raid1 \
+ -e ROOT=true \
+ -p 8787:8787 almurphy/scfdev
 ```  
 
 **Notes**: 
