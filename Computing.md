@@ -1,10 +1,10 @@
-### Learning to use the computing cluster:
+# Learning to use the computing cluster:
 
-To get access to the computing cluster, send me an email with your username and I'll add you.
+To get access to the computing cluster, send Nathan Skene an email with your username and he will add you.
 
-The Imperial CX1 cluster uses PBS as a job manager. PBS has many versions and it cannot neccesarily be assumed that a function you find in an online manual will work exactly as described there. The functions which work on the cluster are best found by typing ```man qstat``` while logged to an interactive session.
+The Imperial CX1 cluster uses PBS as a job manager. PBS has many versions and it cannot neccesarily be assumed that a function you find in an online manual will work exactly as described there. The functions which work on the cluster are best found by typing `man qstat` while logged to an interactive session.
 
-There is a [weekly HPC clinic](https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/support/attend-a-clinic/). I strongly recommend making use of this. You can turn up and experts will help you. Even if you are just unsure about sommething, go and speak to them. They are held in South Kensington but it's well worth going.
+There is a [weekly HPC clinic](https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/support/attend-a-clinic/). I strongly recommend making use of this. You can turn up and experts will help you. Even if you are just unsure about something, go and speak to them. They are held in South Kensington but it's well worth going.
 
 Imperial regularly runs a [beginner's guide to high performance computing course](https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/training/). If you have not previously used HPC you'll want to register for this as soon as possible. This can be done through their website:
 
@@ -15,6 +15,17 @@ Combiz wrote useful notes on using the HPC (how to login etc):
 
 A version of RStudio is installed on the computing cluster and can be accessed through your browser. This gives you access to a 24 core machine and is probably better than programming on your laptop.
 * https://rstudio.rcs.imperial.ac.uk/
+
+
+# Saving your password
+
+Rather than entering your password every time you `ssh` login, you can simply use ssh-keygen to do this once:
+```
+ssh-copy-id <username>@login.hpc.ic.ac.uk
+```
+This will ask you for your HPC password. Afterwards you will no longer have to enter your password from your local computer.
+For a more detailed explanation, [see here](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password).
+
 
 ### Create interactive jobs on the cluster
 ## Installing software on the cluster
