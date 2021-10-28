@@ -298,23 +298,25 @@ The work around is to delete history of these large data files from the statisti
 * Download [BFG repo-cleaner](https://rtyley.github.io/bfg-repo-cleaner/)
 
 * Clone a fresh copy of your repo, using the [`--mirror`](http://stackoverflow.com/q/3959924/438886) flag:
-	`
-	$ git clone --mirror git://myRepo/myPackage.git
-	`
+	```
+	git clone --mirror https://github.com/<username>/<repo_name>.git
+	```
 
 * Run the BFG to clean your repository up, note we want to remove everything over 5 MB, the Bioconductor size limit
-	`
-	java -jar path/to/bfg.version.no.jar --strip-blobs-bigger-than 5M myPackage.git
-	`
+	```
+	java -jar path/to/bfg.version.no.jar --strip-blobs-bigger-than 5M <repo_name>.git
+	```
 
 * Now change directory into your git package and garbage collect
-	`
-	$ cd some-big-repo.git
-	$ git reflog expire --expire=now --all && git gc --prune=now --aggressive
-	`
+	```
+	cd <repo_name>.git
+	git reflog expire --expire=now --all && git gc --prune=now --aggressive
+	```
 
 * Finally push the changes and clone a new repository and rerun the `BiocCheck` and this error should be gone:
-	`git push` 
+	```
+	git push
+	```
 
 This approach using the BFG didn't work for me as there were still large .rda (R data) files remaining in git history. If this happens to you, on the command line, go to your package folder and use the following approach. Note again, this is deleting from git history and is not reversible so be careful:
 
