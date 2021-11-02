@@ -2,7 +2,7 @@
 
 Due to the COVID-19 pandemic, the UK has eased some of its requirements for Tier 4 Student Visas. This is subject to change again in the future, but you can get up-to-date info on this topic at the UK Council for International Student Affairs [(UKCISA) website](https://www.ukcisa.org.uk/Information--Advice/Working/Student-work), specifically the section on [**Coronavirus (COVID-19) work concessions**](https://www.ukcisa.org.uk/Information--Advice/Working/Student-work#layer-6774), as well as the dedicated [Imperial College London website](https://www.imperial.ac.uk/study/international-students/visas-and-immigration/work-rules-during-your-studies/).
 
-Here is a brief of how the rules have changed over time for international students:
+Here is a brief summary of how the rules have changed over time for international students:
 
 * Pre-covid, it used to be that you had to be in the UK at least 9 out of 12 months per year to keep your student Visa. 
 * Then the UK government lifted that requirement during covid so that students could continue their studies remotely from outside the UK.  
