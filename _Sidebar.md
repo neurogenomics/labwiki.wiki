@@ -18,8 +18,6 @@
   *  [[VSCode Live Share]]
   *  [[Working with Google Cloud Platform]]
   *  [[R markdown]]
-* [[Analysis starter pack]]
-  *  [[10X multiome analysis overview/pointers]]
 * Lab software
   *  [[MAGMA_Celltyping]]
 * Genetics
