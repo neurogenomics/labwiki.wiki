@@ -1,3 +1,7 @@
+### Videos giving an overview of the field
+
+Possibly the quickest survey of the field available currently is in a series of videos made by Manolis Kellis. I suggest the videos on [Single cell genomics](https://youtu.be/KRM0hmba9Ns), [Regulatory genomics](https://youtu.be/KCn_99lXCs8), [GWAS](https://youtu.be/18nOsCsuSc4), [3D genomes](https://youtu.be/Ktmhh-l8vxQ),[LDSC, fine mapping & QTLs](https://youtu.be/KBOKhMehWGI)
+
 ### Learning computational biology
 
 See [these lectures](https://liulab-dfci.github.io/bioinfo-combio/index.html) prepared by Prof [Jia Liu](https://liugroup.us/) at Harvard for a good overview of computational biology. They cover everything from next gen sequencing through to single cell RNA-seq.
