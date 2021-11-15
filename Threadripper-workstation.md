@@ -75,6 +75,7 @@ docker run \
 - If you get the error `docker: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/create: dial unix /var/run/docker.sock: connect: permission denied.
 See 'docker run --help'.` then run `newgrp docker` first. 
 - You can also add `newgrp docker` to your bash profile (`nano ~/.bashrc`) so you don't have to run it manually each time you login. 
+- By default, Docker will stores all images within the main HD at: `/var/lib/docker`. However, this partition has limited storage. To change Docker's storage location to the much larger raid1 HD, have someone with admin permissions (i.e. Nathan Skene) [follow these steps](https://www.ibm.com/docs/en/cloud-private/3.2.x?topic=pyci-specifying-default-docker-storage-directory-by-using-bind-mount).
 
 ## Changing the port number
 
