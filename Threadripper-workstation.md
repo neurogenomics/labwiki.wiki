@@ -39,12 +39,6 @@ You can interact with Rstudio on the Threadripper via your web browser, by acces
 
 Brian Schilder has already created an Rstudio Docker image and launched it so it can be used by anyone in the lab. 
 
-Open the following link in your web browser:
-[http://129.31.68.96:8787/](http://129.31.68.96:8787/)  
-
-Then login using the following credentials:  
-`USERNAME: rstudio`  
-`PASSWORD: scflow`  
 
 ## Creating the Docker image 
 
