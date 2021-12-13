@@ -220,3 +220,11 @@ In command line:
     1. Note, unless you have root privileges, you can only kill processes that you started \(i.e. 
 
 htop is also quite handy for Macs, and can be easily installed via _[brew](https://formulae.brew.sh/formula/htop)_ [here](https://formulae.brew.sh/formula/htop).
+
+# TR Start-up in Emergency Mode
+
+TR can start up in emergency mode after a reboot because of an issue in the `/etc/fstab` file. To get around this:
+
+hit CTRL+D... then "sudo vi /etc/fstab" and commented out the line causing the issue
+
+It should then restart as normal
