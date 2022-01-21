@@ -48,9 +48,12 @@ You may notice that you can't edit root files within the Docker. This is problem
 You can resolve this by using [the docker cp command](https://stackoverflow.com/questions/22907231/how-to-copy-files-from-host-to-docker-container) \(replace _my\_container_ with the name of your Docker container\):
 
 ```
-docker cp ~/Downloads/magma_v1.09a/magma my_container:/bin/magma
+# Find your container name, under the NAME column
+docker container ls
+
+docker cp ~/Downloads/magma_v1.09a/magma <container_name>:/bin/magma
 # Make sure you give yourself execution permissions when you're using it within the Docker container
-docker exec -t -i upbeat_kowalevski chmod +x /bin/magma 
+docker exec -t -i <container_name> chmod +x /bin/magma 
 ```
 
 If you get the error `cannot execute binary file: Exec format error` when trying to run the executable, this probably indicates you added the executable for the wrong OS platform. Note that the OS within your Docker image can be different from the OS your computer runs on.
