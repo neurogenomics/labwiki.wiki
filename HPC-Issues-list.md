@@ -23,9 +23,19 @@ Chris Cave-Ayland (RCS team) noted:
 I'd previously asked if it would be possible to launch new RStudio instances on dedicated nodes. They said they had an idea for how this could be done, but they couldn't spend any time implementing this anytime soon.
 
 # The login nodes can be laggy
-It generally takes a long time to queue for jobs (but this can be overcome by paying for priority). Not really, I've used express queue but with large-mem jobs the waiting time for even express queue can be quite long and at times hold for 3 days. 
 
-# Large-mem jobs (with cpu multiple of 10 and memory mulitple of 120) which are sent to ax4 frequently fail due to exceeding cpu quota.
+Login nodes on HPC can have an extreme lag (30-60+ seconds, sometimes even several minutes), even for basic commands that should be instantaneous (e.g. `ls`, `cd`). This is due to a combination of design flaws in HPC and its susceptibility to being overloaded by one or more users who are over-stressing with login nodes with memory-intensive commands. This occurs frequently, and makes HPC highly impractical to use. Some efforts are finally underway to correct this with better login node design. These new nodes include:
+
+```
+ssh <USERNAME>@login-a.hpc.ic.ac.uk
+ssh <USERNAME>@login-b.hpc.ic.ac.uk
+``` 
+
+It generally takes a long time to queue for jobs. In theory, this could be overcome by paying for priority. However, even with express queues the waiting time for even express queue can be quite long and at times hold for 3 days (at least for large-mem jobs). 
+
+
+
+# Large-mem jobs (with cpu multiple of 10 and memory multiple of 120) which are sent to ax4 frequently fail due to exceeding cpu quota.
 A recent meeting with Santiago revealed that ax4 is going to retire really soon and some newer machines will replace the large-mem job but I have my doubts. 
 
 # Large memory Queue for med-bio is not accepting jobs
