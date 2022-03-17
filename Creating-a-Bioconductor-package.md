@@ -135,8 +135,13 @@ As you continue to add features to your package or even as you fight to keep the
 * Document the changes with devtools
 		`devtools::document()`
 		
-* Run the cran check to ensure the bug is fixed or the new features don't produce any errors:
-		`devtools::check()`
+* Run the CRAN checks to ensure the bug is fixed or the new features don't produce any errors:
+ `devtools::check()`
+
+* `devtools::check()` will run using CRAN standards by default, but the `check` button in `Build` tab of Rstudio does not. To enforce CRAN standards using Rstudio's `check` button, click the gear icon labeled `More`-->`Configure Build Tools...` and set the **Check-package...** box as *--as-cran* .
+    
+![Screenshot 2022-03-17 at 14 58 41](https://user-images.githubusercontent.com/34280215/158839662-59a5f6b6-65bb-4a69-9fee-b1c7a0e8d786.png)
+
 		
 * If you pass the check, run bioconductor's own check function:
 		`BiocCheck::BiocCheck("path/to/myPackage/")`
