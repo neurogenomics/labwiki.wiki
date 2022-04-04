@@ -450,13 +450,13 @@ associated with the github username <username>.
 ### What to expect after submitting to Bioconductor 
 
 Details on what to expect after submission can be found [here](https://github.com/Bioconductor/Contributions#what-to-expect). In summary:
- 1. Initially, **bioc-issue-bot** will label the issue with `1.awaiting moderation`. During this time, a Bioconductor team member will have a brief look at your package. If there is an issue (e.g. vignette has no content), the moderator will raise an issue. You should fix this, push the changes and comment to let them know that you've solved the issue.   
+ 1. Initially, **bioc-issue-bot** will label the submission with `1.awaiting moderation`. During this time, a Bioconductor team member will have a brief look at your package. If there are any issues with the package (e.g. vignette has no content), the moderator will comment and let you know. You should fix this, push the changes and comment to let them know that you've solved the issue.   
  2. Once this is cleared, a moderator will be assigned to your package and the package will be labelled `2. Review in progress`. At this stage, you must set up remotes to push to git.bioconductor.org. Read [this](http://contributions.bioconductor.org/git-version-control.html#new-package-workflow) on setting up remotes to Bioconductor. This is called "upstream". 
- 3. Throughout `2. Review in progress` stage, you may face errors in your package(s). These need to be resolved, the version of your package bumped and pushed to *bioconductor git repository (upstream)* and then your *git repository master branch* (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build. :
+ 3. Throughout `2. Review in progress` stage, you may face errors in your package(s). Warnings and errors could be raised from BiocChecks and/or by the moderator. These need to be resolved, the version of your package bumped and pushed to *bioconductor git repository (upstream)* and then your *git repository master branch* (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build. :
 
 ```
-git push upstream master
-git push origin master
+git push upstream master # git.bioconductor 
+git push origin master # personal git
 ```
 
 If you get the error `error: failed to push some refs to 'git@git.bioconductor.org:packages/<package_name>.git'` try replacing `master` with `main:master`, as suggested in [Step 5 here](https://bioconductor.org/developers/how-to/git/new-package-workflow/).
