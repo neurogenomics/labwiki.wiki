@@ -184,6 +184,15 @@ The first and by far the easier option, is to reduce the size of the data used b
 All efforts should be made to do this since the alternative entails far more work.
 
 ### 4.2 Create an ExperimentHub data package for your statistical package
+
+**NOTE** - This section may now be out of date as Bioconductor are moving away from the old approach of data packages. New advice is here:
+
+> We would prefer the data be downloaded and distributed through the AnnotationHub as we are moving away from traditional data packages.
+> Please see HubPub and the vignette on how to create a hub package 
+> https://bioconductor.org/packages/devel/bioc/vignettes/HubPub/inst/doc/CreateAHubPackage.html
+
+I haven't looked into it so I don't know how different it is to the below advice
+
 If you can not reduce the size of your data files which are necessary for the vignette or package function, an alternative is to create an Experimenthub package for your data. There is a [resource](https://bioconductor.org/packages/release/bioc/vignettes/ExperimentHub/inst/doc/CreateAnExperimentHubPackage.html) describing how to do this but it isn't that intuitive for first time users so I will explain the process below.
 
 * You need to create a new package with the correct folder architecture, as you did for your actual package. You will need a vignette explaining the data along with any associated data functions (if you need a function to load a dataset). The necessary files are described [here](https://bioconductor.org/packages/release/bioc/vignettes/ExperimentHub/inst/doc/CreateAnExperimentHubPackage.html#building-the-data-experiment-package)
