@@ -190,11 +190,47 @@ If the above approaches don't work for you, you can also try the suggestion here
 
 ---
 
-# Teamviewer
+# Remote desktop access
 
-1. Download and install the Teamviewer app: 
-2. Follow the instructions to create/login to a Teamviewer account.
-3. Ask Nathan Skene for the Threadripper login credentials \(Partner ID and password\).
+Sometimes it's necessary to use the graphical interface for a machine, as opposed to the Terminal alone.
+TeamViewer can do this, but has some security issues. Therefore we recommend you use [TigerVNC](https://tigervnc.org/) instead.
+You can find a [setup guide here](https://www.cyberciti.biz/faq/install-and-configure-tigervnc-server-on-ubuntu-18-04/), but here is a summarized version:
+
+## On your remote computer
+
+All commands are to be executed in the remote computer's Terminal. 
+
+1. Install TigerVNC on the remote computer (if not already installed): `sudo apt-get install tigervnc`.
+2. Create a TigerVNC config file: `nano ~/.vnc/xstartup` and add the following to it:
+```
+#!/bin/sh
+# Start Gnome 3 Desktop 
+[ -x /etc/vnc/xstartup ] && exec /etc/vnc/xstartup
+[ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
+vncconfig -iconic &
+dbus-launch --exit-with-session gnome-session &
+```
+3. Start TigerVNC: `vncserver`
+4. Verify that TigerVNC has launched successfully: 
+```
+pgrep Xtigervnc
+ss -tulpn | egrep -i 'vnc|590'
+```
+
+## On your local computer
+
+5. Install TigerVNC on your local computer. For MacOS, use the .dmg: https://sourceforge.net/projects/tigervnc/files/stable/1.12.0/
+6. Connect to the remote computer using your username on the remote computer (`<user>`) and the IP address <remote.server>: `ssh <user>@<remote-server> -L 5901:127.0.0.1:5901` 
+7. Open the TigerVNC application, enter the address `127.0.0.1:5901` and click "Connect":
+
+<img width="448" alt="Screenshot 2022-06-27 at 13 42 51" src="https://user-images.githubusercontent.com/34280215/176003064-b37e0575-2a65-4f99-9056-4eb9c1dfe286.png">
+
+8. This should launch a new window giving you access to your remote desktop. Enter your password for your account on the remote computer. 
+9. You can now interact with the remote desktop. This will look quite bare at first, but you can begin to customise it and open applications by clicking "Activities" in the upper left corner: 
+
+<img width="1358" alt="Screenshot 2022-06-27 at 13 46 02" src="https://user-images.githubusercontent.com/34280215/176003637-bb75dfcb-5faa-4329-933d-e807ccdc4450.png">
+
+10. Launch the Terminal by clicking its application icon, or use the hotkeys `CTRL+CMD+T` on the desktop. You can use this to install a useful app for app installation/management: `apt-get update & apt-get -y install gnome-software`. The "Software" app will now appear under "Activities" --> "Show Applications".
 
 ---
 
