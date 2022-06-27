@@ -38,6 +38,52 @@ process writeDataset {
 
 [nf-core](https://nf-co.re/usage/configuration) is an collection of [standardised Nextflow pipelines](https://nf-co.re/pipelines) for analyzing genomics data. These are intended to be extremely robust and reproducible such that they can be run in any computing environment.
 
+Here is an example script using the [`nf-core/cutandrun`](https://nf-co.re/cutandrun) pipeline. The config file being referenced can be downloaded here: [hpc_config5.txt](https://github.com/neurogenomics/labwiki/files/8992606/hpc_config5.txt)
+
+
+```
+#!/bin/bash  
+
+# Resources 
+## [nf-core/cutandrun documentation](https://nf-co.re/cutandrun/dev/usage)
+## [Neurogenomics Lab Wiki: Nextflow](https://github.com/neurogenomics/labwiki/wiki/Nextflow)
+
+## Set up Java
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12/bin:$PATH
+export JAVA_HOME=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12
+
+## Set up Nextflow
+export PATH=/rds/general/project/neurogenomics-lab/live/Tools/nextflow-21.10.6.5660:$PATH 
+
+## Pull docker container 
+# https://hub.docker.com/r/nfcore/cutandrun
+# Run to get a local copy of the image (atacseq_latest.sif).
+# You only need to do this step once, unless you want to update the image. 
+# singularity pull docker://nfcore/cutandrun:dev
+
+# Load NF-Tower credentials as global variables
+source ~/.nftower  
+
+export project_id=phase_1_06_apr_2022
+export repo_dir=$HOME/neurogenomics/Data/tip_seq
+export outdir=$repo_dir/processed_data/$project_id
+mkdir -p $outdir
+mkdir -p /rds/general/user/$USER/ephemeral/tmp/
+
+
+nextflow run nf-core/cutandrun \
+ --input $repo_dir/raw_data/scTIP-seq/$project_id/design.csv \
+ --genome GRCh38 \
+ --outdir $outdir \
+ -with-tower \
+ -with-singularity $repo_dir/cutandrun_dev.sif \
+ -c $repo_dir/hpc_config5.txt\
+ -profile imperial\
+ -r dev\
+ --igg_control false
+```
+
+
 While this is a noble ideal, there are often some additional steps that need to be taken to get these pipelines (or other Nextflow pipelines) working.
 
 
