@@ -200,7 +200,7 @@ You can find a [setup guide here](https://www.cyberciti.biz/faq/install-and-conf
 
 All commands are to be executed in the remote computer's Terminal. 
 
-1. Install TigerVNC on the remote computer (if not already installed): `sudo apt-get install tigervnc`.
+1. Install TigerVNC on the remote computer (if not already installed): `sudo apt-get install tigervnc` 
 2. Create a TigerVNC config file: `nano ~/.vnc/xstartup` and add the following to it:
 ```
 #!/bin/sh
@@ -219,7 +219,7 @@ ss -tulpn | egrep -i 'vnc|590'
 
 ## On your local computer
 
-5. Install TigerVNC on your local computer. For MacOS, use the .dmg: https://sourceforge.net/projects/tigervnc/files/stable/1.12.0/
+5. Install TigerVNC on your local computer. For MacOS, use the [TigerVNC-1.12.0.dmg](https://sourceforge.net/projects/tigervnc/files/stable/1.12.0/TigerVNC-1.12.0.dmg/download): https://sourceforge.net/projects/tigervnc/files/stable/1.12.0/
 6. Connect to the remote computer using your username on the remote computer (`<user>`) and the IP address <remote.server>: `ssh <user>@<remote-server> -L 5901:127.0.0.1:5901` 
 7. Open the TigerVNC application, enter the address `127.0.0.1:5901` and click "Connect":
 
