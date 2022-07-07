@@ -54,6 +54,7 @@ export JAVA_HOME=/rds/general/project/neurogenomics-lab/live/Tools/jdk-11.0.12
 
 ## Set up Nextflow
 export PATH=/rds/general/project/neurogenomics-lab/live/Tools/nextflow-21.10.6.5660:$PATH 
+export NXF_VER=21.10.6
 
 ## Pull docker container 
 # https://hub.docker.com/r/nfcore/cutandrun
