@@ -36,10 +36,9 @@ process writeDataset {
 
 # nf-core 
 
-[nf-core](https://nf-co.re/usage/configuration) is an collection of [standardised Nextflow pipelines](https://nf-co.re/pipelines) for analyzing genomics data. These are intended to be extremely robust and reproducible such that they can be run in any computing environment.
+[nf-core](https://nf-co.re/usage/configuration) is an collection of [standardised Nextflow pipelines](https://nf-co.re/pipelines) for analyzing genomics data. These are intended to be extremely robust and reproducible such that they can be run in any computing environment. While this is a noble ideal, there are often some additional steps that need to be taken to get these pipelines (or other Nextflow pipelines) working.
 
 Here is an example script using the [`nf-core/cutandrun`](https://nf-co.re/cutandrun) pipeline. The config file being referenced can be downloaded here: [hpc_config5.txt](https://github.com/neurogenomics/labwiki/files/8992606/hpc_config5.txt)
-
 
 ```
 #!/bin/bash  
@@ -84,10 +83,9 @@ nextflow run nf-core/cutandrun \
  --igg_control false
 ```
 
+## `NXF_VER` variable
+
 Note that the `NXF_VER` global variable is set inside this script. This [allows you to switch back and forth between older and newer versions of nextflow using the same executable](https://www.nextflow.io/docs/latest/getstarted.html#updates), so make sure it's set to the version you need for the particular pipeline you're running.
-
-While this is a noble ideal, there are often some additional steps that need to be taken to get these pipelines (or other Nextflow pipelines) working.
-
 
 # Nextflow on Imperial HPC
 
