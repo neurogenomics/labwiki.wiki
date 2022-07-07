@@ -84,7 +84,7 @@ nextflow run nf-core/cutandrun \
  --igg_control false
 ```
 
-Note that the `NXF_VER` global variable is set inside this script. This [allows you to switch back and forth between older and newer versions of nextflow using the same executable](https://www.nextflow.io/docs/latest/getstarted.html#updates), so make sure it's set to the version you need.
+Note that the `NXF_VER` global variable is set inside this script. This [allows you to switch back and forth between older and newer versions of nextflow using the same executable](https://www.nextflow.io/docs/latest/getstarted.html#updates), so make sure it's set to the version you need for the particular pipeline you're running.
 
 While this is a noble ideal, there are often some additional steps that need to be taken to get these pipelines (or other Nextflow pipelines) working.
 
