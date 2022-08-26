@@ -621,7 +621,7 @@ git switch RELEASE_3_15
 git rebase master -s theirs
 ```
 
-The `-s theirs` flag indicates that any conflicts between the two branches should automatically be resolved by using the strategy of using the *master*'s version of the code by default. This way, all changes that were made in *master* are now integrated into *RELEASE_3_15* without any conflicts.
+The `-s theirs` flag indicates that any conflicts between the two branches should automatically be resolved by the strategy of using the *master*'s version of the code by default. This way, all changes that were made in *master* are now integrated into *RELEASE_3_15* without any conflicts.
 
 
 ### View Bioconductor status once pushed
