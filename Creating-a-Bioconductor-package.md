@@ -611,7 +611,7 @@ These changes will then be visible on the nightly devel builds and will be in Bi
 
 ### Rebasing branches
 
-Let's say you've made a bunch of edits to your *master* branch. But now you want to propagate all those same changes to some other branch. You could switch branches and re-write all of those same edits you just did on *master*, but this is tedious and prone to errors/inconsistencies.
+Let's say you've made a bunch of edits to your *master* branch. But now you want to propagate all those same changes to some other branch. You could switch branches and rewrite all of those same edits you just did on *master*, but this is tedious and prone to errors/inconsistencies.
 
 Instead, a more efficient approach is to simply copy all the changes you made in your *master* branch into your other branch (in this example, the *RELEASE_3_15* branch):
 
