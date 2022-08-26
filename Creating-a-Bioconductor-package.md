@@ -597,7 +597,7 @@ For the `release` branch,
 ```
 These resources are very helpful for [bug fixing](http://bioconductor.org/developers/how-to/git/bug-fix-in-release-and-devel/) and [version numbering](http://bioconductor.org/developers/how-to/version-numbering/).
 
-### future development
+### Future development
 
 As you work on future enhancements to the code you should push changes to your master branch as well as upstream to the master branch along with a single integer bump in the (x.y.z) z version number. This would be something like:
 
