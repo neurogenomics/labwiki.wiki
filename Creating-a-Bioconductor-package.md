@@ -598,6 +598,7 @@ For the `release` branch,
 These resources are very helpful for [bug fixing](http://bioconductor.org/developers/how-to/git/bug-fix-in-release-and-devel/) and [version numbering](http://bioconductor.org/developers/how-to/version-numbering/).
 
 ### future development
+
 As you work on future enhancements to the code you should push changes to your master branch as well as upstream to the master branch along with a single integer bump in the (x.y.z) z version number. This would be something like:
 
 ```
@@ -607,6 +608,21 @@ git push origin master
 ```
 
 These changes will then be visible on the nightly devel builds and will be in Bioconductor on the next release date (every 6 months). See this resources for help with [version numbering](http://bioconductor.org/developers/how-to/version-numbering/).
+
+### Rebasing branches
+
+Let's say you've made a bunch of edits to your *master* branch. But now you want to propagate all those same changes to some other branch. You could switch branches and re-write all of those same edits you just did on *master*, but this is tedious and prone to errors/inconsistencies.
+
+Instead, a more efficient approach is to simply copy all the changes you made in your *master* branch into your other branch (in this example, the *RELEASE_3_15* branch):
+
+```
+## After committing a bunch of changes on the *master* branch...
+git switch RELEASE_3_15
+git rebase master -s theirs
+```
+
+The `-s theirs` flag indicates that any conflicts between the two branches should automatically be resolved by using the strategy of using the *master*'s version of the code by default. This way, all changes that were made in *master* are now integrated into *RELEASE_3_15* without any conflicts.
+
 
 ### View Bioconductor status once pushed
 To view the build of your package on the three bioconductor machines (windows, linux and mac) along with the check go to https://bioconductor.org/checkResults/. Note that any errors or warnings will mean you will need to fix and repush to get your changes live on bioconductor.
