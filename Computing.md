@@ -20,8 +20,11 @@ https://wiki.imperial.ac.uk/pages/viewpage.action?spaceKey=HPC&title=New+Job+siz
 
 # Rstudio On-Demand
 
-You can request/launch Rstudio containers with a certain amount of resources using HPC's On-Demand service:
+You can request/launch Rstudio containers with a certain amount of resources using HPC's On-Demand service here:
+https://openondemand.rcs.ic.ac.uk/
 
+For further documentation, please see here:
+https://wiki.imperial.ac.uk/display/HPC/Open+OnDemand
 
 
 # Logging into the cluster
