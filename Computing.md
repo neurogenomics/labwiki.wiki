@@ -13,8 +13,15 @@ Imperial also runs a course on [software carpentry](https://www.imperial.ac.uk/a
 Combiz wrote useful notes on using the HPC (how to login etc):
 * https://gist.github.com/combiz/0939ea23366805de0f2dcf6f43763660
 
-A version of RStudio is installed on the computing cluster and can be accessed through your browser. This gives you access to a 24 core machine and is probably better than programming on your laptop.
-* https://rstudio.rcs.imperial.ac.uk/
+# Job sizing requirements
+
+The job sizing requirements for Imperial's HPC have changed over time, so please see here for the most updated version:
+https://wiki.imperial.ac.uk/pages/viewpage.action?spaceKey=HPC&title=New+Job+sizing+guidance
+
+# Rstudio On-Demand
+
+You can request/launch Rstudio containers with a certain amount of resources using HPC's On-Demand service:
+
 
 
 # Logging into the cluster
@@ -22,7 +29,7 @@ A version of RStudio is installed on the computing cluster and can be accessed t
 VPN into the network, then connect with
 
 ```
-ssh YOURUSERNAME@login.cx1.hpc.imperial.ac.uk
+ssh <YOUR_USERNAME>@login.hpc.ic.ac.uk
 ```
 
 ## Setup ssh for the cluster
@@ -48,16 +55,53 @@ Host imperial-7
    ForwardX11 yes
    HostKeyAlgorithms=+ssh-dss
 ```
+
 If you use imperial-7 to login then you'll always connect to the same login node which makes using screen/tmux easier.
 
 ## Saving your password
 
 Rather than entering your password every time you `ssh` login, you can simply use ssh-keygen to do this once:
 ```
-ssh-copy-id <username>@login.hpc.ic.ac.uk
+ssh-copy-id <YOUR_USERNAME>@login.hpc.ic.ac.uk
 ```
 This will ask you for your HPC password. Afterwards you will no longer have to enter your password from your local computer.
 For a more detailed explanation, [see here](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password).
+
+## Mounting the HPC on your local computer
+
+You can mount HPC on your local computer, allowing you to easily browse, edit, and import anything that is stored on HPC.
+You can even open R projects and use your local Rstudio to edit and run code. 
+
+#### Caveats
+
+Note that this will be slower than running the same code directly on the HPC, as all the data has to be first transferred from HPC to your local computer every time you run a command. Also, all processes will be executed on your machine, meaning you do not have direct access to HPC's compute power through this approach (unless you're submitting pbs job scripts).
+
+Set this up using the following steps:
+
+### MacOS
+
+1. On your Desktop, use the hotkey command `CMD+K` to open the following **Connect to Server** window.
+
+<img width="553" alt="Screenshot 2022-09-06 at 11 32 45" src="https://user-images.githubusercontent.com/34280215/188613558-c0fbe33a-0f99-43da-baf0-426cf6e2a883.png">
+
+2. Enter the following: `smb://rds.imperial.ac.uk/RDS/user/<YOUR_USERNAME>`
+3. Hit `ENTER` and the HPC will now be mounted to your local computer at `Volumes/<YOUR_USERNAME>`. 
+
+### Linux
+
+You can add the following command to your `~/.bashrc` so that it will be available to you whenever you open a new terminal.
+To change where you want to mount the directory to, simply change the last argument: 
+`/home/$USER/RDS` --> `/<YOUR PREFERRED_DIR>/$USER/RDS`
+
+```
+alias mountrds='sudo mount -t cifs -o uid=$USER -o gid=emailonly -o username=$USER //rds.imperial.ac.uk/RDS /home/$USER/RDS'
+```
+
+Then, you can simply run the following to mount your HPC folder: 
+
+```
+mountrds
+```
 
 
 # Installing software on the cluster
@@ -74,14 +118,17 @@ Before doing either of these, you might want to check if the software is listed 
 To create an interactive session on the cluster (to avoid overloading the login nodes) use the following command
 
 ```
-qsub -I -l select=01:ncpus=8:mem=96gb -l walltime=08:00:00
+qsub -I -l select=1:ncpus=8:mem=96gb -l walltime=08:00:00
 ```
 
 That command requests the most resources that can be obtained for interactive jobs, decrease these if you can. On the main queue it will take a long time to submit. If I've given you access to the med-bio queue (ask) then you will be better of using the following:
 
 ```
-qsub -I -l select=01:ncpus=2:mem=8gb -l walltime=01:00:00 -q med-bio
+qsub -I -l select=1:ncpus=2:mem=8gb -l walltime=01:00:00 -q med-bio
 ```
+Here are the current allowed job sizing parameters for Imperials' HPC:
+
+<img width="627" alt="Screenshot 2022-09-06 at 11 23 04" src="https://user-images.githubusercontent.com/34280215/188615988-71cc1f28-c816-43df-8538-fcdd397fa8f7.png">
 
 
 # Joint workspaces on the Imperial cluster
