@@ -1,6 +1,6 @@
 # Learning to use the computing cluster:
 
-To get access to the computing cluster, send Nathan Skene an email with your username and he will add you.
+To get access to the computing cluster, send [Nathan Skene](https://www.neurogenomics.co.uk/author/nathan-skene/) an email with your username and he will add you.
 
 The Imperial CX1 cluster uses PBS as a job manager. PBS has many versions and it cannot neccesarily be assumed that a function you find in an online manual will work exactly as described there. The functions which work on the cluster are best found by typing `man qstat` while logged to an interactive session.
 
@@ -10,7 +10,7 @@ Imperial regularly runs a [beginner's guide to high performance computing course
 
 Imperial also runs a course on [software carpentry](https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/training/). If you are unfamiliar with usage of Git and Linux then you should take this course.
 
-Combiz wrote useful notes on using the HPC (how to login etc):
+[Combiz Khozoie](https://github.com/combiz) wrote useful notes on using the HPC (how to login etc):
 * https://gist.github.com/combiz/0939ea23366805de0f2dcf6f43763660
 
 # Job sizing requirements
@@ -37,21 +37,22 @@ ssh <YOUR_USERNAME>@login.hpc.ic.ac.uk
 
 ## Setup ssh for the cluster
 
-To setup ssh on your computer for accessing the cluster add the following to ~/.ssh/config:
+To setup ssh on your computer for accessing the cluster add the following to `~/.ssh/config`. 
+Make sure to replace all places marker `<YOUR_USERNAME>` with your actual Imperial HPC username (without the "< >"):
 
 ```
 Host *
  AddKeysToAgent yes
  IdentityFile ~/.ssh/id_rsa
 Host imperial
-   User nskene
+   User <YOUR_USERNAME>
    AddKeysToAgent yes
    HostName login.cx1.hpc.imperial.ac.uk
    ForwardX11Trusted yes
    ForwardX11 yes
    HostKeyAlgorithms=+ssh-dss
 Host imperial-7
-   User nskene
+   User <YOUR_USERNAME>
    AddKeysToAgent yes
    HostName login-7.cx1.hpc.imperial.ac.uk
    ForwardX11Trusted yes
