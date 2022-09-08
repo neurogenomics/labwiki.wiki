@@ -206,20 +206,4 @@ More info is available [here](https://singularity.lbl.gov/quickstart).
 
 If you go to this [link](
 https://selfservice.rcs.imperial.ac.uk/service-status) in the [compute tab](https://selfservice.rcs.imperial.ac.uk/jobs/qstat) there is your jobs. For some jobs you can extend the walltime.
-
-# Monitoring job status in realtime
-
-## `qwatch`
-
-`qstat` allows you to view the status of all your submitted jobs. However it only prints a snapshot of the status at that exact moment. To monitor the status continuously (updated every 0.5 seconds) use the following command:
-```
-alias qwatch='watch --interval=0.5 qstat'
-qwatch
-```
-
-![Screenshot 2022-09-08 at 11 10 52](https://user-images.githubusercontent.com/34280215/189096552-47012155-fa3d-4014-a90b-61261287625e.png)
-
-## `torque`
-
-Not yet available on HPC. A help ticket has been opened requesting that they install this.
-~~There is also the [`pbstop`](https://linux.die.net/man/1/pbstop) function within the [`torque`](https://github.com/adaptivecomputing/torque) application, which provides a rich [`htop`](https://htop.dev/)-like dashboard to monitor all of your jobs in real time.~~
+ 
