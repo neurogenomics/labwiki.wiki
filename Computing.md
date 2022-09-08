@@ -219,6 +219,7 @@ qwatch
 
 ![Screenshot 2022-09-08 at 11 10 52](https://user-images.githubusercontent.com/34280215/189096552-47012155-fa3d-4014-a90b-61261287625e.png)
 
-## torque
+## `torque`
 
-There is also the [`pbstop`](https://linux.die.net/man/1/pbstop) function within the [`torque`](https://github.com/adaptivecomputing/torque) application, which provides a rich [`htop`](https://htop.dev/)-like dashboard to monitor all of your jobs in real time. 
+Not yet available on HPC. A help ticket has been opened requesting that they install this.
+~~There is also the [`pbstop`](https://linux.die.net/man/1/pbstop) function within the [`torque`](https://github.com/adaptivecomputing/torque) application, which provides a rich [`htop`](https://htop.dev/)-like dashboard to monitor all of your jobs in real time.~~
