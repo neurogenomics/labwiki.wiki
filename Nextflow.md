@@ -309,6 +309,61 @@ ls -lah
 cat .nextflow.log
 ```
 
+However, it is possible to customise tmux screen settings so that mouse scrolling is enabled and more of the old output is displayed. These settings are stored in a `.tmux.conf` file that should be stored in your home directory. Here's an example of a configuration file that enables scrolling and increases the limit of output display: 
+
+```
+set-option -g activity-action other
+set-option -g assume-paste-time 1
+set-option -g base-index 0
+set-option -g bell-action any
+set-option -g default-command ""
+set-option -g default-shell "/bin/bash"
+set-option -g destroy-unattached off
+set-option -g detach-on-destroy on
+set-option -g display-panes-active-colour red
+set-option -g display-panes-colour blue
+set-option -g display-panes-time 1000
+set-option -g display-time 750
+set-option -g history-limit 5000
+set-option -g key-table "root"
+set-option -g lock-after-time 0
+set-option -g lock-command "lock -np"
+set-option -g message-command-style fg=yellow,bg=black
+set-option -g message-style fg=black,bg=yellow
+set-option -g mouse on
+set-option -g prefix C-b
+set-option -g prefix2 None
+set-option -g renumber-windows off
+set-option -g repeat-time 500
+set-option -g set-titles off
+set-option -g set-titles-string "#S:#I:#W - \"#T\" #{session_alerts}"
+set-option -g silence-action other
+set-option -g status on
+set-option -g status-interval 15
+set-option -g status-justify left
+set-option -g status-keys emacs
+set-option -g status-left "[#S] "
+set-option -g status-left-length 10
+set-option -g status-left-style default
+set-option -g status-position bottom
+set-option -g status-right " \"#{=21:pane_title}\" %H:%M %d-%b-%y"
+set-option -g status-right-length 40
+set-option -g status-right-style default
+set-option -g status-style fg=black,bg=green
+set-option -g update-environment[0] "DISPLAY"
+set-option -g update-environment[1] "SSH_ASKPASS"
+set-option -g update-environment[2] "SSH_AUTH_SOCK"
+set-option -g update-environment[3] "SSH_AGENT_PID"
+set-option -g update-environment[4] "SSH_CONNECTION"
+set-option -g update-environment[5] "WINDOWID"
+set-option -g update-environment[6] "XAUTHORITY"
+set-option -g visual-activity off
+set-option -g visual-bell off
+set-option -g visual-silence off
+set-option -g word-separators " -_@"
+```
+
+This file can also be created with command `tmux show -g > ~/.tmux.conf`. This command prints the default tmux settings and saves them to a configuration file. After creating the file, modify the relevant settings in the configuration file. In this case, mouse scrolling can be enabled with `set-option -g mouse on` (default is off) and the history limit is increased with line `set-option -g history-limit 5000`. For these settings to be updated, you can either close all active tmux sessions and relaunch it or run command `tmux source-file ~/.tmux.conf`. There are multiple other ways to customise tmux and make it more user-friendly, and there are plenty of tutorials on how to make tmux more user-friendly (e.g. https://linuxhint.com/customize-tmux-configuration/, https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/). 
 
 ## (b) qsub
 
