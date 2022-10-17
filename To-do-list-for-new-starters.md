@@ -10,7 +10,7 @@ Send me a profile photo and a short bio paragraph to go on the [lab website](htt
 
 Signup to present at the neurogenomics seminar series emails: https://docs.google.com/spreadsheets/d/1xJLMnoU4vUrTTLBThYGCFEGFscsKKneR2ugYRWkZj9Q/edit?usp=sharing
 
-Ask Maria Tsalenchuk to add you to the internal journal club mailing list
+Ask Teemu to add you to the internal journal club mailing list
 
 Create a Github account if you don't already have one: send me your username so I can add you to the group's project space (https://github.com/neurogenomics). Try to do all your work within a Github repository.
 
