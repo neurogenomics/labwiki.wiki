@@ -1,8 +1,20 @@
 The lab website is built with the [`research group` theme](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via github.
 
 # Editing the website (common tasks)
-## Cloning the website to edit
+
+You can either clone the git repository to your own local machine or make changes to the git project on GitHub. If you choose to clone the git repository on your own machine, here's how to do it: 
+
+1. Open terminal and clone the website to edit with the following command:
 `git clone git@github.com:neurogenomics/neurogenomics-lab-website.git`
+
+2. Set working directory to this project directory with cd and edit/add files as necessary. 
+
+3. Push the changes you have made with the following commands:
+`git add . --all`
+`git commit -m "Write your commit message here (e.g. Added new profile for <new lab member>".`
+`git push`
+
+4. Your edits have now been pushed to the website and in a couple of minutes, you can see the changes on the website.
 
 ## Creating and editing your profile on the lab website
 
