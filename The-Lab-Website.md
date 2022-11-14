@@ -1,19 +1,21 @@
-The lab website is built with the [`academic` theme](https://themes.gohugo.io/academic/) of HUGO. It can be edited either through the admin page or via github.
+The lab website is built with the [`research group` theme](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via github.
 
 # Editing the website (common tasks)
 ## Cloning the website to edit
 `git clone git@github.com:neurogenomics/neurogenomics-lab-website.git`
 
-## Creating your profile on the lab website
+## Creating and editing your profile on the lab website
 
-Please create a profile for yourself on the lab website. The website is managed through github. An individuals profile is created through pushing a config page into a person's folder, e.g. [Roxy's folder](https://github.com/NathanSkene/NathanSkeneNetlift.github.io/tree/master/content/author/roxy). No matter how long you'll be in the lab would be great if you could create a profile. Easiest way is to send me a profile photo, with a short bit of descriptive text, details on your degrees and links to github/twitter/linkedin pages.
+Please create a profile for yourself on the lab website. The website is managed through github. An individuals profile is created through pushing a config page into a person's folder, e.g. [Roxy's folder](https://github.com/NathanSkene/NathanSkeneNetlift.github.io/tree/master/content/author/roxy). No matter how long you'll be in the lab would be great if you could create a profile. Easiest way is to send me a profile photo, with a short bit of descriptive text, details on your degrees and links to github/twitter/linkedin pages. 
+
+If you want to add your own profile yourself on GitHub, there's also a profile template in `content/home/profile_template.md`. You can copy this, rename it to `_index.md` and create a personal folder (name not including spaces) under `content/authors/`. Add a profile picture in this folder as well and name it as `avatar.jpg` or change the `avatar_filename` variable in the newly created `_index.md` file to the file name of your profile picture. If there's social links you want to delete, simply remove these lines (e.g. twitter) if you don't want them to be included in your profile. You can make further edits to your profile by editing the `_index.md` file, e.g. if you want to update your bio or change your profile picture. 
 
 ## Change the categories of people (e.g. add bioinformatics)
-Edit in this doc: `https://github.com/NathanSkene/neurogenomics-lab-website/edit/master/content/home/people.md`
+Edit in this doc: `https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md`
 
-## Change the text or background image in 'whats new'
+## Change the text or background image in 'whats new'/top section of the web page. 
 
-Edit `/content/home/slider.md`
+Edit `/content/home/welcome.md`
 
 ## Importing publications from bibtex
 
