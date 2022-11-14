@@ -5,11 +5,13 @@ The lab website is built with the [`research group` theme](https://github.com/wo
 You can either clone the git repository to your own local machine or make changes to the git project on GitHub. If you choose to clone the git repository on your own machine, here's how to do it: 
 
 1. Open terminal and clone the website to edit with the following command:
+
 `git clone git@github.com:neurogenomics/neurogenomics-lab-website.git`
 
 2. Set working directory to this project directory with cd and edit/add files as necessary. 
 
 3. Push the changes you have made with the following commands:
+
 `git add . --all`
 `git commit -m "Write your commit message here (e.g. Added new profile for <new lab member>".`
 `git push`
