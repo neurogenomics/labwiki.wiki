@@ -88,4 +88,8 @@ For instance, if you want to control who can login to the content management sys
 
 ## Invite / remove users who can access the content management system
 
-I did have Github authentification setup until 6th Oct 2021... But there doesn't seem to be any way to restrict the users which can login with that. Instead I switched to inviting users. This is managed via https://app.netlify.com/sites/modest-wing-c6e306/identity
+Nathan manages the people who can access the content management system with https://app.netlify.com/sites/modest-wing-c6e306/identity. If you want to have these rights added, contact Nathan. 
+
+# Web page not updating
+
+If the webpage doesn't seem to be updating, there is probably an error occurring. You can see the deploy summary on https://app.netlify.com/sites/modest-wing-c6e306/deploys by choosing the most recent deploy. Scroll down and look for the error – usually errors are caused by small syntax errors. 
