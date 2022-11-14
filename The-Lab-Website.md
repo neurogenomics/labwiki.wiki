@@ -1,4 +1,4 @@
-The lab website is built with the [`research group theme`](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via GitHub.
+The lab website is built with the [`research group theme`](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via GitHub. The GitHub repository for the website is here: https://github.com/neurogenomics/neurogenomics-lab-website.
 
 # Editing the website (common tasks)
 
