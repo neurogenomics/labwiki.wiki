@@ -8,10 +8,12 @@ The lab website is built with the [`research group` theme](https://github.com/wo
 
 Please create a profile for yourself on the lab website. The website is managed through github. An individuals profile is created through pushing a config page into a person's folder, e.g. [Roxy's folder](https://github.com/NathanSkene/NathanSkeneNetlift.github.io/tree/master/content/author/roxy). No matter how long you'll be in the lab would be great if you could create a profile. Easiest way is to send me a profile photo, with a short bit of descriptive text, details on your degrees and links to github/twitter/linkedin pages. 
 
-If you want to add your own profile yourself on GitHub, there's also a profile template in `content/home/profile_template.md`. You can copy this, rename it to `_index.md` and create a personal folder (name not including spaces) under `content/authors/`. Add a profile picture in this folder as well and name it as `avatar.jpg` or change the `avatar_filename` variable in the newly created `_index.md` file to the file name of your profile picture. If there's social links you want to delete, simply remove these lines (e.g. twitter) if you don't want them to be included in your profile. You can make further edits to your profile by editing the `_index.md` file, e.g. if you want to update your bio or change your profile picture. 
+If you want to add your own profile yourself on GitHub, there's also a profile template in `content/home/profile_template.md`. You can copy this, rename it to `_index.md` and create a personal folder (name not including spaces) under `content/authors/`. Add a profile picture in this folder as well and name it as `avatar.jpg` or change the `avatar_filename` variable in the newly created `_index.md` file to the file name of your profile picture. If there's social links you want to delete, simply remove these lines (e.g. twitter) if you don't want them to be included in your profile. You can make further edits to your profile by editing the `_index.md` file, e.g. if you want to update your bio or change your profile picture.
+
+*NOTE*: The user_groups variable has to be set to the correct group the lab member belongs to. These groups are listed under "user_groups" in https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md (e.g. Alumni).
 
 ## Change the categories of people (e.g. add bioinformatics)
-Edit in this doc: `https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md`
+Edit in this doc: https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md
 
 ## Change the text or background image in 'whats new'/top section of the web page. 
 
