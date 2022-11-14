@@ -1,4 +1,4 @@
-The lab website is built with the [`research group` theme](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via github.
+The lab website is built with the [`research group theme`](https://github.com/wowchemy/starter-hugo-research-group) of HUGO. It can be edited either through the admin page or via github.
 
 # Editing the website (common tasks)
 
@@ -20,18 +20,20 @@ You can either clone the git repository to your own local machine or make change
 
 ## Creating and editing your profile on the lab website
 
-Please create a profile for yourself on the lab website. The website is managed through github. An individuals profile is created through pushing a config page into a person's folder, e.g. [Roxy's folder](https://github.com/NathanSkene/NathanSkeneNetlift.github.io/tree/master/content/author/roxy). No matter how long you'll be in the lab would be great if you could create a profile. Easiest way is to send me a profile photo, with a short bit of descriptive text, details on your degrees and links to github/twitter/linkedin pages. 
+Please create a profile for yourself on the lab website. The website is managed through github. An individual's profile is created through pushing a config page into a person's folder, e.g. [Roxy's folder](https://github.com/NathanSkene/NathanSkeneNetlift.github.io/tree/master/content/author/roxy). No matter how long you'll be in the lab would be great if you could create a profile. Easiest way is to send me a profile photo, with a short bit of descriptive text, details on your degrees and links to github/twitter/linkedin pages. 
 
-If you want to add your own profile yourself on GitHub, there's also a profile template in `content/home/profile_template.md`. You can copy this, rename it to `_index.md` and create a personal folder (name not including spaces) under `content/authors/`. Add a profile picture in this folder as well and name it as `avatar.jpg` or change the `avatar_filename` variable in the newly created `_index.md` file to the file name of your profile picture. If there's social links you want to delete, simply remove these lines (e.g. twitter) if you don't want them to be included in your profile. You can make further edits to your profile by editing the `_index.md` file, e.g. if you want to update your bio or change your profile picture.
+If you want to add your own profile yourself on GitHub, there's also a profile template in `content/home/profile_template.md`. You can copy this, rename it to `_index.md` and create a personal folder for your profile (folder name not including spaces) under `content/authors/`. Add a profile picture in this folder as well and name it as `avatar.jpg` or change the `avatar_filename` variable in the newly created `_index.md` file to match the file name of your profile picture. If there are social links you want to delete, simply remove these lines (e.g. twitter) if you don't want them to be included in your profile. You can make further edits to your profile by editing the `_index.md` file, e.g. if you want to update your bio or change your profile picture.
 
 *NOTE*: The user_groups variable has to be set to the correct group the lab member belongs to. These groups are listed under "user_groups" in https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md (e.g. Alumni).
 
 ## Change the categories of people (e.g. add bioinformatics)
 Edit in this doc: https://github.com/neurogenomics/neurogenomics-lab-website/edit/master/content/home/people.md
 
+If you want to move a profile to another "user group", change the user_groups variable to the correct group, for example "Masters Student" to "Alumni".
+
 ## Change the text or background image in 'whats new'/top section of the web page. 
 
-Edit `/content/home/welcome.md`
+Edit `/content/home/welcome.md` if you want to make changes to the "header" section of the webpage. The background image for this section is stored in `assets/media/header.png`. You can change the header by replacing the header.png file with another image or alternatively editing the `image` variable in `content/home/welcome.md`.
 
 ## Importing publications from bibtex
 
@@ -50,14 +52,23 @@ Create a new file/folder equivilent to:
 
 Or just use the [content management system](www.neurogenomics.co.uk/admin)
 
+If you want to add images to your post, place the image in the folder you created for the post and display it in the post by inserting the following line to your post text: 
+`![write your caption here](filename.jpg)` 
+
+If you want to make yourself as the author of the post, simply write your name (as it appears on the webpage) in the authors field in the following way:
+`authors: ["Firstname Lastname"]` 
+
+If you want to include multiple authors, separate author names with commas: 
+`authors: ["Firstname Lastname", "Second Author"]` 
+
 ## Edit the homepage text
-Edit the contents of `/neurogenomics-lab-website/content/authors/admin`
+Edit the contents of `/neurogenomics-lab-website/content/authors/admin/_index.md`. You can also change the "profile picture" by changing the avatar image stored in the folder. Make sure that the `avatar_filename` field points to the right image stored in the `admin` folder. 
 
 # Editing major structural elements
 ## Add new types of sections / widgets
 The widgets/sections that are available are described [here](https://wowchemy.com/docs/page-builder/).
 
-In short, go here: `https://github.com/NathanSkene/neurogenomics-lab-website/tree/master/content/home` and toggle `active=true` and vica versa 
+In short, go here: `https://github.com/neurogenomics-lab-website/tree/master/content/home` and create an `.md` file for the widget/section you want to include. You can activate it by setting `active: true` and vice versa. Remember to also update the file which controls the navigation bar on top: `config/_default/menus.yaml`. You can reorder the items in the navigation bar by changing the value of `weight`. 
 
 ## Managing the site / DNS
 
