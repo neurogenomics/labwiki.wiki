@@ -37,7 +37,23 @@ Edit `/content/home/welcome.md` if you want to make changes to the "header" sect
 
 ## Importing publications from bibtex
 
-Use the academic-tool: `https://github.com/wowchemy/hugo-academic-cli`
+Use the academic-tool: `https://github.com/wowchemy/hugo-academic-cli`. Make sure you install the version included in the command below – otherwise the publications won't be parsed correctly. Install academic tools with pip3: 
+1. `pip3 install academic==0.5.1`
+
+2. Add the BibTeX reference for the new publications you wish to add in https://github.com/neurogenomics/neurogenomics-lab-website/blob/master/works.bib. 
+
+3. Clone the GitHub repository to your computer with the instructions above. In your terminal `cd` to the project directory and `git pull` to get the most recent version of the website (if you already had the repository cloned on your machine). Then use the following command to create index.md files and folders under `content/publication/`: 
+`academic import --bibtex data/works.bib --normalize`
+
+4. To make sure that the publication you added is linked to your account on the lab's website, you have to edit the `authors` field in the `index.md` file you have just created. Therefore, in the list of `authors`, make sure that the initials of your middle names are not included and the name appears exactly like it does on your profile on the website. For example, if in the `authors` field Nathan's name is written as `"Nathan G Skene"`, it won't appear in his profile – the name has to be exactly `"Nathan Skene"`. 
+
+5. If you wish to include a link to the pdf of the publication you have just added, add a field `url_pdf:` and insert the link to the article website. 
+
+6. Once you have made sure the author names of the lab members are inputted correctly and the link to the article pdf is set, commit and push your changes to the GitHub repository (from the project directory):
+`git add . --all`
+`git commit -m "Added new publications"`
+`git push`
+  
 
 Goto Orcid and export to bibtex: `https://orcid.org/my-orcid`
 
