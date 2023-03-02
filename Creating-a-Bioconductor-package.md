@@ -563,8 +563,8 @@ git checkout -b RELEASE_3_13 upstream/RELEASE_3_13
 ```
  git checkout master
  git merge origin/master
- git merge upstream/master
- git push upstream master
+ git merge upstream/devel
+ git push upstream devel
  git push origin master
 ```
 
@@ -584,7 +584,7 @@ For the `master` branch,
  git checkout master
  #FIX BUG
  #Commit changes
- git push upstream master
+ git push upstream devel
  git push origin master
 ```
 
@@ -601,11 +601,11 @@ These resources are very helpful for [bug fixing](http://bioconductor.org/develo
 
 ### Future development
 
-As you work on future enhancements to the code you should push changes to your master branch as well as upstream to the master branch along with a single integer bump in the (x.y.z) z version number. This would be something like:
+As you work on future enhancements to the code you should push changes to your master branch as well as upstream to the `devel` branch along with a single integer bump in the (x.y.z) z version number. This would be something like:
 
 ```
 git checkout master
-git push upstream master
+git push upstream devel
 git push origin master
 ```
 
@@ -637,6 +637,6 @@ git clone "you repo"
 git remote add upstream git@git.bioconductor.org:packages/MungeSumstats
 git fetch -all
 #now you can see all upstream bioconductor releases and dev
-git push upstream master
+git push upstream devel
 #should work
 ```
