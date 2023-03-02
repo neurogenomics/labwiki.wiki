@@ -463,12 +463,14 @@ Details on what to expect after submission can be found [here](https://github.co
  2. Once this is cleared, a moderator will be assigned to your package and the package will be labelled `2. Review in progress`. At this stage, you must set up remotes to push to git.bioconductor.org. Read [this](http://contributions.bioconductor.org/git-version-control.html#new-package-workflow) on setting up remotes to Bioconductor. This is called "upstream". 
  3. Throughout `2. Review in progress` stage, you may face errors in your package(s). Warnings and errors could be raised from BiocChecks and/or by the moderator. These need to be resolved, the version of your package bumped and pushed to *bioconductor git repository (upstream)* and then your *git repository master branch* (**in that order**, this is important as you can get errors otherwise). Use the same R development lifecycle described in section 3 and this [help page](https://bioconductor.org/developers/how-to/git/new-package-workflow/) describing how to bump versions and push to bioconductor to trigger another build. Essentially the extra step is to update the version in 0.99.X and push upstream to the Bioconductor git and to your master branch with the following commands to trigger a new build. :
 
+**NOTE**: ⚠️ Since March 8th 2023, Bioc has changed the name of their upstream development branch from `master` to `devel` (see [here for details](https://bioconductor.github.io/biocblog/posts/2023-03-01-transition-to-devel/)). While Bioc currently recommends renaming your GitHub `master` branch to `devel`, we disagree with this strategy as it is counter to GitHub conventions and is likely to cause confusion amongst developers and users. Instead, we recommend using the `main:devel` syntax to map your GitHub branch `master` to the upstream Bioc `devel` branch.
+
 ```
-git push upstream master # git.bioconductor 
+git push upstream master:devel # git.bioconductor 
 git push origin master # personal git
 ```
 
-If you get the error `error: failed to push some refs to 'git@git.bioconductor.org:packages/<package_name>.git'` try replacing `master` with `main:master`, as suggested in [Step 5 here](https://bioconductor.org/developers/how-to/git/new-package-workflow/).
+If you get the error `error: failed to push some refs to 'git@git.bioconductor.org:packages/<package_name>.git'` try replacing `master:devel` with `main:devel`, as suggested in [Step 5 here](https://bioconductor.org/developers/how-to/git/new-package-workflow/).
 
 ### Troubleshooting Bioconductor write access
 
