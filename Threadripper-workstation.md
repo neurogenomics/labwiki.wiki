@@ -140,7 +140,10 @@ tr_jupyter <port1> <port2>
 You can setup each conda env to be detected like so:
 
 ```
-ipython kernel install --user --name=<name>
+conda activate base
+conda install -c conda-forge nb_conda_kernels
+conda activate <env_name>
+ipython kernel install --user --name=<env_name>
 ```
 
 
