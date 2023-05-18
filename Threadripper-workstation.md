@@ -80,9 +80,9 @@ This `-p 8787:8787`bit forwards the port from inside of the docker image to the
 
 ---
 
-# Jupyter notebook server
+# Jupyter server
 
-Connect to a remote Jupyter notebook on a remote server (e.g. the Threadripper) as if it were on your local computer.
+Connect to a remote Jupyter Notebook/Lab session on a remote server (e.g. the Threadripper) as if it were on your local computer.
 
 For detailed instructions, follow this [Tutorial](https://ljvmiranda921.github.io/notebook/2018/01/31/running-a-jupyter-notebook/). To summarise you:
 
@@ -92,11 +92,28 @@ For detailed instructions, follow this [Tutorial](https://ljvmiranda921.github.i
 jupyter notebook password
 ```
 
-1. Start a Jupyter notebook instance on the remote machine via command line. Optionally, you can start a `tmux` session first to ensure that Jupyter will keep running even if the terminal on your local machine is closed (see [here](https://stackoverflow.com/a/51646797) for further details).
+Or, if you prefer using Jupyter Lab:
+```
+jupyter lab password
+```
+
+
+1. Start a Jupyter instance on the remote machine via command line. Optionally, you can start a `tmux` session first to ensure that Jupyter will keep running even if the terminal on your local machine is closed (see [here](https://stackoverflow.com/a/51646797) for further details).
+
 ```
 tmux new -s jupyter
-jupyter notebook
 ```
+
+Now start the Jupyter Notebook:
+```
+jupyter notebook --no-browser
+```
+
+Alternatively, you can use Jupyter Lab:
+```
+jupyter lab --no-browser --ip "*" --notebook-dir </your/dir>
+```
+
 2. NOTE: make sure you change `<username>` to your actual remote server username first.
     Access it using the following bash command on your local computer saved in your `~/.bashrc` file.
 
@@ -114,9 +131,25 @@ function tr_jupyter(){
 1. Make sure the  function is loaded (you may need to start a new `bash` session if you just amended the `~/.bashrc` file).
 2. In command line, run: 
 ```
-tr_jupyter(<port1>, <port2>)
+tr_jupyter <port1> <port2>
 ```
 3. This will open a Jupyter notebook folder in your web browser, which you can then use to open a Jupyter notebook. Importantly, this notebook has access to files on the remote machine and runs commands using the remote machine's computing resources (as opposed to your local machine). 
+ 
+4. You may notice that your conda environments don't automatically appear as options when selecting your kernel. 
+
+You can setup each conda env to be detected like so:
+
+
+Alternatively, you can use the [`mamba_gator`](https://github.com/mamba-org/gator) extension to manage your conda environments directly from within Jupyter Notebook/Lab. Install `jupyterlab` and `mamba_gator`to your "base" conda env like so:
+```
+conda activate base
+conda install -c conda-forge jupyterlab mamba_gator
+```
+Now when you go to your Settings tab, you'll see a new option called "Conda Packages Manager". 
+
+**Note**: The first time you click this, it may take a long time for it to find all your environments and the packages within them (note the spinning arrows). Wait until this is done and then you can begin managing your conda envs. If it continues to take a very long time, you may need to restart your Jupyter session and reconnect (the issue should be resolved automatically after this and you should see all of your conda envs listed).
+
+<img width="341" alt="Screenshot 2023-05-18 at 12 44 15" src="https://github.com/neurogenomics/labwiki/assets/34280215/9c696706-f2c9-4859-99cf-5a4782b11755">
 
 ---
 
