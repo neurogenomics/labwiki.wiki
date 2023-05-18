@@ -139,6 +139,10 @@ tr_jupyter <port1> <port2>
 
 You can setup each conda env to be detected like so:
 
+```
+ipython kernel install --user --name=<name>
+```
+
 
 Alternatively, you can use the [`mamba_gator`](https://github.com/mamba-org/gator) extension to manage your conda environments directly from within Jupyter Notebook/Lab. Install `jupyterlab` and `mamba_gator`to your "base" conda env like so:
 ```
