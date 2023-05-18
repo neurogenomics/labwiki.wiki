@@ -82,35 +82,41 @@ This `-p 8787:8787`bit forwards the port from inside of the docker image to the
 
 # Jupyter notebook server
 
-Connect to a remote Jupyter notebook on the Threadripper as if it were on your local computer.
+Connect to a remote Jupyter notebook on a remote server (e.g. the Threadripper) as if it were on your local computer.
 
 For detailed instructions, follow this [Tutorial](https://ljvmiranda921.github.io/notebook/2018/01/31/running-a-jupyter-notebook/). To summarise you:
 
-1. If you haven't done so already, create a password for  Jupyter  on the Threadripper
+1. If you haven't done so already, create a password for  Jupyter  on the remote machine:
 
 ```
 jupyter notebook password
 ```
 
-1. Start a Jupyter notebook instance on the Threadripper \(via command line\).
-2. NOTE: make sure you change `<username>` to your actual Threadripper username first.
-    Access it using the following bash command on your local computer saved in your 
+1. Start a Jupyter notebook instance on the remote machine via command line. Optionally, you can start a `tmux` session first to ensure that Jupyter will keep running even if the terminal on your local machine is closed (see [here](https://stackoverflow.com/a/51646797) for further details).
+```
+tmux new -s jupyter
+jupyter notebook
+```
+2. NOTE: make sure you change `<username>` to your actual remote server username first.
+    Access it using the following bash command on your local computer saved in your `~/.bashrc` file.
 
 ```
 function tr_jupyter(){
     # Forwards port $1 into port $2 and listens to it
     ### Example of what the final command looks like ###
-    ## ssh -N -f -L localhost:1080:localhost:1070 bschilder@wmcr-nskene.med.ic.ac.uk 
+    ## ssh -N -f -L localhost:1080:localhost:1070 bschilder@146.169.8.44
     ### A more flexible function to use any port you want
-    ssh -N -f -L localhost:$2:localhost:$1 <username>@wmcr-nskene.med.ic.ac.uk 
+    ssh -N -f -L localhost:$2:localhost:$1 <username>@<hostname> 
     open http://localhost:$2/
 }
 ```
 
-1. Make sure the  function is loaded \(e.g. 
+1. Make sure the  function is loaded (you may need to start a new `bash` session if you just amended the `~/.bashrc` file).
 2. In command line, run: 
-3. This will open a Jupyter notebook folder in your web browser, which you can then use to open a Jupyter notebook. Importantly, this notebook has access to files on the Threadripper and runs commands using the Threadripper's computing resources. 
-    1. If Jupyter doesn't automatically launch, you can also go to 
+```
+tr_jupyter(<port1>, <port2>)
+```
+3. This will open a Jupyter notebook folder in your web browser, which you can then use to open a Jupyter notebook. Importantly, this notebook has access to files on the remote machine and runs commands using the remote machine's computing resources (as opposed to your local machine). 
 
 ---
 
