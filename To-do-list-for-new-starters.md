@@ -48,8 +48,7 @@ If you are new to statistics (or stats in R) then there are two fundamental meth
 ## Suggested
 ## Suggestion about note taking
 
-I recommend using Evernote to keep track of your work / notes. Try it if you haven't before. Keep notes on all computer errors etc in here.
-Understanding biology involves integrating over a huge amount of information to grasp the patterns. I recommend using [Obsidian](https://obsidian.md/) to keep track of your work / notes. Try it if you haven't before. Keep notes on papers and books you have read, datasets that might be useful, computer errors etc in here. Here is a short article discussing [how to use Obsidian](https://rolisz.ro/2020/07/28/obsidian/). Have a read about Zettelkasten method's of note taking.
+I recommend using [Obsidian](https://obsidian.md/) to keep track of your work / notes. Try it if you haven't before. Keep notes on papers and books you have read, datasets that might be useful, computer errors etc in here. Here is a short article discussing [how to use Obsidian](https://rolisz.ro/2020/07/28/obsidian/). Have a read about Zettelkasten method's of note taking.
 
 ## Online tools
 
