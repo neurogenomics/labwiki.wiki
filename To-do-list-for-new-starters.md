@@ -8,13 +8,13 @@ Join the UKDRI slack channel once you have a DRI login, and sign up to the #lab-
 
 Send me a profile photo and a short bio paragraph to go on the [lab website](https://osf.io/6w7f9/wiki/The%20lab%20website/).
 
-Signup to present at the neurogenomics seminar series emails: https://docs.google.com/spreadsheets/d/1xJLMnoU4vUrTTLBThYGCFEGFscsKKneR2ugYRWkZj9Q/edit?usp=sharing
+Get slack installed and ensure you've got access to lab-skene, and lab-neurogenomics. Email Nathan if there's any issue.
 
-Ask Teemu to add you to the internal journal club mailing list
+Signup to present at the next available lab meeting (ensure it's after you've had a couple of months in the lab at least): https://docs.google.com/spreadsheets/d/1z77H6UniPF1fkcf5XXO985LEDilTMhm3mSpZXzK3GSA/edit#gid=0
+
+Ask Jade (c.leung@imperial.ac.uk) to add you to the internal journal club mailing list
 
 Create a Github account if you don't already have one: send me your username so I can add you to the group's project space (https://github.com/neurogenomics). Try to do all your work within a Github repository.
-
-Join the neurogenomics seminar mailing list: https://groups.google.com/forum/#!forum/london-genomics-journal-club
 
 Join the lab's mailing list: https://groups.google.com/forum/#!forum/neurogenomics-lab
 
