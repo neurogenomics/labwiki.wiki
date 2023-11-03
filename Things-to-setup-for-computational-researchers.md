@@ -1,6 +1,6 @@
 Ensure that you have Github and are part of the neurogenomics org
 
-# Setup free access GitHub copilot (for staff/students):
+# Setup free access GitHub copilot (for staff/students)
 - Navigate to https://education.github.com/benefits
 - Select get student/teacher benefits (teachers includes all staff as far as I can see)
 - If not already signed in to GitHub then sign in via prompt
