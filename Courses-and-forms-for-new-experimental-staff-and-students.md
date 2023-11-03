@@ -26,6 +26,12 @@ Staff/students planning to work on research projects involving work with animals
 * If access outside of “normal working hours” is required, then a lone working risk assessment (see Lab Manager for template) must be completed and apply for consent to work via the on-line application form.  [Lone working consent application form](https://www.imperial.ac.uk/safety/safety-by-topic/lone-working/applying-for-lone-working-consent/)
 - The approval chain is:  Line manager, Lab Manager, Faculty Safety Advisor.  Eg:  Yu Ye, Megan Winterbotham, Diane Thomason.  
 
+Researchers on staff or PhD positions, who will be doing experimental work, should request access to the procurement system:
+- You need to attend a training course before getting access to iProcurement
+- Please find here some information about the purchasing system iProcurement:
+https://www.imperial.ac.uk/staff-development/people-and-organisational-development/core-skills/processes/finance-training/introduction-to-purchasing/
+- Please contact Apurvi Northam ([a.northam@imperial.ac.uk](mailto:a.northam@imperial.ac.uk)) for the upcoming training dates and enrolment into the course.
+
 Note: Undergraduate students must not lone work. 
 
 MRes students may only lone work with their supervisor present.  
