@@ -23,6 +23,14 @@
 * Lab software
   *  [[MAGMA_Celltyping]]
   *  [EWCE](https://github.com/NathanSkene/EWCE)
+  *  [MultiEWCE](https://github.com/neurogenomics/MultiEWCE)
+  *  [Rworkflows](https://github.com/neurogenomics/rworkflows)
+  *  [EpiCompare](https://github.com/neurogenomics/EpiCompare)
+  *  [MungeSumstats](https://github.com/neurogenomics/MungeSumstats)
+  *  [OrthoGene](https://github.com/neurogenomics/orthogene)
+  *  [scFlow](https://nf-co.re/scflow/dev)
+  *  [HPOExplorer](https://github.com/neurogenomics/HPOExplorer)
+  *  [scKirby](https://github.com/neurogenomics/scKirby)
 * Genetics
   *  [[GWAS Summary Statistics]]
 * Reproducibility
