@@ -13,6 +13,7 @@
   *  [[Cloud Computing]]
   *  [[Docker]]
   *  [[Creating a Bioconductor package]]
+  *  [[PBS example scripts for the Imperial HPC]] 
   *  [[HPC Issues list]]
   *  [[Nextflow]]
   *  [[Shared tools on Imperial HPC]]
