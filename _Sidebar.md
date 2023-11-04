@@ -2,7 +2,7 @@
 * [[Useful Info]]
   * [[Student resources]]
 * [[To do list for new starters]]
-  * [[Editing Courses and forms for new experimental staff and students]]
+  * [[Courses and forms for new experimental staff and students]]
   * [[Things to setup for computational researchers]]
   * [[Commercialisation and startups]]
   * [[Lab organisational profiles online]]
