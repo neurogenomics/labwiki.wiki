@@ -22,6 +22,7 @@
   *  [[R markdown]]
 * Lab software
   *  [[MAGMA_Celltyping]]
+  *  [EWCE](https://github.com/NathanSkene/EWCE)
 * Genetics
   *  [[GWAS Summary Statistics]]
 * Reproducibility
