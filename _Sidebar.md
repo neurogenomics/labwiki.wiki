@@ -37,6 +37,7 @@
   *  [[Reproducible bioinformatics: how?]]
   *  [[Reproducible bioinformatics: why?]]
 * [[The Lab Website]]
+*[[Brain Banks]]
 * Lab resources
   *  [[Threadripper workstation]]
 * Administrative stuff
