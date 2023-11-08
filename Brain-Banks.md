@@ -1,4 +1,4 @@
-# **Brain banks** 
+# **Brain Banks** 
 
 [Brain banks](https://github.com/neurogenomics/BrainBankRequests/blob/master/README.md#brain-banks) are specialised facilities that collect, store, and distribute post-mortem brain tissue for research into neurological and neurodegenerative disorders.
 
