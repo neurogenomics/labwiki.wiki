@@ -1,6 +1,6 @@
 # **Brain banks** 
 
-**Brain banks** are specialised facilities that collect, store, and distribute post-mortem brain tissue for research into neurological and neurodegenerative disorders (https://github.com/neurogenomics/BrainBankRequests/blob/master/README.md#brain-banks).
+**Brain banks** are specialised facilities that collect, store, and distribute post-mortem brain [tissue for research into neurological and neurodegenerative disorders](https://github.com/neurogenomics/BrainBankRequests/blob/master/README.md#brain-banks).
 
 ## Parkinson's UK (**PDUK**) Brain Bank
 
