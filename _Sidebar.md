@@ -17,7 +17,7 @@
   *  [[HPC Issues list]]
   *  [[Nextflow]]
   *  [[Shared tools on Imperial HPC]]
-  *  [[VSCode Live Share]]
+  *  [[VSCode]]
   *  [[Working with Google Cloud Platform]]
   *  [[R markdown]]
 * Lab software
