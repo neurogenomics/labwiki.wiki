@@ -18,7 +18,7 @@ Join the lab's mailing list: https://groups.google.com/forum/#!forum/neurogenomi
 
 Read about our reason's for supporting [open science](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20why%3F/) and [what you can do to support it](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20how%3F/).
 
-Take a look at the [Useful Info](https://osf.io/6w7f9/wiki/Useful%20Info/) page. There may be something there you want to know!
+Take a look at the [[Useful Info]] page. There may be something there you want to know!
 
 ## Training
 
