@@ -12,8 +12,6 @@ Get slack installed and ensure you've got access to lab-skene, and lab-neurogeno
 
 Signup to present at the next available lab meeting (ensure it's after you've had a couple of months in the lab at least): https://docs.google.com/spreadsheets/d/1z77H6UniPF1fkcf5XXO985LEDilTMhm3mSpZXzK3GSA/edit#gid=0
 
-Ask Jade (c.leung@imperial.ac.uk) to add you to the internal journal club mailing list
-
 Create a Github account if you don't already have one: send me your username so I can add you to the group's project space (https://github.com/neurogenomics). Try to do all your work within a Github repository. Regardless of whether you will be working in the wet or dry lab, we expect you to use github for project management. This video explains how we do so (https://www.youtube.com/watch?v=zTNDo4PGTds&t=1s), please watch and take into consideration.
 
 Join the lab's mailing list: https://groups.google.com/forum/#!forum/neurogenomics-lab
