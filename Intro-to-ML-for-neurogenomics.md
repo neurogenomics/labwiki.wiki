@@ -5,7 +5,7 @@ We recommend that you get familiar with all the below skill sets:
 Coding: 
 - While the primary language used within the lab is R, for ML work, you will need to use Python
 - You will need to become familiar with deep Learning frameworks (Pytorch and possibly Tensorflow/Keras)
-  - Some important models in the field (e.g. Enformer) were developed using TensorFlow
+  - Some important models in the field (e.g. Enformer) were developed using TensorFlow, so if you will be fine tuning that model, you'll need to use TensorFlow... although apparently a student in the Gagneur lab has now got it working in PyTorch
   - However, it is best to focus on learning PyTorch. Most new ML methods now appear in pytorch first as this is where most of the field are working. PyTorch gives more control and is just a bit nicer to use (although there is a slightly steeper learning curve with it). 
 - Know how to create and efficiently use data loaders and model architecture.
 
