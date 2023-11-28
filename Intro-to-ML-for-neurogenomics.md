@@ -13,7 +13,9 @@ Model training monitoring: [weights and biases](https://wandb.ai/site)
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
 
-The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field, important for having shown the attention can be used to extend the range of input 
+The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field, important for having shown the attention can be used to extend the range of input data.
+
+The Avocado model can be used to impute missing genomic tracks from the ENCODE project: [this paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-01977-6) first introduced the model, while [this paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-01978-5) showed how it can be extended.
 
 The [Kipoi repository](https://kipoi.org/) collects trained models in genomics
 
