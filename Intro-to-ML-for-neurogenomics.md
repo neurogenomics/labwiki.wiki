@@ -8,7 +8,7 @@ Model training monitoring: [weights and biases](https://wandb.ai/site)
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
 
-The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field 
+The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field, important for having shown the attention can be used to extend the range of input 
 
 The [Kipoi repository](https://kipoi.org/) collects trained models in genomics
 
