@@ -11,6 +11,7 @@
   * [[Intro to ML for neurogenomics]]
 * [[Recommended Reading]]
 * [[Computing]]
+  *  [Our Private Cloud System](https://www.imperial.ac.uk/dementia-research-institute/resources/private-cloud-guide/)
   *  [[Cloud Computing]]
   *  [[Docker]]
   *  [[Creating a Bioconductor package]]
