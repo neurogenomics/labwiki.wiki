@@ -6,9 +6,12 @@ Coding:
   - However, it is best to focus on learning PyTorch. Most new ML methods now appear in pytorch first as this is where most of the field are working. PyTorch gives more control and is just a bit nicer to use (although there is a slightly steeper learning curve with it). 
 - Know how to create and efficiently use data loaders and model architecture.
 
-How to efficiently use GPUs for model training - Linux programming skills, distributed training with multiplr GPUs & physical data location in relation to the GPUs
+How to efficiently use GPUs for model training:
+- Linux programming skills
+- Distributed training with multiple GPUs & physical data location in relation to the GPUs
 
-Model training monitoring: [weights and biases](https://wandb.ai/site)
+Model training monitoring: 
+- [weights and biases](https://wandb.ai/site) is an important tool for monitoring how your training runs are progressing. It can work for both PyTorch and TensorFlow and you should get familiar with it's usage.
 
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
