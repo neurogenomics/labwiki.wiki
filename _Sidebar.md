@@ -8,6 +8,7 @@
   * [[Lab organisational profiles online]]
   * [[Learning to program in R]]
   * [[Training Opportunities]]
+  * [[Intro to ML for neurogenomics]]
 * [[Recommended Reading]]
 * [[Computing]]
   *  [[Cloud Computing]]
