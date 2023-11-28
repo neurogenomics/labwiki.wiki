@@ -8,11 +8,19 @@ Model training monitoring: [weights and biases](https://wandb.ai/site)
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
 
+The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field 
+
+It’s worth reading [this recent review paper](https://arxiv.org/abs/2311.07621) but note Anshul Kundaje’s comments on it [here](https://twitter.com/anshulkundaje/status/1724858978390479164). An older but well written review is here: https://www.nature.com/articles/s41576-019-0122-6
+
 # Access to GPUs
 We have access to three main sets of GPUs:
-- Our private cloud
+- Our private cloud with 1x A100 GPU and an NVideo RTX 2080 Ti
+- The Imperial HPC
+- Payam's cluster of 20 A100 GPUs and over 3000 CPU cores
 
 Our recommended approach is:
-Test changes and small runs on the private cluster GPU so that you get instant results
-If multiple GPUs are needed swap to submitting the 'full' job on the HPC.
-Caveat to this is that the HPC has a pretty short time limit (72 hours) so if you need to train for longer, use the GPU on the private cluster
+- Test changes and small runs on the private cluster GPU so that you get instant results
+- If multiple GPUs are needed swap to submitting the 'full' job on the HPC.
+- Caveat to this is that the HPC has a pretty short time limit (72 hours) so if you need to train for longer, use the GPU on the private cluster
+
+While the 20 GPU cluster is powerful, it is run on kubernetes system and currently requires that you use jupyter notebooks with it which has a quite large overhead over running a python file. Importanly, the system also resets every night so the max you could run for is 24 hrs. It may be worth returning to check this out though and we encourage you to check to see if this is still the case.
