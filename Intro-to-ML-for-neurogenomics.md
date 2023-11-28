@@ -1,4 +1,7 @@
 # General machine learning skills
+
+We recommend that you get familiar with all the below skill sets:
+
 Coding: 
 - While the primary language used within the lab is R, for ML work, you will need to use Python
 - You will need to become familiar with deep Learning frameworks (Pytorch and possibly Tensorflow/Keras)
@@ -9,9 +12,13 @@ Coding:
 How to efficiently use GPUs for model training:
 - Linux programming skills
 - Distributed training with multiple GPUs & physical data location in relation to the GPUs
+- Learn to use the GPUs on the Imperial HPC
+- Learn to use the GPUs on our private cloud
 
 Model training monitoring: 
 - [weights and biases](https://wandb.ai/site) is an important tool for monitoring how your training runs are progressing. It can work for both PyTorch and TensorFlow and you should get familiar with it's usage.
+
+Once you have progressed with this, 
 
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
