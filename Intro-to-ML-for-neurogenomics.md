@@ -10,7 +10,13 @@ How to propose the problem and correctly create a training, validation and test 
 
 The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field 
 
+The [Kipoi repository](https://kipoi.org/) collects trained models in genomics
+
 It’s worth reading [this recent review paper](https://arxiv.org/abs/2311.07621) but note Anshul Kundaje’s comments on it [here](https://twitter.com/anshulkundaje/status/1724858978390479164). An older but well written review is here: https://www.nature.com/articles/s41576-019-0122-6
+
+# Labs in the field
+This is a brief set of notes thrown together but some of those who work in the area include:
+- [Gagneur lab](https://www.cs.cit.tum.de/cmm/research/)
 
 # Access to GPUs
 We have access to three main sets of GPUs:
