@@ -1,5 +1,10 @@
 # General machine learning skills
-Coding: Python skills and Deep Learning frameworks (Pytorch and possibly Tensorflow/Keras). Know how to create and efficiently use data loaders and model architecture.
+Coding: 
+- While the primary language used within the lab is R, for ML work, you will need to use Python
+- You will need to become familiar with deep Learning frameworks (Pytorch and possibly Tensorflow/Keras)
+  - Some important models in the field (e.g. Enformer) were developed using TensorFlow
+  - However, it is best to focus on learning PyTorch. Most new ML methods now appear in pytorch first as this is where most of the field are working. PyTorch gives more control and is just a bit nicer to use (although there is a slightly steeper learning curve with it). 
+- Know how to create and efficiently use data loaders and model architecture.
 
 How to efficiently use GPUs for model training - Linux programming skills, distributed training with multiplr GPUs & physical data location in relation to the GPUs
 
