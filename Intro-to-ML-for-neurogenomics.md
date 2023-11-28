@@ -21,7 +21,12 @@ It’s worth reading [this recent review paper](https://arxiv.org/abs/2311.07621
 
 # Labs in the field
 This is a brief set of notes thrown together but some of those who work in the area include:
-- [Gagneur lab](https://www.cs.cit.tum.de/cmm/research/)
+- [Gagneur lab, TUM](https://www.cs.cit.tum.de/cmm/research/)
+- [Kundaje lab, Stanford](https://kundajelab.stanford.edu/)
+- [Kelly lab, Calico](https://www.davidrkelley.com/projects)
+- [Koo lab, CSHL](https://www.cshl.edu/research/faculty-staff/peter-koo/)
+- [Jacob Schreiber](https://scholar.google.com/citations?user=9Y8vHKUAAAAJ&hl=en&oi=ao)
+- [Nobel lab](https://noble.gs.washington.edu/)
 
 # Access to GPUs
 We have access to three main sets of GPUs:
