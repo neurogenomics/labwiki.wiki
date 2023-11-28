@@ -35,6 +35,12 @@ The [Kipoi repository](https://kipoi.org/) collects trained models in genomics
 
 It’s worth reading [this recent review paper](https://arxiv.org/abs/2311.07621) but note Anshul Kundaje’s comments on it [here](https://twitter.com/anshulkundaje/status/1724858978390479164). An older but well written review is here: https://www.nature.com/articles/s41576-019-0122-6
 
+There have been a few DREAM challenges, where defined problems were set and people competed at them:
+- [ENCODE Dream challenge](http://dreamchallenges.org/project/encode-dream-in-vivo-transcription-factor-binding-site-prediction-challenge/). Only a small fraction of all possible TF-cell type pairs have been profiled. One solution is to build machine learning models trained on currently available epigenomic data sets that can be applied to the remaining missing pairs. The challenge focused on around 20 TFs each of which has data from around three/four cell types. They competed to find the best model at predicting expression in new cell types, which they were not trained on.
+
+- [ENCODE Imputation challenge](https://www.synapse.org/#!Synapse:syn17083203/wiki/587213). The goal of the ENCODE Imputation Challenge is a systematic evaluation and benchmarking of computational methods for imputing biochemical data associated with functional genomic elements produced by various types of genomics assays. The challenge will be carried out in parallel with ENCODE’s ongoing data generation efforts, thereby allowing truly prospective validation of methods on newly acquired data sets.
+
+
 # Labs in the field
 This is a brief set of notes thrown together but some of those who work in the area include:
 - [Gagneur lab, TUM](https://www.cs.cit.tum.de/cmm/research/)
