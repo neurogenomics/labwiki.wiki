@@ -18,7 +18,11 @@ How to efficiently use GPUs for model training:
 Model training monitoring: 
 - [weights and biases](https://wandb.ai/site) is an important tool for monitoring how your training runs are progressing. It can work for both PyTorch and TensorFlow and you should get familiar with it's usage.
 
-Once you have progressed with this, 
+Once you have progressed with this:
+- Get used to using Enformer Celltyping
+  - clone the repo on your personal folder on the HPC and then have a go working through the install instructions including creating a conda environment and running the [using enformer celltyping tutorial](https://github.com/neurogenomics/EnformerCelltyping/blob/master/using_enformer_celltyping.ipynb) first in an interactive jupyter notebook on the HPC then take part of the code and submit it as a job to the cluster so you get used to it.
+- Try running the BXD code
+  -  https://github.com/neurogenomics/bxd_dna_pred
 
 # Machine learning for genomics
 How to propose the problem and correctly create a training, validation and test set to show appropriate performance and avoid data leakage. Jacob Schreiber has a good paper on this: [Navigating the pitfalls of applying machine learning in genomics](https://www.nature.com/articles/s41576-021-00434-9)
