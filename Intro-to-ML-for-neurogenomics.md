@@ -34,6 +34,7 @@ How to propose the problem and correctly create a training, validation and test 
 
 ## Important papers in the field
 
+- Great general intro paper to DL for genomics, I would start here: [Deep learning: new computational modelling techniques for genomics](https://www.nature.com/articles/s41576-019-0122-6)
 - The [Enformer model](https://www.nature.com/articles/s41592-021-01252-x) is one of the key papers in the field, important for having shown the attention can be used to extend the range of input data.
 - The [Borzoi](https://www.biorxiv.org/content/10.1101/2023.08.30.555582v1), the next iteration of enformer which can now predict RNA-Seq directly (rather than counts aggregated to TSS). It uses a U-Net architecture on top of the enformer architecture resulting in a higher resolution 32 bp res instead of 128 bp and increases the receptive field from 196k bp to 524k bp.
 - The Avocado model can be used to impute missing genomic tracks from the ENCODE project: [this paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-01977-6) first introduced the model, while [this paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-01978-5) showed how it can be extended.
