@@ -88,7 +88,9 @@ Another decent option is [travis](https://travis-ci.org/). Travis integrates wit
 **NOTE** - when you create a test file it must start with "test-" i.e. 
 `test-my_first_function.R`
 
-More generally, It is worth having a separate test R script per each function R script in your package. It is helpful to keep tests vague but ensure they cover all functionality of your package. **Note** you need test coverage to be 80%+ for Bioconductor. 
+More generally, It is worth having a separate test R script per each function R script in your package. It is helpful to keep tests vague but ensure they cover all functionality of your package. **Note** you need test coverage to be 80%+ for Bioconductor.
+
+Note that if your tests are too time/RAM consuming might be best to use long tests see [here](https://contributions.bioconductor.org/long-tests.html)for more info for implementations and use [MungeSumstats](https://github.com/neurogenomics/MungeSumstats) as a reference.
 
 ### 2.3 Code coverage
 A good way to check if your tests cover all functionality of your package are to use a code coverage tool. I recommend [codecov](https://about.codecov.io/) which integrates with your github repository and gives you a detailed code coverage report each time you push to github. You can use this to identify the sections of each function which aren't currently covered by your tests, making the development process far easier.
