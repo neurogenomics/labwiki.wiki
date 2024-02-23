@@ -50,3 +50,4 @@
   * [[Booking a room for a meeting conference]]
   * [[Open Access Charges]]
   * [[Claiming expenses (for students)]]
+  * [[Printing posters]]
