@@ -1,1 +1,3 @@
 You email [imperial.college@paragon-cc.co.uk](mailto:imperial.college@paragon-cc.co.uk) and collect the poster in South Ken a day or two later. The print request form is [here](https://raw.githubusercontent.com/neurogenomics/labwiki/main/print_request_form.docx).
+
+To get a tube, you can pay an extra £2 when you get your poster printed, otherwise there are some proper ones in the office that you can borrow
