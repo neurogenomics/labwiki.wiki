@@ -1,0 +1,1 @@
+You email [imperial.college@paragon-cc.co.uk](mailto:imperial.college@paragon-cc.co.uk) and collect the poster in South Ken a day or two later. The print request form is [here](https://raw.githubusercontent.com/neurogenomics/labwiki/main/print_request_form.docx).
