@@ -42,6 +42,7 @@
 * Experimental
   * [[Brain Banks]]
   * [[Importing and posting samples]]
+  * [[SOPs for recording and handling samples]]
 * Lab resources
   *  [[Threadripper workstation]]
 * Administrative stuff
