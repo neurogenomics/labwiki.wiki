@@ -6,7 +6,7 @@ Possibly the quickest survey of the field available currently is in a series of 
 
 See [these lectures](https://liulab-dfci.github.io/bioinfo-combio/index.html) prepared by Prof [Jia Liu](https://liugroup.us/) at Harvard for a good overview of computational biology. They cover everything from next gen sequencing through to single cell RNA-seq.
 
-## Short intro to complex trait genetics (via twitter)
+### Short intro to complex trait genetics (via twitter)
 
 These two twitter threads are great summaries about what is known:
 https://twitter.com/SashaGusevPosts/status/1647421238799736833
