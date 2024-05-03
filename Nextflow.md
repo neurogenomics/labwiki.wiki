@@ -265,6 +265,10 @@ Note that unlike the previous examples, we're placing the `-C` argument *right a
 
 [Here's a 15 minutes video about configs](https://www.youtube.com/watch?v=cXBYusdjrc0&feature=youtu.be).
 
+## The Nextflow work directory
+
+The Nextflow `work` directory contains intermediate files and logs for each pipeline process. These files are organised into hash-named subdirectories and are useful for debugging and when you want to resume a pipeline (e.g., following an error). However, this directory is not cleaned automatically when the pipeline successfully finishes and can, therefore, become extremely bloated. You should regularly delete this directory to avoid eating into the lab's storage quota!
+
 ## Singularity 
 
 Using a [Singularity](https://sylabs.io/singularity/) container is the best way to get your Nextflow pipeline working reliably in different computing environments, as it contains all of the necessary software (with the correct versions) to run the pipeline. They can even be used to run Docker (another container application that isn't usually supported on HPCs).
