@@ -242,6 +242,18 @@ process {
          }
 }
 ```
+Note that if your pipeline used to work but now fails, the HPC queue classes may have changed without an update to the `imperial` or `imperial_mb` profile (or someone has introduced a bug when editing the profile). For example, as of 10/05/2024, the v1_throughput72 queue is limited to 1 node per job, 1-8 CPU cores per job, 1-100 GB of memory and a wall-clock time of 9-72 hours. If your config file contained the chunk
+
+```
+withLabel:process_low {
+        queue = 'v1_throughput72'
+        cpus   = 2 
+        memory = 48.GB
+        time   = 8.h
+    }
+```
+
+any process with the label `process_low` would fail at submission (with the above error) because the specified time does not meet the queue's minimum wall-clock time. In this scenario, changing the line `time = 8.h` to `time = 9.h` would resolve the error.
  
 
 ## Order of Nextflow configs/profiles matters! 
