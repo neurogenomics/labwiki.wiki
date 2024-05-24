@@ -18,6 +18,7 @@
   *  [[PBS example scripts for the Imperial HPC]] 
   *  [[HPC Issues list]]
   *  [[Nextflow]]
+  *  [[Analysing TIP-seq data with the nf-core/cutandrun pipeline]]
   *  [[Shared tools on Imperial HPC]]
   *  [[VSCode]]
   *  [[Working with Google Cloud Platform]]
