@@ -22,6 +22,7 @@
   *  [[Shared tools on Imperial HPC]]
   *  [[VSCode]]
   *  [[Working with Google Cloud Platform]]
+  *  [[Retrieving raw sequence data from the SRA]]
   *  [[R markdown]]
 * Lab software
   *  [[MAGMA_Celltyping]]
