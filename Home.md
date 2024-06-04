@@ -22,5 +22,5 @@ The lab believes in the value of developing commercialisable research. We strong
 
 - [Cloud computing](https://github.com/neurogenomics/labwiki/wiki/Cloud-Computing) and working with [Google Cloud Platform](https://github.com/neurogenomics/labwiki/wiki/Working-with-Google-Cloud-Platform)
 - Notes on using lab tools including [MAGMA_Celltyping]()
-- Notes on using [Nextflow and NF-Core](https://github.com/neurogenomics/labwiki/wiki/NextFlow)
+- Notes on using [Nextflow and NF-Core](https://github.com/neurogenomics/labwiki/wiki/NextFlow) and [running the nf-core/cutandrun pipeline](https://github.com/neurogenomics/labwiki/wiki/Analysing-TIP-seq-data-with-the-nf-core-cutandrun-pipeline)
 - [[HPC Issues list]]
