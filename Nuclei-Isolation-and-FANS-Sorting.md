@@ -18,3 +18,20 @@ Reference:  https://www.biorxiv.org/content/10.1101/2020.10.23.351809v1
 Full protocol: [Alexi Nott Lab protocol.docx](https://github.com/user-attachments/files/15820406/Alexi.Nott.Lab.protocol.docx)
 
 
+# Current Protocol: from Paul Matthews Lab
+
+## Key characteristics
+
+Sample type: frozen post-mortem human tissue
+Sample preparation: A cryostat is used to cut samples into 80 µm sections. These smaller sections facilitate easier homogenisation, produce less stress on the sample compared to manual cutting, and ensure consistency in the amount of tissue used
+Volumes and Equipment: The protocol uses smaller volumes, a 2 mL douncer, and a small centrifuge. All steps are performed in low-bind Eppendorf tubes to minimise nuclei loss due to sticking, resulting in the use of fewer reagents
+Density gradient: Includes a density gradient to handle post-mortem tissues
+Antibodies: NeuN and SOX10 antibodies (not previously conjugated) are used with an incubation time of 1 hour. Secondary antibodies (488 anti-goat and 647 anti-mouse) have an incubation time of 30 minutes, reducing the total antibody incubation time to 1 hour and 30 minutes
+scRNA-seq compatibility: The protocol is optimised for scRNA-seq and is specifically used to prepare nuclei for the 10X multiome sequencing (ATAC + gene expression) assay
+Challenges: The small centrifuge used has a fixed angle, causing nuclei to stick to one side of the tube. This sticking was tried to be reduced by coating all the tubes with BSA
+
+
+Reference: https://www.nature.com/articles/nprot.2016.015 
+
+Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachments/files/15820433/Paul.Matthews.Lab.protocol.docx)
+
