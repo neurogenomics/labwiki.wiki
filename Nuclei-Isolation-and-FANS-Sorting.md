@@ -22,16 +22,30 @@ Full protocol: [Alexi Nott Lab protocol.docx](https://github.com/user-attachment
 
 ## Key characteristics
 
-Sample type: frozen post-mortem human tissue
-Sample preparation: A cryostat is used to cut samples into 80 µm sections. These smaller sections facilitate easier homogenisation, produce less stress on the sample compared to manual cutting, and ensure consistency in the amount of tissue used
-Volumes and Equipment: The protocol uses smaller volumes, a 2 mL douncer, and a small centrifuge. All steps are performed in low-bind Eppendorf tubes to minimise nuclei loss due to sticking, resulting in the use of fewer reagents
-Density gradient: Includes a density gradient to handle post-mortem tissues
-Antibodies: NeuN and SOX10 antibodies (not previously conjugated) are used with an incubation time of 1 hour. Secondary antibodies (488 anti-goat and 647 anti-mouse) have an incubation time of 30 minutes, reducing the total antibody incubation time to 1 hour and 30 minutes
-scRNA-seq compatibility: The protocol is optimised for scRNA-seq and is specifically used to prepare nuclei for the 10X multiome sequencing (ATAC + gene expression) assay
-Challenges: The small centrifuge used has a fixed angle, causing nuclei to stick to one side of the tube. This sticking was tried to be reduced by coating all the tubes with BSA
+* Sample type: frozen post-mortem human tissue
+* Sample preparation: A cryostat is used to cut samples into 80 µm sections. These smaller sections facilitate easier homogenisation, produce less stress on the sample compared to manual cutting, and ensure consistency in the amount of tissue used
+* Volumes and Equipment: The protocol uses smaller volumes, a 2 mL douncer, and a small centrifuge. All steps are performed in low-bind Eppendorf tubes to minimise nuclei loss due to sticking, resulting in the use of fewer reagents
+* Density gradient: Includes a density gradient to handle post-mortem tissues
+* Antibodies: NeuN and SOX10 antibodies (not previously conjugated) are used with an incubation time of 1 hour. Secondary antibodies (488 anti-goat and 647 anti-mouse) have an incubation time of 30 minutes, reducing the total antibody incubation time to 1 hour and 30 minutes
+* scRNA-seq compatibility: The protocol is optimised for scRNA-seq and is specifically used to prepare nuclei for the 10X multiome sequencing (ATAC + gene expression) assay
+* Challenges: The small centrifuge used has a fixed angle, causing nuclei to stick to one side of the tube. This sticking was tried to be reduced by coating all the tubes with BSA
 
 
 Reference: https://www.nature.com/articles/nprot.2016.015 
 
 Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachments/files/15820433/Paul.Matthews.Lab.protocol.docx)
 
+# Further optimisations implemented on the current protocol
+
+* Low retention tips: Using low retention tips to reduce the loss of nuclei
+* Centrifuge Adaptation: We use a large centrifuge with a swinging bucket and low-bind Eppendorf tubes, employing FACS tubes as adapters. This reduces nuclei loss by ensuring that nuclei concentrate at the bottom of the tubes rather than sticking to the walls
+* Filtering steps: Reduced filtering steps from three to one before sorting to improve efficiency and reduce sample loss
+
+# Gating strategy: current gating strategy as per https://www.protocols.io/view/fluorescence-activated-nuclei-sorting-fans-on-huma-36wgq4965vk5/v1 
+
+# Next Steps
+
+We plan to integrate the following pre-conjugated antibodies into the current protocol this would allow us to also sort for microglia and will reduce the washing steps between primary and secondary antibody incubation: 
+* NeuN 488: neurons
+* Sox10 NL557: oligodendrocyte 
+* IRF8 APC: microglia
