@@ -45,6 +45,7 @@
   * [[Brain Banks]]
   * [[Importing and posting samples]]
   * [[SOPs for recording and handling samples]]
+  * [[nuclei isolation]]
 * Lab resources
   *  [[Threadripper workstation]]
 * Administrative stuff
