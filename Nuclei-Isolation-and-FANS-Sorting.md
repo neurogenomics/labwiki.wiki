@@ -8,7 +8,7 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 
 * Sample type: frozen resected human tissue
 * Sample preparation: Manually cut tissue in the hood, which was less precise and has led to inconsistencies in the amount of tissue used
-* Volumes and equipment: The use of larger volumes and equipment (such as a 7mL douncer and larger centrifuge) increased the risk of nuclei loss, and require more reagents 
+* Volumes and equipment: Almost all the steps are performed in 15mL falcons. The use of larger volumes and equipment (such as a 7mL douncer and larger centrifuge) increased the risk of nuclei loss, and require more reagents 
 * Density gradient: No density gradient was used; the protocol was optimised for cleaner, resected tissues. Post-mortem tissues are generally not as clean and a density gradient is usually recommended, however this can also lead to a greater sample loss
 * Antibodies: **NeuN 488** (product code: MAB377X) and **Olig2 647** (product code: AB225100) pre-conjugated antibodies were used, with **overnight** incubation
 
@@ -24,7 +24,7 @@ Full protocol:
 
 * Sample type: frozen post-mortem human tissue
 * Sample preparation: A cryostat is used to cut samples into 80 µm sections. These smaller sections facilitate easier homogenisation, produce less stress on the sample compared to manual cutting, and ensure consistency in the amount of tissue used
-* Volumes and equipment: The protocol uses smaller volumes, a 2 mL douncer, and a small centrifuge. All steps are performed in low-bind Eppendorf tubes to minimise nuclei loss due to sticking, resulting in the use of fewer reagents
+* Volumes and equipment: The protocol uses smaller volumes, a 2 mL douncer, and a small centrifuge. All steps are performed in 1.5 mL low-bind Eppendorf tubes to minimise nuclei loss due to sticking, resulting in the use of fewer reagents
 * Density gradient: Includes a density gradient to handle post-mortem tissues
 * Antibodies: **NeuN** (product code: MAB377)and **Sox10** (product code: AF2864) antibodies (not previously conjugated) are used with an incubation time of 1 hour. Secondary antibodies (**488 anti-goat** and **647 anti-mouse**) have an incubation time of 30 minutes, reducing the total antibody incubation time to **1 hour and 30 minutes**
 * scRNA-seq compatibility: The protocol is optimised for scRNA-seq and is specifically used to prepare nuclei for the 10X multiome sequencing (ATAC + gene expression) assay
