@@ -4,7 +4,7 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 
 # Initial Protocol: from Alexi Nott Lab
 
-## Key characteristics:
+## Key characteristics
 
 * Sample type: frozen resected human tissue
 * Sample preparation: Manually cut tissue in the hood, which was less precise and has led to inconsistencies in the amount of tissue used
@@ -41,7 +41,7 @@ Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachm
 * Centrifuge Adaptation: We use a large centrifuge with a swinging bucket and low-bind Eppendorf tubes, employing FACS tubes as adapters. This reduces nuclei loss by ensuring that nuclei concentrate at the bottom of the tubes rather than sticking to the walls
 * Filtering steps: Reduced filtering steps from three to one before sorting to improve efficiency and reduce sample loss
 
-**Gating strategy:** 
+## Gating strategy
 
 current gating strategy as per https://www.protocols.io/view/fluorescence-activated-nuclei-sorting-fans-on-huma-36wgq4965vk5/v1 
 
