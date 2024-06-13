@@ -41,7 +41,8 @@ Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachm
 * Centrifuge Adaptation: We use a large centrifuge with a swinging bucket and low-bind Eppendorf tubes, employing FACS tubes as adapters. This reduces nuclei loss by ensuring that nuclei concentrate at the bottom of the tubes rather than sticking to the walls
 * Filtering steps: Reduced filtering steps from three to one before sorting to improve efficiency and reduce sample loss
 
-**Gating strategy:** current gating strategy as per https://www.protocols.io/view/fluorescence-activated-nuclei-sorting-fans-on-huma-36wgq4965vk5/v1 
+**Gating strategy:** 
+current gating strategy as per https://www.protocols.io/view/fluorescence-activated-nuclei-sorting-fans-on-huma-36wgq4965vk5/v1 
 
 # Next Steps
 
