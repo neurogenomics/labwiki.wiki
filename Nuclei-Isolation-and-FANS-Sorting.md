@@ -42,6 +42,7 @@ Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachm
 * Filtering steps: Reduced filtering steps from three to one before sorting to improve efficiency and reduce sample loss
 
 **Gating strategy:** 
+
 current gating strategy as per https://www.protocols.io/view/fluorescence-activated-nuclei-sorting-fans-on-huma-36wgq4965vk5/v1 
 
 # Next Steps
