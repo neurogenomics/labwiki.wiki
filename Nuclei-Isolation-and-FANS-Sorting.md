@@ -12,3 +12,8 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 * Density gradient: No density gradient was used; the protocol was optimised for cleaner, resected tissues. Post-mortem tissues are generally not as clean and a density gradient is usually recommended, however this can also lead to a greater sample loss
 * Antibodies: NeuN 488 and Olig2 647 pre-conjugated antibodies were used, with overnight incubation
 
+
+Reference:  https://www.biorxiv.org/content/10.1101/2020.10.23.351809v1 
+
+Full protocol:
+
