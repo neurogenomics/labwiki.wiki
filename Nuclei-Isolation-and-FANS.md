@@ -10,7 +10,7 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 * Sample preparation: Manually cut tissue in the hood, which is less precise and leads to inconsistencies in the amount of tissue used
 * Volumes and equipment: Almost all the steps are performed in 15mL falcons. The use of larger volumes and equipment (such as a 7mL douncer and larger centrifuge) increases the risk of nuclei loss, and require more reagents 
 * Density gradient: No density gradient is used; the protocol was optimised for cleaner, resected tissues. Post-mortem tissues are generally not as clean and a density gradient is usually recommended, however this can also lead to a greater sample loss
-* Antibodies: **NeuN 488** (product code: MAB377X) and **Olig2 647** (product code: AB225100) pre-conjugated antibodies are used, with **overnight** incubation
+* Antibodies: **NeuN 488** (product code: MAB377X) and **Olig2 647** (product code: AB225100) pre-conjugated antibodies are used, with **overnight** incubation. The overnight incubation at 4C can cause RNA degradation.
 
 
 Reference:  https://www.biorxiv.org/content/10.1101/2020.10.23.351809v1 
@@ -33,7 +33,8 @@ Full protocol:
 
 Reference: https://www.nature.com/articles/nprot.2016.015 
 
-Full protocol: 
+Full protocol: [Paul Matthews Lab protocol.docx](https://github.com/user-attachments/files/15836404/Paul.Matthews.Lab.protocol.docx)
+
 
 # Further optimisations implemented on the current protocol
 
