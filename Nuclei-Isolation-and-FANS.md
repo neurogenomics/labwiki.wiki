@@ -15,7 +15,8 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 
 Reference:  https://www.biorxiv.org/content/10.1101/2020.10.23.351809v1 
 
-Full protocol: 
+Full protocol: [Alexi Nott Lab protocol.docx](https://github.com/user-attachments/files/15836476/Alexi.Nott.Lab.protocol.docx)
+
 
 
 # Current Protocol: from Paul Matthews Lab
