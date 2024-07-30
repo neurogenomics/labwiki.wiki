@@ -1,3 +1,6 @@
+# Overview
+
+Here, we provide a summary of the progress made so far regarding unfixed nuclei isolation from post-mortem human brain samples and fluorescence-activated nuclei sorting (FANS) protocols in our lab. We have evaluated and further optimised protocols from the Nott and Paul Matthews Labs to better suit our experimental needs. Our research focuses on both the epigenome and transcriptome, which influences our choice of protocols to ensure compatibility with both types of analyses. The following sections detail the differences between the initial and current protocols, the reasons for the change, additional optimisations implemented so far, and future steps.
 
 ### Initial Protocol: Alexi Nott Lab
 
