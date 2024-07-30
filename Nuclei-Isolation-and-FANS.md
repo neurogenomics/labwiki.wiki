@@ -4,7 +4,7 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 ### Initial protocol: Alexi Nott Lab
 
 #### Key characteristics
-- **Sample type:** Originally designed for frozen resected human tissue. Adapted for post-mortem tissue in our lab
+- **Sample type:** Originally designed for frozen resected human tissue. Used for post-mortem tissue in our lab
 - **Sample preparation:** Manual cutting of tissue in the hood, which can lead to inconsistencies and increased tissue loss
 - **Volumes and equipment:** Utilises 15 mL Falcon tubes and a 7 mL douncer, increasing the risk of nuclei loss and requiring more reagents. The protocol uses a large centrifuge with a swinging bucket to ensure nuclei concentrate at the bottom of the tubes
 - **Density gradient:** No sucrose density gradient used, which may be less effective for post-mortem tissues that are generally less clean, leading to increased debris and background autofluorescence
