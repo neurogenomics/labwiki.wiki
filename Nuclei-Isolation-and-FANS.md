@@ -33,7 +33,7 @@ Here, we provide a summary of the progress made so far regarding unfixed nuclei 
 - **Antibodies:** NeuN (MAB377) and Sox10 (AF2864) antibodies (unconjugated) with a 1-hour incubation. Secondary antibodies (488 anti-goat and 647 anti-mouse) have a 30-minute incubation time, reducing total antibody incubation to 1 hour and 30 minutes. This approach helps preserve RNA integrity for downstream assays
 - **scRNA-seq Compatibility:** Optimised for scRNA-seq and used to prepare nuclei for the 10X multiome sequencing (ATAC + gene expression) assay
 
-**Reference:** [Matthews Lab Protocol](https://www.nature.com/articles/nprot.2016.015)  
+**Reference:** [Reference paper for Matthews Lab Protocol](https://www.nature.com/articles/nprot.2016.015)  
 **Full Protocol:** [Paul Matthews Lab protocol.docx](https://github.com/user-attachments/files/16431257/Paul.Matthews.Lab.protocol.docx)
 
 
