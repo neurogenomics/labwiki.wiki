@@ -81,10 +81,11 @@ To adapt the protocol for proteomics purposes we performed two experiments:
 
 <img width="716" alt="BSA1   BSA2" src="https://github.com/user-attachments/assets/572343f5-42f0-4790-9850-cc817bdc6eec">
 
+
 ### Reducing autofluorescence
 
 To address autofluorescence issues, we tested the use of True Black dye:
 - We split the sample (100 mg each) into standard and True Black conditions (1:20 dilution in 70% ethanol). Reduced antibody incubation to 1 hour
-- **Results:** Identified four populations: NeuN+, Olig2+, IRF8+, and triple negative. True Black seems to reduce background signal but also decreased overall staining intensity. The NeuN+ population decreased, and the IRF8+ population was less well-separated compared to previous experiments.
+- **Results:** Identified four populations: NeuN+, Olig2+, IRF8+, and triple negative. True Black seems to reduce background signal but also decreased overall staining intensity. The NeuN+ population decreased, and the IRF8+ population was less well-separated compared to previous experiments
 
 
