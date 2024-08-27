@@ -23,6 +23,7 @@
   *  [[VSCode]]
   *  [[Working with Google Cloud Platform]]
   *  [[Retrieving raw sequence data from the SRA]]
+  *  [[Submitting read data to the European Nucleotide Archive]]
   *  [[R markdown]]
 * Lab software
   *  [[MAGMA_Celltyping]]
