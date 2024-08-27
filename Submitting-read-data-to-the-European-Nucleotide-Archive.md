@@ -1,0 +1,1 @@
+The European Nucleotide Archive (ENA) is a comprehensive database of genomic sequence data. Here, we include instructions for submitting your read data to the archive. 
