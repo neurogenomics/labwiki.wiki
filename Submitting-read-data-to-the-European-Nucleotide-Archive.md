@@ -32,11 +32,13 @@ The European Nucleotide Archive (ENA) is a comprehensive database of genomic seq
 
 4. Use a command-line FTP client to transfer your read data to the ENA.
 
-> First, you need to open up the terminal and navigate to the folder where your read data is stored (if the data is on the HPC, log in). When you have found the read data, type `lftp webin2.ebi.ac.uk -u ENA_USERNAME`, replacing ENA_USERNAME with the lab account username. Click enter, and you will be prompted to enter the account password.
+> First, you need to open up the terminal and navigate to the folder where your read data is stored (if the data is on the HPC, log in). When you have found the read data, type `lftp webin2.ebi.ac.uk -u ENA_USERNAME`, replacing ENA_USERNAME with the lab account username. Click enter, and you will be prompted to enter the account password. If you don't have lftp, you can install lftp using [Brew](https://formulae.brew.sh/formula/lftp) (Mac) or [Conda](https://anaconda.org/conda-forge/lftp) (Windows and Mac).
 
-> With the connection established, transfer your read data using the command `mput ./FILE_NAME`. File transfers can take a while.
+> With the connection established, transfer your read data using the command `mput ./FILE_NAME`. File transfers can take a while, and when they have finished, you can use the `ls` command to confirm the transfer was successful.
 
 5. Submit a run.
+
+
 
 
 
