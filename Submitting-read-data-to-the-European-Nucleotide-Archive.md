@@ -16,6 +16,8 @@ The European Nucleotide Archive (ENA) is a comprehensive database of genomic seq
   <img width="1000" alt="image" src="https://github.com/user-attachments/assets/836fbf52-3bc3-42b1-a9cd-7e841b47d581">
 </div>
 
+<br>
+
 3. Register a sample.
 
 > The sample corresponds to the sequenced biomaterial. Click on "Register Sample" and download the checklist that most closely relates to the type of sample you are uploading. This will probably be the "default sample". The checklist will have mandatory fields that must be completed, such as the taxonomy ID of the organism from which the sample comes.
@@ -24,7 +26,18 @@ The European Nucleotide Archive (ENA) is a comprehensive database of genomic seq
   <img width="1000" alt="image" src="https://github.com/user-attachments/assets/caa9c845-e2ed-49b8-a4e5-3e37c31db7b1">
 </div>
 
-> If you want to include additional information, toggle the optional fields (like cell type or tissue type). When you have selected the options you want, download the spreadsheet. Open the spreadsheet in Excel and fill in according to the instructions under [Step 2](https://ena-docs.readthedocs.io/en/latest/submit/samples/interactive.html) of the ENA documentation.
+<br> 
+
+> If you want to include additional information, toggle the optional fields (like cell type or tissue type). When you have selected the options you want, download the spreadsheet. Open the spreadsheet in Excel and fill it out according to the instructions under [Step 2](https://ena-docs.readthedocs.io/en/latest/submit/samples/interactive.html) of the ENA documentation.
+
+4. Use a command-line FTP client to transfer your read data to the ENA.
+
+> First, you need to open up the terminal and navigate to the folder where your read data is stored (if the data is on the HPC, log in). When you have found the read data, type `lftp webin2.ebi.ac.uk -u ENA_USERNAME`, replacing ENA_USERNAME with the lab account username. Click enter, and you will be prompted to enter the account password.
+
+> With the connection established, transfer your read data using the command `mput ./FILE_NAME`. File transfers can take a while.
+
+5. Submit a run.
+
 
 
 
