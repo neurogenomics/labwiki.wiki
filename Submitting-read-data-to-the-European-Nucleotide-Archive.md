@@ -28,15 +28,41 @@ The European Nucleotide Archive (ENA) is a comprehensive database of genomic seq
 
 <br> 
 
-> If you want to include additional information, toggle the optional fields (like cell type or tissue type). When you have selected the options you want, download the spreadsheet. Open the spreadsheet in Excel and fill it out according to the instructions under [Step 2](https://ena-docs.readthedocs.io/en/latest/submit/samples/interactive.html) of the ENA documentation.
+> If you want to include additional information, toggle the optional fields (like cell type or tissue type). When you have selected the options you want, download the spreadsheet. Open the spreadsheet in Excel and fill it out according to the instructions under [Step 2 & 3](https://ena-docs.readthedocs.io/en/latest/submit/samples/interactive.html) of the ENA documentation.
 
 4. Use a command-line FTP client to transfer your read data to the ENA.
 
-> First, you need to open up the terminal and navigate to the folder where your read data is stored (if the data is on the HPC, log in). When you have found the read data, type `lftp webin2.ebi.ac.uk -u ENA_USERNAME`, replacing ENA_USERNAME with the lab account username. Click enter, and you will be prompted to enter the account password. If you don't have lftp, you can install lftp using [Brew](https://formulae.brew.sh/formula/lftp) (Mac) or [Conda](https://anaconda.org/conda-forge/lftp) (Windows and Mac).
+> First, you need to open up the terminal and navigate to the folder where your read data is stored (if the data is on the HPC, log in). When you have found the read data, we need to generate an MD5 hash for each file that we plan on uploading. This can be done with a single command:
+
+<div align="center">
+  <img width="750" alt="image" src="https://github.com/user-attachments/assets/aa5e2456-062d-427a-8963-d30a74bda18e">
+</div>
+
+<br> 
+
+> Make a note of each file's hash, as you will need this for a later step! With the hashes generated, we can now upload the data to the ENA. Type `lftp webin2.ebi.ac.uk -u ENA_USERNAME`, replacing ENA_USERNAME with the lab account username. Click enter, and you will be prompted to enter the account password. If you don't have lftp, you can install lftp using [Brew](https://formulae.brew.sh/formula/lftp) (Mac) or [Conda](https://anaconda.org/conda-forge/lftp) (Windows and Mac).
 
 > With the connection established, transfer your read data using the command `mput ./FILE_NAME`. File transfers can take a while, and when they have finished, you can use the `ls` command to confirm the transfer was successful.
 
 5. Submit a run.
+
+> This is the final stage and is similar to how we registered a sample. Start by clicking on "Submit Reads" and then select the file format of your read data (e.g. BAM or FASTQ). 
+
+<div align="center">
+  <img width="1000" alt="image" src="https://github.com/user-attachments/assets/e9f6e2b7-8c91-484f-bdf4-a3341e8b1884">
+</div>
+
+<br>
+
+> Next, download the template and open it in Excel. For details of each field, refer to the "Please select fields" page (you will need to include details of the sequencing). 
+
+<div align="center">
+  <img width="1000" alt="image" src="https://github.com/user-attachments/assets/993f79e8-77b3-4243-a6c2-3237f24784c8">
+</div>
+
+<br>
+
+> Again, follow any guidance on [this page](https://ena-docs.readthedocs.io/en/latest/submit/reads/interactive.html) of the ENA documentation.  With the spreadsheet completed and submitted, you have finished the upload process! Much of the information you have supplied through the previous steps can be edited by clicking on "Studies Report", "Sample Report" or "Runs Report", so do not worry if you have made any mistakes or typos. Also, remember to change the release date of the study if necessary. 
 
 
 
