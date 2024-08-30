@@ -36,6 +36,7 @@
   *  [scFlow](https://nf-co.re/scflow/dev)
   *  [HPOExplorer](https://github.com/neurogenomics/HPOExplorer)
   *  [scKirby](https://github.com/neurogenomics/scKirby)
+  *  [MotifPeeker](https://github.com/neurogenomics/MotifPeeker)
 * Genetics
   *  [[GWAS Summary Statistics]]
 * Reproducibility
