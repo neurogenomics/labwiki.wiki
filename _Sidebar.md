@@ -48,6 +48,7 @@
   * [[Importing and posting samples]]
   * [[SOPs for recording and handling samples]]
   * [[Nuclei Isolation and FANS]]
+  * [coppaFISH](https://github.com/neurogenomics/coppaFISH/wiki)
 * Lab resources
   *  [[Threadripper workstation]]
 * Administrative stuff
