@@ -1,3 +1,6 @@
+> [!NOTE]
+> The machines referenced in this guide are outdated. We now have new workstations, including GPU-equipped models, available for laboratory work. For access and SSH connection details to these new workstations, please contact [Nathan](mailto:n.skene@imperial.ac.uk) or [Hiru](mailto:h.dash@imperial.ac.uk).
+
 The following are ways to interact with and use Nathan Skene's [Threadripper workstation](https://www.lenovo.com/us/en/think-workstations/thinkstation-p-series-towers/ThinkStation-P620/p/33TS3TPP620) \(or really any computer\) remotely.
 
 # Saving your password
