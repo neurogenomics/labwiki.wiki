@@ -37,6 +37,9 @@
   *  [HPOExplorer](https://github.com/neurogenomics/HPOExplorer)
   *  [scKirby](https://github.com/neurogenomics/scKirby)
   *  [MotifPeeker](https://github.com/neurogenomics/MotifPeeker)
+  *  [MSTExplorer](https://github.com/neurogenomics/MSTExplorer)
+  *  [KGExplorer](https://github.com/neurogenomics/KGExplorer)
+  *  [HPOExplorer](https://github.com/neurogenomics/HPOExplorer)
 * Genetics
   *  [[GWAS Summary Statistics]]
 * Reproducibility
@@ -50,7 +53,7 @@
   * [[Nuclei Isolation and FANS]]
   * [coppaFISH](https://github.com/neurogenomics/coppaFISH/wiki)
 * Lab resources
-  *  [[Threadripper workstation]]
+  *  [[High-peformance Workstations]]
 * Administrative stuff
   * [[Creating guest accounts for Imperial]]
   * [[MTAs and data sharing agreements at Imperial]]
