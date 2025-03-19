@@ -53,7 +53,7 @@
   * [[Nuclei Isolation and FANS]]
   * [coppaFISH](https://github.com/neurogenomics/coppaFISH/wiki)
 * Lab resources
-  *  [[High-peformance Workstations]]
+  *  [[High Peformance Workstations]]
 * Administrative stuff
   * [[Creating guest accounts for Imperial]]
   * [[MTAs and data sharing agreements at Imperial]]
