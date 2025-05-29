@@ -54,6 +54,8 @@
   * [coppaFISH](https://github.com/neurogenomics/coppaFISH/wiki)
 * Lab resources
   *  [[High Performance Workstations]]
+* Self-learning
+  * [[Online Resources]]
 * Administrative stuff
   * [[Creating guest accounts for Imperial]]
   * [[MTAs and data sharing agreements at Imperial]]
