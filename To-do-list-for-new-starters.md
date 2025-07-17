@@ -6,7 +6,7 @@ Send me your username so I can give you access to the computing cluster and shar
 
 Join the UKDRI slack channel once you have a DRI login, and sign up to the #lab-neurogenomics channel. If you do not have a DRI login (e.g. you are a masters student), then badget me to add you as a single channel guest, otherwise you'll miss a lot of lab info.
 
-Send me a profile photo and a short bio paragraph to go on the [lab website](https://osf.io/6w7f9/wiki/The%20lab%20website/). Send these to Tom Roberts (t.roberts@imperial.ac.uk).
+Send me a profile photo and a short bio paragraph to go on the [lab website](https://www.neurogenomics.co.uk). Send these to Hiru Dash (h.dash@imperial.ac.uk).
 
 Get slack installed and ensure you've got access to lab-skene, and lab-neurogenomics. Email Nathan if there's any issue.
 
