@@ -1,3 +1,8 @@
+
+
+> [!NOTE]
+> **UPDATE:** Most, if not all, of these issues have been resolved with the new CX3 Phase 2 HPC cluster. The old system is marked for deprecation.
+
 We need to detail a list of issues that people have using the Imperial HPC so they we can get them resolved. Please list/describe any issues that you have below.
 
 # You cannot run more than 50 jobs at a time
