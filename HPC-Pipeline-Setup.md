@@ -28,5 +28,3 @@ If you need to run a pipeline on a raw dataset, please try to re-use an existing
     - Some pipeline scripts will launch the session inside a Tmux window for you automatically.
 
 3. **Document!!** Please place a README file in every raw/input data folder you create with details such as the source of the data, some description, download date, the name of the downloader etc.
-
-4. 
