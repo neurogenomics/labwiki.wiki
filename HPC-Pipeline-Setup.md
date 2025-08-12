@@ -24,7 +24,7 @@ If you need to run a pipeline on a raw dataset, please try to re-use an existing
 1. Launch the main/launcher script directly. This script has very little overhead as all it does it submit children jobs (responsible for the computing) and just tracks their status. Submitting launcher scripts as a PBS job can yield unexpected and ambiguous errors.
 
 2. Launch the main/launcher script in a [Tmux](https://github.com/tmux/tmux/wiki) window. This will ensure that the script continues running even when you disconnect from the HPC and also makes it easier to connect back to the session.
-    - Tmux is a power utility with lots of other uses and I would highly recommend anyone with significant work with shell/terminal to lean.
+    - Tmux is a power utility with lots of other uses and I would highly recommend anyone with significant work with shell/terminal to learn it.
     - Some pipeline scripts will launch the session inside a Tmux window for you automatically.
 
 3. **Document!!** Please place a README file in every raw/input data folder you create with details such as the source of the data, some description, download date, the name of the downloader etc.
