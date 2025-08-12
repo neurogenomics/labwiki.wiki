@@ -3,7 +3,7 @@ We have setup many commonly used pipelines on the RDS for use with HPC.
 If you need to run a pipeline on a raw dataset, please try to re-use an existing setup. If one doesn't exist, please create one following the general convention outlined in this wiki page.
 
 # General Structure
-- All the pipeline and associated data lives in `/rds/general/user/$USER/projects/neurogenomics-lab/live/Data`
+- All the pipelines and associated data lives in `/rds/general/user/$USER/projects/neurogenomics-lab/live/Data`
 - For each pipeline, raw/input data is placed in `.../Data/<pipeline_folder>/raw_data/<raw_data_name>`
 - Each pipeline setup may have slightly different instructions on how to run them. Please refer to the README in the pipeline folder.
 - We aim to setup pipeline in a manner such that the output for each run is created in `.../Data/<pipeline_folder>/processed_data/<raw_Data_name>`
