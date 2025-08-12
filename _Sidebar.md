@@ -16,6 +16,7 @@
   *  [[Docker]]
   *  [[Creating a Bioconductor package]]
   *  [[PBS example scripts for the Imperial HPC]] 
+  *  [[HPC Pipeline Setup]]
   *  [[HPC Issues list]]
   *  [[Nextflow]]
   *  [[Analysing TIP-seq data with the nf-core/cutandrun pipeline]]
