@@ -64,3 +64,4 @@
   * [[Open Access Charges]]
   * [[Claiming expenses (for students)]]
   * [[Printing posters]]
+  * [[Patient and Public Involvement (PPI)]]
