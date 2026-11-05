@@ -1,4 +1,4 @@
-This is the lab standard for running any Nextflow pipeline on lab data on the Imperial HPC (CX3). Follow it so that every run can be found, repeated and logged. The working model is the scTIP-seq setup in `Data/scTIP_seq` (read its `README.md` and `AGENTS.md`); bulk TIP-seq in `Data/tip_seq_new` follows the same pattern.
+This is the lab standard for running any Nextflow pipeline on lab data on the Imperial HPC (CX3). Follow it so that every run can be found, repeated and logged. `Data` below means the lab's RDS folder `/rds/general/project/neurogenomics-lab/live/Data`. The working model is the scTIP-seq setup in `Data/scTIP_seq` (read its `README.md` and `AGENTS.md`); bulk TIP-seq in `Data/tip_seq_new` follows the same pattern.
 
 Existing setups are listed on [[HPC Pipeline Setup]]. Reuse one if it exists; if not, copy the layout below and add yours to that list.
 
@@ -6,7 +6,7 @@ Existing setups are listed on [[HPC Pipeline Setup]]. Reuse one if it exists; if
 
 1. Connect Zscaler and sign in.
 2. `ssh <your username>@login.cx3.hpc.imperial.ac.uk`
-3. Start or reattach a tmux session (`tmux new -s <name>`, `tmux a -t <name>`) and launch runs inside it, on the login node. Don't submit the Nextflow launcher itself as a PBS job; Nextflow submits the real work as PBS jobs.
+3. Start a tmux session (`tmux new -s <name>`) and launch runs inside it, on the login node. `login.cx3` sends you to one of several login nodes, and tmux sessions live only on the node where you started them. Note the node name (`hostname`), and ssh back to that node to reattach (`tmux a -t <name>`). Don't submit the Nextflow launcher itself as a PBS job; Nextflow submits the real work as PBS jobs.
 
 # 2. Folder layout
 
@@ -37,10 +37,11 @@ nextflow run <org>/<pipeline> \
 ```
 
 - **Always pin the version** with `-r`. Never run whatever is on the default branch.
-- **`-profile imperial`** loads nf-core's shared Imperial config: PBS Pro, Singularity, retries, and the 50-job limit.
+- **`-profile imperial`** loads nf-core's shared Imperial config: PBS Pro, Singularity, retries, and a limit of 45 jobs in the queue at once. It works for nf-core pipelines and for lab pipelines built from the nf-core template (jacquard is one), because they load nf-core's shared configs. For any other pipeline, copy the settings from [nf-core's imperial.config](https://github.com/nf-core/configs/blob/master/conf/imperial.config) into a `-c` site config.
 - **Parameters go in `params.yaml`**, not in a `-c` config. A `-c` site config is for infrastructure only.
 - **Nextflow version:** the `Nextflow` module (25.10.2 in Nov 2026) is the default. If a pipeline needs a newer one, pin it with `NXF_VER` and the standalone launcher, as `Data/scTIP_seq` does.
-- **Containers** come from the lab Singularity cache, so they are not re-downloaded for each run.
+- **Containers:** set `export NXF_SINGULARITY_CACHEDIR=/rds/general/project/neurogenomics-lab/live/.singularity-cache` (the lab's shared cache) and `export NXF_SINGULARITY_TMPDIR=/rds/general/user/$USER/ephemeral/tmp`. Images are then downloaded once for the whole lab, not once per run.
+- **Work directory:** put it in your ephemeral space with `-work-dir /rds/general/user/$USER/ephemeral/<pipeline>_work/<delivery>`.
 - If a run fails, rerun the same command; `-resume` picks up where it stopped.
 
 # 4. What every run must leave behind
@@ -54,7 +55,7 @@ In its output folder:
 After a successful run:
 
 - add the date to `record.tsv` for each sample;
-- delete the work directory in your ephemeral space.
+- delete the run's work directory in `/rds/general/user/$USER/ephemeral/`.
 
 # 5. Logging every run centrally (Seqera Platform)
 
@@ -63,7 +64,7 @@ The lab is setting up a Seqera Platform workspace (November 2026), so that every
 Once the workspace exists, set this up once:
 
 1. Create a personal access token in Seqera.
-2. Add `export TOWER_ACCESS_TOKEN=<your token>` to `~/.bashrc` on the HPC. Never put the token in a script, a config file in a repository, or Slack.
+2. Put the token in a private file only you can read: `echo 'export TOWER_ACCESS_TOKEN=<your token>' > ~/.seqera_token && chmod 600 ~/.seqera_token`. Then add `source ~/.seqera_token` to `~/.bashrc` on the HPC. Never put the token in a script, a config file in a repository, or Slack.
 3. Add this to `~/.nextflow/config` on the HPC:
 
    ```
