@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> How to run a pipeline (connecting, pinning versions, what each run must leave behind, and logging to Seqera) is on [[Running pipelines on the HPC]]. This page lists the existing setups.
+
 We have setup many commonly used pipelines on the RDS for use with HPC.
 
 If you need to run a pipeline on a raw dataset, please try to re-use an existing setup. If one doesn't exist, please create one following the general convention outlined in this wiki page.
@@ -15,6 +18,7 @@ If you need to run a pipeline on a raw dataset, please try to re-use an existing
 **Format:** `<pipeline-folder>` - `<pipeline>`
 - `cutandtag` - `nfcore/cutandrun`
 - `cutandrun` - `nfcore/cutandrun` (NEEDS UPDATE)
+- `scTIP_seq` - `neurogenomics/jacquard` (the model setup: see its README and AGENTS.md)
 - `tip_seq_new` - `nfcore/cutandrun`
 - `tip_seq` - `nf-core/cutandrun` (OLD SETUP, DO NOT RENAME/DELETE)
 - `chip-seq-pipeline2` - `ENCODE-DCC/chip-seq-pipeline2`

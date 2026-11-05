@@ -16,6 +16,7 @@
   *  [[Docker]]
   *  [[Creating a Bioconductor package]]
   *  [[PBS example scripts for the Imperial HPC]] 
+  *  [[Running pipelines on the HPC]]
   *  [[HPC Pipeline Setup]]
   *  [[HPC Issues list]]
   *  [[Nextflow]]

@@ -1,3 +1,6 @@
+> [!NOTE]
+> To run a pipeline on lab data, follow [[Running pipelines on the HPC]]. This page is for learning Nextflow. The cutandrun example below dates from 2022: its Java and Nextflow paths and `~/.nftower` credentials are out of date.
+
 # Learning Nextflow
 
 A complete 10 hour workshop on learning Nextflow has been digitised by Seqera Labs: [the videos](https://www.youtube.com/playlist?list=PLPZ8WHdZGxmUv4W8ZRlmstkZwhb_fencI) and [the online resources](https://seqera.io/training/).

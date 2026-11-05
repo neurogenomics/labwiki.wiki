@@ -140,6 +140,13 @@ Many [grand challenges](https://genomebiology.biomedcentral.com/articles/10.1186
 
 * Singleton, Andrew, and John Hardy. "The evolution of genetics: Alzheimer’s and Parkinson’s diseases." Neuron 90.6 (2016): 1154-1163.
 
+### Running analyses reproducibly
+
+Before running pipelines on lab data, read the lab standard: [[Running pipelines on the HPC]]. The two papers behind the tools we use:
+
+* Di Tommaso, P. et al. "Nextflow enables reproducible computational workflows." Nature Biotechnology 35 (2017): 316-319. https://doi.org/10.1038/nbt.3820
+* Ewels, P. A. et al. "The nf-core framework for community-curated bioinformatics pipelines." Nature Biotechnology 38 (2020): 276-278. https://doi.org/10.1038/s41587-020-0439-x
+
 ### Worth reading about statistics
 
 You should be familiar with the papers refered to in the section on [reproducible bioinformatics](https://osf.io/6w7f9/wiki/Reproducible%20bioinformatics:%20why%3F/). It may be worth you watching this video on ['the dance of the p-values'](https://www.youtube.com/watch?v=5OL1RqHrZQ8&t=160s) to build your intuitive sense around statistics.
