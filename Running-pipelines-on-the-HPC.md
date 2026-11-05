@@ -2,6 +2,8 @@ This is the lab standard for running any Nextflow pipeline on lab data on the Im
 
 Existing setups are listed on [[HPC Pipeline Setup]]. Reuse one if it exists; if not, copy the layout below and add yours to that list.
 
+Not every assay follows this layout yet. scRNA-seq runs Cell Ranger, which has its own run steps and outputs, and bulk TIP-seq (`Data/tip_seq_new`) still runs an older nf-core/cutandrun setup while it is rebuilt on current Nextflow. New setups and rebuilds should follow this page.
+
 # 1. Connect
 
 1. Connect Zscaler and sign in.
@@ -59,20 +61,22 @@ After a successful run:
 
 # 5. Logging every run centrally (Seqera Platform)
 
-The lab is setting up a Seqera Platform workspace (November 2026), so that every run anyone starts appears in one list with its status, resources and parameters. Only run metadata goes to Seqera; the data stays on the HPC.
+Every Nextflow run is logged to the lab's Seqera Platform workspace (Seqera Platform was previously called Nextflow Tower), so that every run anyone starts appears in one list with its status, resources, parameters and tasks. Only run metadata goes to Seqera; the data stays on the HPC. Ask Nathan to add you to the workspace.
 
-Once the workspace exists, set this up once:
+Set this up once:
 
-1. Create a personal access token in Seqera.
-2. Put the token in a private file only you can read: `echo 'export TOWER_ACCESS_TOKEN=<your token>' > ~/.seqera_token && chmod 600 ~/.seqera_token`. Then add `source ~/.seqera_token` to `~/.bashrc` on the HPC. Never put the token in a script, a config file in a repository, or Slack.
+1. Create a personal access token in Seqera (your avatar → Settings → Access tokens).
+2. Put the token in a private file only you can read: `echo 'export TOWER_ACCESS_TOKEN=<your token>' > ~/.seqera_token && chmod 600 ~/.seqera_token`. Then add `[ -r ~/.seqera_token ] && . ~/.seqera_token` to `~/.bashrc` on the HPC. Never put the token in a script, a config file in a repository, or Slack.
 3. Add this to `~/.nextflow/config` on the HPC:
 
    ```
    tower {
-     enabled     = true
-     workspaceId = '<lab workspace ID, from the lab Seqera page>'
+     enabled     = System.getenv("TOWER_ACCESS_TOKEN") != null
+     workspaceId = "245451429907410"
    }
    ```
+
+   Logging switches on whenever your token is loaded, and a run never fails for lack of one. Check with `echo ${TOWER_ACCESS_TOKEN:+set}` before launching.
 
 After that, every run you start is logged without any extra flag. Don't use `-C` (it skips this file), and don't switch `tower` off in a pipeline config.
 
