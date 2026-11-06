@@ -34,15 +34,17 @@ Sample names start with their Labstep SK number (e.g. `SK605_...`), so outputs c
 nextflow run <org>/<pipeline> \
   -r <full commit SHA or release tag> \
   -profile imperial \
+  -c /rds/general/project/neurogenomics-lab/live/Tools/nextflow/cx3-lab.config \
   -params-file params.yaml \
   -resume
 ```
 
 - **Always pin the version** with `-r`. Never run whatever is on the default branch.
 - **`-profile imperial`** loads nf-core's shared Imperial config: PBS Pro, Singularity, retries, and a limit of 45 jobs in the queue at once. It works for nf-core pipelines and for lab pipelines built from the nf-core template (jacquard is one), because they load nf-core's shared configs. For any other pipeline, copy the settings from [nf-core's imperial.config](https://github.com/nf-core/configs/blob/master/conf/imperial.config) into a `-c` site config.
+- **`-c …/cx3-lab.config`** is the lab's site config, used on every CX3 run. It points containers at the lab's shared image cache (each image is downloaded once for the whole lab), allows 2 h for image downloads (the 20 min default times out on RDS), caps requests at what CX3 accepts (128 cpus, 920 GB, 72 h), retries only failures caused by memory, time or the job being killed, and gives each task its own `/tmp` on the node's local disk. Source and reasons: [agentic-lab `configs/nextflow`](https://github.com/neurogenomics/agentic-lab/tree/main/configs/nextflow). Pipeline-specific settings (e.g. jacquard's) go in a second `-c` file after it.
 - **Parameters go in `params.yaml`**, not in a `-c` config. A `-c` site config is for infrastructure only.
 - **Nextflow version:** the `Nextflow` module (25.10.2 in Nov 2026) is the default. If a pipeline needs a newer one, pin it with `NXF_VER` and the standalone launcher, as `Data/scTIP_seq` does.
-- **Containers:** set `export NXF_SINGULARITY_CACHEDIR=/rds/general/project/neurogenomics-lab/live/.singularity-cache` (the lab's shared cache) and `export NXF_SINGULARITY_TMPDIR=/rds/general/user/$USER/ephemeral/tmp`. Images are then downloaded once for the whole lab, not once per run.
+- **Containers:** the site config above handles the image cache. You no longer need `NXF_SINGULARITY_CACHEDIR` or `NXF_SINGULARITY_TMPDIR` (Nextflow doesn't read the second one). Keep `APPTAINER_CACHEDIR` out of your home directory, e.g. `export APPTAINER_CACHEDIR=/rds/general/user/$USER/ephemeral/apptainer_cache` in `~/.bashrc`.
 - **Work directory:** put it in your ephemeral space with `-work-dir /rds/general/user/$USER/ephemeral/<pipeline>_work/<delivery>`.
 - If a run fails, rerun the same command; `-resume` picks up where it stopped.
 
