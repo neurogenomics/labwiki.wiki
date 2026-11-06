@@ -9,3 +9,4 @@ https://imperiallondon.sharepoint.com/sites/fom/dobs/dri_white_city/Lab%20manage
 
 The overall level 7 SOPs are here:
 [DRI White City - SOPs Level7 Uren Building - All Documents](https://imperiallondon.sharepoint.com/sites/fom/dobs/dri_white_city/Lab%20management/Forms/AllItems.aspx?id=%2Fsites%2Ffom%2Fdobs%2Fdri%5Fwhite%5Fcity%2FLab%20management%2FHTA%2FSOPs%2FSOPs%20Level7%20Uren%20Building&viewid=b710ab38%2Daf65%2D4692%2D9150%2D17a27f3bae82)
+For how to name experiments and samples, and where to store experimental data, see [[Organising experimental data]].
