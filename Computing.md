@@ -1,3 +1,6 @@
+> [!NOTE]
+> For an overview of every computer the lab uses (CX3, CX3 GPUs, HX2, the lab private-cloud machines, Isambard-AI) and how to get access, see [[Compute at Imperial]]. CX1 mentioned below has been replaced by CX3.
+
 # Learning to use the computing cluster:
 
 To get access to the computing cluster, send [Nathan Skene](https://www.neurogenomics.co.uk/author/nathan-skene/) an email with your username and he will add you.

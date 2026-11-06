@@ -11,6 +11,7 @@
   * [[Intro to ML for neurogenomics]]
 * [[Recommended Reading]]
 * [[Computing]]
+  *  [[Compute at Imperial]]
   *  [Our Private Cloud System](https://www.imperial.ac.uk/dementia-research-institute/resources/private-cloud-guide/)
   *  [[Cloud Computing]]
   *  [[Docker]]

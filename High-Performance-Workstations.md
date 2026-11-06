@@ -1,5 +1,5 @@
 > [!NOTE]
-> The machines referenced in this guide are outdated. We now have new workstations, including GPU-equipped models, available for laboratory work. For access and SSH connection details to these new workstations, please contact [Nathan](mailto:n.skene@imperial.ac.uk) or [Hiru](mailto:h.dash@imperial.ac.uk).
+> The Threadripper workstation described here is no longer in use. The lab now uses GPU and CPU machines on the Imperial private cloud: see [[Compute at Imperial]] for what exists and how to get access. Connection details are not published on this wiki; ask [Hiru](mailto:h.dash@imperial.ac.uk) or [Nathan](mailto:n.skene@imperial.ac.uk). The general tips below (Jupyter over SSH, mounting remote folders, TigerVNC, htop) still apply.
 
 The following are ways to interact with and use Nathan Skene's [Threadripper workstation](https://www.lenovo.com/us/en/think-workstations/thinkstation-p-series-towers/ThinkStation-P620/p/33TS3TPP620) \(or really any computer\) remotely.
 
@@ -7,7 +7,7 @@ The following are ways to interact with and use Nathan Skene's [Threadripper wor
 
 Rather than entering your password every time you `ssh` login to the Threadripper, you can simply use ssh-keygen to do this once:
 ```
-ssh-copy-id <username>@129.31.68.96
+ssh-copy-id <username>@<hostname>
 ```
 This will ask you for your Threadripper password. Afterwards you will no longer have to enter your password from your local computer.
 For a more detailed explanation, [see here](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password).
@@ -30,7 +30,7 @@ You can then `kill` the ones that are no longer needed.
 
 Connect to the Threadripper via the command line \(Mac Terminal\) on your local machine. Ask Nathan Skene to create a username/password for you first.
 
-`ssh <username>@wmcr-nskene.med.ic.ac.uk`
+`ssh <username>@<hostname>`
 
 ---
 
@@ -53,7 +53,7 @@ To create the image, run the following in the Threadripper command line.
 
 ```
 docker run \
- -e PASSWORD=scflow \
+ -e PASSWORD=<choose-a-password> \
  -d \
  -v /mnt/raid1/:/home/rstudio/raid1 \
  -e ROOT=true \
@@ -75,7 +75,7 @@ See 'docker run --help'.` then run `newgrp docker` first.
 
 ## Changing the port number
 
-This `-p 8787:8787`bit forwards the port from inside of the docker image to the workstation, so it's `-p <workstation_port>:<docker_port>`.  If you wanted to run a new docker image then you could, for example, change this to : `-p 8786:8787`and then connect to [http://129.31.68.96:8786/](http://129.31.68.96:8786/) etc.
+This `-p 8787:8787`bit forwards the port from inside of the docker image to the workstation, so it's `-p <workstation_port>:<docker_port>`.  If you wanted to run a new docker image then you could, for example, change this to : `-p 8786:8787`and then connect to [http://<hostname>:8786/](http://<hostname>:8786/) etc.
 
 **Notes**:
 
@@ -124,7 +124,7 @@ jupyter lab --no-browser --ip "*" --notebook-dir </your/dir>
 function tr_jupyter(){
     # Forwards port $1 into port $2 and listens to it
     ### Example of what the final command looks like ###
-    ## ssh -N -f -L localhost:1080:localhost:1070 bschilder@146.169.8.44
+    ## ssh -N -f -L localhost:1080:localhost:1070 <username>@<hostname>
     ### A more flexible function to use any port you want
     ssh -N -f -L localhost:$2:localhost:$1 <username>@<hostname> 
     open http://localhost:$2/
@@ -178,7 +178,7 @@ sudo chown ${USER}:staff /Volumes/TR
 1. Mount the remote computer:
 
 ```
-sshfs <username>@wmcr-nskene.med.ic.ac.uk:/home/<username> /Volumes/TR -o allow_other -o noappledouble -o volname=TR -o follow_symlinks
+sshfs <username>@<hostname>:/home/<username> /Volumes/TR -o allow_other -o noappledouble -o volname=TR -o follow_symlinks
 ```
 
 1. \[
@@ -201,7 +201,7 @@ mountTR(){
         
         sudo mkdir /Volumes/TR
         sudo chown ${USER}:staff /Volumes/TR
-        sshfs <username>@wmcr-nskene.med.ic.ac.uk:/home/<username> /Volumes/TR -o allow_other -o noappledouble -o volname=TR -o follow_symlinks
+        sshfs <username>@<hostname>:/home/<username> /Volumes/TR -o allow_other -o noappledouble -o volname=TR -o follow_symlinks
 }
 ```
 
