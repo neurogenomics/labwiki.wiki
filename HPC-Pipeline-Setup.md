@@ -19,7 +19,7 @@ If you need to run a pipeline on a raw dataset, please try to re-use an existing
 - `cutandtag` - `nfcore/cutandrun`
 - `cutandrun` - `nfcore/cutandrun` (NEEDS UPDATE)
 - `scTIP_seq` - `neurogenomics/jacquard` (the model setup: see its README and AGENTS.md)
-- `tip_seq_new` - `nfcore/cutandrun`
+- `tip_seq_new` - `neurogenomics/bulk-tipseq-pipeline` (nf-core/cutandrun dev + the lab's linear-dedup fix, Nextflow 25.10.2, scTIP_seq layout; see its README and AGENTS.md). Run scripts made before Nov 2026 still work: old-style calls go to `legacy/pipeline.sh` (HDash/cutandrun on Nextflow 23.10.0)
 - `tip_seq` - `nf-core/cutandrun` (OLD SETUP, DO NOT RENAME/DELETE)
 - `chip-seq-pipeline2` - `ENCODE-DCC/chip-seq-pipeline2`
 
