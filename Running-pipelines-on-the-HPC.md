@@ -63,7 +63,7 @@ After a successful run:
 
 # 5. Logging every run centrally (Seqera Platform)
 
-Every Nextflow run is logged to the lab's Seqera Platform workspace (Seqera Platform was previously called Nextflow Tower), so that every run anyone starts appears in one list with its status, resources, parameters and tasks. Only run metadata goes to Seqera; the data stays on the HPC. Ask Nathan to add you to the workspace.
+Every Nextflow run is logged to the lab's Seqera Platform workspace (Seqera Platform was previously called Nextflow Tower), so that every run anyone starts appears in one list with its status, resources, parameters and tasks. Sequencing data and results stay on the HPC, and so does the compute. What Seqera does receive: the command line, parameters, file paths and names (including sample names), the script of every task, and resource usage. If those must not leave Imperial for your project (for example human samples), ask Nathan before turning logging on. Ask Nathan to add you to the workspace (`cx3`, in the lab's Seqera Academic Program organisation).
 
 Set this up once:
 
@@ -74,13 +74,13 @@ Set this up once:
    ```
    tower {
      enabled     = System.getenv("TOWER_ACCESS_TOKEN") != null
-     workspaceId = "245451429907410"
+     workspaceId = "119410054919795"   // lab workspace cx3
    }
    ```
 
    Logging switches on whenever your token is loaded, and a run never fails for lack of one. Check with `echo ${TOWER_ACCESS_TOKEN:+set}` before launching.
 
-After that, every run you start is logged without any extra flag. Don't use `-C` (it skips this file), and don't switch `tower` off in a pipeline config.
+After that, every run you start is logged without any extra flag. Don't use `-C` (it skips this file), and don't switch `tower` off in a pipeline config. If you set this up before December 2026, change the workspace number in your file to the one above.
 
 Runs that don't reach Seqera are still visible: every launch leaves a `.nextflow.log`, and a weekly check compares those on RDS with Seqera's list and asks the person who started any missing run.
 

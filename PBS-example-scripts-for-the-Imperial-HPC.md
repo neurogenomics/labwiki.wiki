@@ -35,7 +35,7 @@ See [cpu_single.pbs](https://github.com/neurogenomics/labwiki/blob/main/pbs_exam
 
 ### Single, GPU jobs
 
-The HPC cluster at imperial has multiple GPUs (A30's and A100's - although the A100's aren't for general release at the time of writing this but you can still get access as a beta tester). See [gpu_single.pbs](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/gpu_single.pbs) for an example of this type of pbs script.
+Which GPUs CX3 has, and which you may ask for, is in [CX3 rules](https://github.com/neurogenomics/labwiki/wiki/Compute-at-Imperial#cx3-rules) (this page is older and its queue names are out of date). In short: use the `gpu72` queue, don't set `gpu_type`, and never ask for an A40. See [gpu_single.pbs](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/gpu_single.pbs) for an example of this type of pbs script.
 
 ### Parallel, CPU jobs
 
@@ -68,4 +68,4 @@ Note that if you can get access to the med-bio queue on the HPC cluster you will
 
 ### Parallel, GPU jobs
 
-Similar to CPUs, we can submit multiple GPU jobs. Note that there are 16, A30 GPUs in the HPC cluster so this is the max you will be able to get access to at once. Also a lot of people use this queue (this is why I opted for the CPU med-bio queue for Enformer Celltyping predictions). See [gpu_parallel.pbs](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/gpu_parallel.pbs) and [parallel.txt](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/parallel.txt) for an example of this type of pbs script.
+Similar to CPUs, we can submit multiple GPU jobs. Per-user GPU limits are in [CX3 rules](https://github.com/neurogenomics/labwiki/wiki/Compute-at-Imperial#cx3-rules). Also a lot of people use this queue (this is why I opted for the CPU med-bio queue for Enformer Celltyping predictions). See [gpu_parallel.pbs](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/gpu_parallel.pbs) and [parallel.txt](https://github.com/neurogenomics/labwiki/blob/main/pbs_examples/parallel.txt) for an example of this type of pbs script.
